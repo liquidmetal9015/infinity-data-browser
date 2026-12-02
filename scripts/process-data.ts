@@ -631,9 +631,22 @@ async function main() {
     // Ensure output directory exists
     await fs.mkdir(OUT_DIR, { recursive: true });
 
+    // Resolve optional sourceVersion from CLI (--source-version <val> or --source-version=<val>) or env
+    let sourceVersion = process.env.SOURCE_VERSION?.trim() || undefined;
+    for (let i = 2; i < process.argv.length; i++) {
+        const arg = process.argv[i];
+        if (arg.startsWith('--source-version=')) {
+            sourceVersion = arg.slice('--source-version='.length).trim() || undefined;
+        } else if (arg === '--source-version' && process.argv[i + 1]) {
+            sourceVersion = process.argv[i + 1].trim() || undefined;
+        }
+    }
+
     // Write metadata file
     const processedMeta: ProcessedMetadataFile = {
         version: SCHEMA_VERSION,
+        generatedAt: new Date().toISOString(),
+        ...(sourceVersion ? { sourceVersion } : {}),
         weapons: Array.from(weaponsMap.values()),
         skills: Array.from(skillsMap.values()),
         equipment: Array.from(equipMap.values()),

@@ -1,8 +1,14 @@
 # kestrel-colonial-force
 
-Units: 40 → 42
-Added: 2 · Removed: 0 · Modified: 0
+Units: 42 → 42
+Added: 0 · Removed: 0 · Modified: 2
 
-## Added units
-- **[1926] Indigo Team-Ops** / INDIGO TEAM-OPS — 6-42 pts
-- **[1912] Índigo Spec-Ops** / INDIGO SPEC-OPS — 19-25 pts
+## Modified units
+### [1816] Redeye Close Air Support Squad / REDEYE Close Air Support Squad
+- **Points:** 37-38 → 41-42
+- **Weapons added:** Chain-colt
+- **Weapons removed:** Chain Rifle
+- **Skills removed:** Super-Jump(3")
+
+### [1926] Indigo Team-Ops / INDIGO TEAM-OPS
+- **Weapons removed:** Heavy Rocket Launcher

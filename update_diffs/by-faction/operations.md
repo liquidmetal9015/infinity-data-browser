@@ -1,20 +1,20 @@
 # operations
 
-Units: 49 → 50
-Added: 2 · Removed: 1 · Modified: 2
-
-## Added units
-- **[1922] Chandra Spec-Ops** / CHANDRA SPEC-OPS — 22-33 pts
-- **[1936] Aleph Team-Ops** / ALEPH TEAM-OPS — 8-47 pts
-
-## Removed units
-- **[1874] Sāchā, Xenotech Hunters** / SĀCHĀ, Xenotech Hunters — was 6 pts
+Units: 50 → 50
+Added: 0 · Removed: 0 · Modified: 3
 
 ## Modified units
-### [59] Nagas / NAGAS
-- **Equipment added:** Hacking Device(UPGRADE: Carbonite (+1SD))
-- **Equipment removed:** Hacking Device(UPGRADE: Carbonita (+1SD))
+### [587] Dasyus / DASYUS
+- **Points:** 28-34 → 29-34
+- **Skills added:** Minelayer, Specialist Operative
+- **Equipment removed:** Hacking Device
 
-### [1903]  Pilot-X Team /  Pilot-X Team
-- **Skills removed:** Bangbomb(+4)
-- **Equipment added:** Bangbomb(+4)
+### [1936] Aleph Team-Ops / ALEPH TEAM-OPS
+- **Weapons removed:** E/Mitter(PS=6)
+
+### [1904] Tarkshya Interception Wing / Tarksia Interception Wing
+- **Points:** 34-41 → 38-45
+- **Weapons added:** Chain-colt, Flash Pulse
+- **Weapons removed:** Chain Rifle, Chain Rifle(+1B), Flash Pulse(+1SD)
+- **Skills added:** Forward Observer, Mimetism(-3)
+- **Skills removed:** Forward Observer(+1SD), Super-Jump(3")

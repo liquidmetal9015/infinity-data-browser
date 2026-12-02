@@ -1,108 +1,73 @@
 # neoterran-capitaline-army — Profile & Loadout Changes
 
-Units changed: **3** (Added: **2**, Removed: **1**, Modified: **0**) · Fireteam updates: **1** · Stat updates: **0** · Modified loadouts: **0** · Added loadouts: **0** · Removed loadouts: **0**
+Units changed: **5** (Added: **0**, Removed: **0**, Modified: **5**) · Fireteam updates: **0** · Stat updates: **2** · Modified loadouts: **7** · Added loadouts: **2** · Removed loadouts: **2**
 
-## Fireteam Chart Updates
+## [9] Swiss Guard
+*SWISS GUARD*
 
-### Modified Fireteams
-- ~ **Fusiliers Fireteams**
-    · + INDIGO (max: 1, Spec-Ops)
+### Modified Loadouts
+- ~ **SWISS GUARD (Light Shotgun, Heavy Pistol, AP CC Weapon(PS=6), Missile Launcher(+1SD), Pulzar)**
+    · SWC: 1.5 → 2
 
-## [1912] Índigo Spec-Ops
-*INDIGO SPEC-OPS* — **NEW UNIT** (19-25 pts)
+### Added Loadouts
+- + **SWISS GUARD (Missile Launcher(+1B), Pulzar, Light Shotgun, Heavy Pistol, AP CC Weapon(PS=6))** (61 pts, SWC 1.5)
+    · weapons: Missile Launcher(+1B), Pulzar, Light Shotgun, Heavy Pistol, AP CC Weapon(PS=6)
+
+### Removed Loadouts
+- − **SWISS GUARD (AP Submachine Gun, Pulzar, Flammenspeer, Heavy Pistol, AP CC Weapon(PS=6) | Martial Arts L1, CC=21, Forward Deployment(+4") | TinBot: Firewall(-3))** (was 44 pts)
+
+## [1160] Aïda Swanson, Submondo Smuggler
+*AÏDA SWANSON, Submondo Smuggler*
 
 ### Base Statline & Skills
-- + **INITIAL PROFILE** (UNITTYPE=2, MOVE=[4-4], CC=13, BS=13, PH=11, WIP=12, ARM=2, BTS=3, W=1, S=2, AVA=1)
-    · skills: Infinity Spec-Ops, Immunity(Shock), Terrain(Total)
-- + **ENHANCED PROFILE** (UNITTYPE=3, MOVE=[6-5], CC=15, BS=14, PH=14, WIP=12, ARM=4, BTS=3, W=2, S=2, AVA=-1)
-    · skills: Terrain(Total)
-    · equipment: X Visor
-- + **BLUEBERRY SPECBOT** (UNITTYPE=5, MOVE=[6-4], CC=13, BS=10, PH=10, WIP=11, ARM=0, BTS=3, W=1, S=0, AVA=-1)
-    · skills: Peripheral(Synchronized), Courage, Mimetism(-3), Terrain(Total)
-    · equipment: 360º Visor
+- ~ **Stat / Skill Update** (AÏDA SWANSON, Submondo Smuggler)
+    · CC: 19 → 21
+    · skills + Minelayer(2)
 
-### Available Loadouts
-- + **INDIGO (Heavy Machine Gun, D-Charges)** (25 pts, SWC 1)
-    · weapons: Heavy Machine Gun, D-Charges, Pistol, CC Weapon
-- + **INDIGO (MULTI Sniper Rifle, D-Charges)** (23 pts, SWC 1.5)
-    · weapons: MULTI Sniper Rifle, D-Charges, Pistol, CC Weapon
-- + **INDIGO (MULTI Rifle, D-Charges | Specialist Operative | GizmoKit)** (20 pts)
-    · weapons: MULTI Rifle, D-Charges, Pistol, CC Weapon
-    · skills: Specialist Operative
-    · equipment: GizmoKit
-- + **INDIGO (AP Submachine Gun, Flash Pulse(+3), D-Charges | Hacker | Hacking Device, Deployable Repeater)** (19 pts, SWC 0.5)
-    · weapons: AP Submachine Gun, Flash Pulse(+3), D-Charges, Pistol, CC Weapon
-    · skills: Hacker
-    · equipment: Hacking Device, Deployable Repeater
-- + **INDIGO (MULTI Rifle, Flash Pulse, D-Charges | Forward Observer)** (20 pts)
-    · weapons: MULTI Rifle, Flash Pulse, D-Charges, Pistol, CC Weapon
-    · skills: Forward Observer
-- + **INDIGO (MULTI Rifle, D-Charges | Paramedic | MediKit)** (21 pts)
-    · weapons: MULTI Rifle, D-Charges, Pistol, CC Weapon
-    · skills: Paramedic
-    · equipment: MediKit
-- + **BLUEBERRY SPECBOT_1 (Heavy Flamethrower, PARA CC Weapon(-3) | Deployable Repeater)** (6 pts)
-    · weapons: Heavy Flamethrower, PARA CC Weapon(-3)
-    · equipment: Deployable Repeater
-- + **BLUEBERRY SPECBOT_2 (Heavy Flamethrower, Flash Pulse, PARA CC Weapon(-3) | Forward Observer)** (6 pts)
-    · weapons: Heavy Flamethrower, Flash Pulse, PARA CC Weapon(-3)
-    · skills: Forward Observer
+### Modified Loadouts
+- ~ **AÏDA SWANSON (Submachine Gun(+1B), Viral Mine, Viral Pistol, Viral CC Weapon(PS=6) | Surprise Attack(-3), Camouflage(1 Use))**
+    · Points: 24 → 25
+    · weapons + Viral CC Weapon(PS=6)
+    · weapons − Shock CC Weapon(PS=7)
+    · skills + Camouflage(1 Use), Surprise Attack(-3)
+    · skills − Decoy(2), Minelayer
+- ~ **AÏDA SWANSON FTO (Submachine Gun, Viral Mine, Viral Pistol, Viral CC Weapon(PS=6))**
+    · weapons + Viral CC Weapon(PS=6)
+    · weapons − Shock CC Weapon(PS=7)
+    · skills − Minelayer
+
+## [1751] Blade-Ops, Neoterran Unified Commando Regiment
+*BLADE-OPS, Neoterran Unified Commando Regiment*
+
+### Modified Loadouts
+- ~ **BLADE (E/Mitter, D-Charges, Silenced Pistol, AP Submachine Gun | Engineer, Surprise Attack(-3), Forward Deployment(+8"), Decoy(2) | GizmoKit)**
+    · skills + Surprise Attack(-3)
+- ~ **BLADE (AP Submachine Gun, E/Mitter, D-Charges, Silenced Pistol | Engineer, Surprise Attack(-3), Parachutist, Decoy(2) | GizmoKit)**
+    · skills + Surprise Attack(-3)
+
+## [1816] Redeye Close Air Support Squad
+*REDEYE Close Air Support Squad*
+
+### Base Statline & Skills
+- ~ **Stat / Skill Update** (REDEYE Close Air Support Squad)
+    · skills − Super-Jump(3")
+
+### Modified Loadouts
+- ~ **REDEYE (Spitfire, Grenade Launcher(Continous Damage))**
+    · Points: 38 → 42
+    · weapons − Chain Rifle
+
+### Added Loadouts
+- + **REDEYE (Spitfire, Chain-colt)** (40 pts, SWC 1.5)
+    · weapons: Spitfire, Chain-colt
+
+### Removed Loadouts
+- − **REDEYE (Spitfire, Chain Rifle, Blitzen)** (was 37 pts)
 
 ## [1926] Indigo Team-Ops
-*INDIGO TEAM-OPS* — **NEW UNIT** (6-42 pts)
+*INDIGO TEAM-OPS*
 
-### Base Statline & Skills
-- + **INDIGO-1 SPEC-OPS** (UNITTYPE=2, MOVE=[4-4], CC=13, BS=13, PH=11, WIP=12, ARM=2, BTS=3, W=1, S=2, AVA=1)
-    · skills: Infinity Team-Ops, Immunity(Shock), Terrain(Total)
-    · equipment: Albedo(-3), X Visor
-- + **INDIGO HEAVY SPEC-OPS** (UNITTYPE=3, MOVE=[6-5], CC=15, BS=14, PH=12, WIP=12, ARM=4, BTS=3, W=2, S=2, AVA=1)
-    · skills: Infinity Team-Ops, Terrain(Total)
-    · equipment: Multispectral Visor L1, X Visor
-- + **BLUEBERRY SPECBOTS** (UNITTYPE=5, MOVE=[6-5], CC=13, BS=11, PH=10, WIP=13, ARM=0, BTS=3, W=1, S=1, AVA=1)
-    · skills: Remote Presence, Infinity Team-Ops, Courage, Terrain(Total)
-    · equipment: Albedo(-3), 360º Visor
-
-### Available Loadouts
-- + **INDIGO-1 (Heavy Machine Gun, D-Charges)** (23 pts, SWC 1)
-    · weapons: Heavy Machine Gun, D-Charges, Pistol, CC Weapon
-- + **INDIGO-1 (MULTI Sniper Rifle, D-Charges)** (21 pts, SWC 1.5)
-    · weapons: MULTI Sniper Rifle, D-Charges, Pistol, CC Weapon
-- + **INDIGO-1 (MULTI Rifle, D-Charges | Specialist Operative | GizmoKit)** (18 pts)
-    · weapons: MULTI Rifle, D-Charges, Pistol, CC Weapon
-    · skills: Specialist Operative
-    · equipment: GizmoKit
-- + **INDIGO-1 (AP Submachine Gun, Flash Pulse(+3), D-Charges | Hacker | Hacking Device, Deployable Repeater)** (17 pts, SWC 0.5)
-    · weapons: AP Submachine Gun, Flash Pulse(+3), D-Charges, Pistol, CC Weapon
-    · skills: Hacker
-    · equipment: Hacking Device, Deployable Repeater
-- + **INDIGO-1 (MULTI Rifle, Flash Pulse, D-Charges | Forward Observer)** (18 pts)
-    · weapons: MULTI Rifle, Flash Pulse, D-Charges, Pistol, CC Weapon
-    · skills: Forward Observer
-- + **INDIGO-1 (MULTI Rifle, D-Charges | Paramedic | MediKit)** (19 pts)
-    · weapons: MULTI Rifle, D-Charges, Pistol, CC Weapon
-    · skills: Paramedic
-    · equipment: MediKit
-- + **INDIGO HEAVY (Heavy Machine Gun, D-Charges)** (40 pts, SWC 1.5)
-    · weapons: Heavy Machine Gun, D-Charges, Pistol, CC Weapon
-- + **INDIGO HEAVY (Feuerbach(PS=4), D-Charges)** (42 pts, SWC 1.5)
-    · weapons: Feuerbach(PS=4), D-Charges, Pistol, CC Weapon
-- + **INDIGO HEAVY (AP Submachine Gun, Flash Pulse(+3), D-Charges | Hacker | Hacking Device, Deployable Repeater)** (34 pts, SWC 0.5)
-    · weapons: AP Submachine Gun, Flash Pulse(+3), D-Charges, Pistol, CC Weapon
-    · skills: Hacker
-    · equipment: Hacking Device, Deployable Repeater
-- + **INDIGO HEAVY (MULTI Rifle, D-Charges | Paramedic | MediKit)** (36 pts)
-    · weapons: MULTI Rifle, D-Charges, Pistol, CC Weapon
-    · skills: Paramedic
-    · equipment: MediKit
-- + **BLUEBERRY SPECBOT_1 (Heavy Flamethrower, PARA CC Weapon(-3) | Deployable Repeater)** (6 pts)
-    · weapons: Heavy Flamethrower, PARA CC Weapon(-3)
-    · equipment: Deployable Repeater
-- + **BLUEBERRY SPECBOT_2 (Combi Rifle, Heavy Rocket Launcher, Flash Pulse, PARA CC Weapon(-3) | Forward Observer)** (14 pts)
-    · weapons: Combi Rifle, Heavy Rocket Launcher, Flash Pulse, PARA CC Weapon(-3)
-    · skills: Forward Observer
-
-## [1874] Sāchā, Xenotech Hunters
-*SĀCHĀ, Xenotech Hunters* — **REMOVED UNIT** (was 6 pts)
-
-### Removed Unit
-- − **Unit removed from faction roster** (was 6 pts)
+### Modified Loadouts
+- ~ **[BLUEBERRY SPECBOTS] BLUEBERRY SPECBOT_2 (Combi Rifle, Heavy Flamethrower, Flash Pulse, PARA CC Weapon(-3) | Forward Observer)**
+    · weapons + Heavy Flamethrower
+    · weapons − Heavy Rocket Launcher

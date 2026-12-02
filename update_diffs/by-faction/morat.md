@@ -1,11 +1,8 @@
 # morat
 
-Units: 36 → 37
-Added: 2 · Removed: 1 · Modified: 0
+Units: 37 → 37
+Added: 0 · Removed: 0 · Modified: 1
 
-## Added units
-- **[1933] Morat Team-Ops** / MORAT TEAM-OPS — 7-46 pts
-- **[1919] Treitak Spec-Ops** / TREITAK SPEC-OPS — 7-30 pts
-
-## Removed units
-- **[1874] Sāchā, Xenotech Hunters** / SĀCHĀ, Xenotech Hunters — was 6 pts
+## Modified units
+### [1571] Tyrok Hunters / Tyrok Hunters
+- **Skills added:** Surprise Attack(-3)

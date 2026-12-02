@@ -1,11 +1,12 @@
 # white-company
 
-Units: 45 → 46
-Added: 2 · Removed: 1 · Modified: 0
+Units: 46 → 46
+Added: 0 · Removed: 0 · Modified: 2
 
-## Added units
-- **[1939] NA2 Team-Ops** / NA2 TEAM-OPS — 6-44 pts
-- **[1925] Rumbler Spec-Ops** / RUMBLER SPEC-OPS — 23-28 pts
+## Modified units
+### [1751] Blade-Ops, Neoterran Unified Commando Regiment / BLADE-OPS, Neoterran Unified Commando Regiment
+- **Skills added:** Surprise Attack(-3)
 
-## Removed units
-- **[1874] Sāchā, Xenotech Hunters** / SĀCHĀ, Xenotech Hunters — was 6 pts
+### [1925] Rumbler Spec-Ops / RUMBLER SPEC-OPS
+- **Skills added:** Hacker
+- **Equipment added:** Hacking Device

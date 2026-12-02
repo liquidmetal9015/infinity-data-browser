@@ -1,11 +1,9 @@
 # tunguska
 
-Units: 45 → 46
-Added: 2 · Removed: 1 · Modified: 0
+Units: 46 → 46
+Added: 0 · Removed: 0 · Modified: 1
 
-## Added units
-- **[1917] Vortex Spec-Ops** / VORTEX SPEC-OPS — 17-26 pts
-- **[1931] Nomads Team-Ops** / NOMADS TEAM-OPS — 6-43 pts
-
-## Removed units
-- **[1874] Sāchā, Xenotech Hunters** / SĀCHĀ, Xenotech Hunters — was 6 pts
+## Modified units
+### [1854] Go-Pod / GO-POD
+- **Points:** 32-33 → 34-37
+- **Skills removed:** BS Attack(SR-1), Super-Jump(3")

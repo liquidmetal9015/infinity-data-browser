@@ -68,6 +68,9 @@ export function getRawForFaction(
 }
 
 export interface DatabaseMetadata {
+    version?: string;
+    generatedAt?: string;
+    sourceVersion?: string;
     factions: {
         id: number;
         parent: number;
@@ -212,6 +215,7 @@ export interface HydratedList {
     swc: number;
     maxSwc: number;
     groups: HydratedGroup[];
+    warnings?: string[];
 }
 
 // ============================================================================

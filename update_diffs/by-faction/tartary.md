@@ -1,12 +1,13 @@
 # tartary
 
-Units: 30 → 32
-Added: 3 · Removed: 1 · Modified: 0
+Units: 32 → 32
+Added: 0 · Removed: 0 · Modified: 2
 
-## Added units
-- **[1915] Intel Spec-Ops** / INTEL SPEC-OPS — 18-27 pts
-- **[1940] Ioann Bann, Varangian Dog-Warrior** / IOANN BANN, VARANGIAN DOG-WARRIOR   — 32 pts
-- **[1929] AriadnaTeam-Ops** / ARIADNA TEAM-OPS — 6-44 pts
+## Modified units
+### [1845] Barsuk, Territorial Defense Reg. / BARSUK, Territorial Defense Reg.
+- **Skills added:** Surprise Attack(-3)
 
-## Removed units
-- **[1874] Sāchā, Xenotech Hunters** / SĀCHĀ, Xenotech Hunters — was 6 pts
+### [1940] Ioann Bann, Varangian Dog-Warrior / IOANN BANN, VARANGIAN DOG-WARRIOR  
+- **Weapons added:** Chain Rifle(PS=6)
+- **Weapons removed:** Chain Rifle(+1B)
+- **Skills added:** Impetuous

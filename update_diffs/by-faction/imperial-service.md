@@ -1,11 +1,14 @@
 # imperial-service
 
-Units: 44 → 45
-Added: 2 · Removed: 1 · Modified: 0
+Units: 45 → 45
+Added: 0 · Removed: 0 · Modified: 2
 
-## Added units
-- **[1914] Guǐ Fēng  Spec-Ops** / GUǏ FĒNG SPEC-OPS — 20-25 pts
-- **[1928] Yu Jing  Team-Ops** / YU JING TEAM-OPS — 6-47 pts
+## Modified units
+### [143] Sun Tze / SUN TZE
+- **Skills added:** Surprise Attack(-3)
 
-## Removed units
-- **[1874] Sāchā, Xenotech Hunters** / SĀCHĀ, Xenotech Hunters — was 6 pts
+### [1842] Fēiquán Imperial Tactical Wing / FĒIQUÁN Imperial Tactical Wing
+- **Points:** 27-28 → 33-34
+- **Weapons added:** Akrylat-Kanone(+1SD), Spitfire
+- **Skills removed:** Super-Jump(3")
+- **Equipment removed:** X Visor

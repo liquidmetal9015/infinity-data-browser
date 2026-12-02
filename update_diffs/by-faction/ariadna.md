@@ -1,11 +1,11 @@
 # ariadna
 
-Units: 52 → 53
-Added: 2 · Removed: 1 · Modified: 0
+Units: 53 → 54
+Added: 1 · Removed: 0 · Modified: 1
 
 ## Added units
-- **[1915] Intel Spec-Ops** / INTEL SPEC-OPS — 18-27 pts
-- **[1929] AriadnaTeam-Ops** / ARIADNA TEAM-OPS — 6-44 pts
+- **[1942] Shadowcrow Operator** / SHADOWCROW Operator — 28 pts
 
-## Removed units
-- **[1874] Sāchā, Xenotech Hunters** / SĀCHĀ, Xenotech Hunters — was 6 pts
+## Modified units
+### [1845] Barsuk, Territorial Defense Reg. / BARSUK, Territorial Defense Reg.
+- **Skills added:** Surprise Attack(-3)

@@ -1,97 +1,32 @@
 # ariadna — Profile & Loadout Changes
 
-Units changed: **3** (Added: **2**, Removed: **1**, Modified: **0**) · Fireteam updates: **0** · Stat updates: **0** · Modified loadouts: **0** · Added loadouts: **0** · Removed loadouts: **0**
+Units changed: **2** (Added: **1**, Removed: **0**, Modified: **1**) · Fireteam updates: **1** · Stat updates: **0** · Modified loadouts: **3** · Added loadouts: **0** · Removed loadouts: **0**
 
-## [1915] Intel Spec-Ops
-*INTEL SPEC-OPS* — **NEW UNIT** (18-27 pts)
+## Fireteam Chart Updates
 
-### Base Statline & Skills
-- + **INITIAL PROFILE** (UNITTYPE=2, MOVE=[4-4], CC=14, BS=12, PH=12, WIP=13, ARM=2, BTS=0, W=1, S=2, AVA=1)
-    · skills: Infinity Spec-Ops, Immunity(Shock), Terrain(Total)
-- + **ENHANCED PROFILE: FULL POWER** (UNITTYPE=3, MOVE=[6-5], CC=20, BS=13, PH=11, WIP=14, ARM=5, BTS=0, W=2, S=2, AVA=-1)
-    · skills: Berserk(+3), Infinity Spec-Ops, Mimetism(-3), Terrain(Total), Transmutation(1)
-- + **ENHANCED PROFILE: BATTLE RAVAGED** (UNITTYPE=3, MOVE=[4-4], CC=19, BS=13, PH=9, WIP=14, ARM=4, BTS=0, W=2, S=2, AVA=-1)
-    · skills: Berserk(+3), Infinity Spec-Ops, Mimetism(-3), Terrain(Total)
-- + **B2M SPECBOTS** (UNITTYPE=5, MOVE=[6-4], CC=13, BS=10, PH=10, WIP=11, ARM=0, BTS=3, W=1, S=1, AVA=-1)
-    · skills: Peripheral(Synchronized), Courage, Mimetism(-3), Terrain(Total)
-    · equipment: 360º Visor
+### Added Fireteams
+- + **Wildcard** ()
+    · + SHADOWCROW (max: 1, FTO)
 
-### Available Loadouts
-- + **INTEL (AP Heavy Machine Gun, D-Charges, Heavy Pistol(+1B), AP CC Weapon(PS=7))** (27 pts, SWC 1)
-    · weapons: AP Heavy Machine Gun, D-Charges, Heavy Pistol(+1B), AP CC Weapon(PS=7)
-- + **INTEL (T2 Sniper Rifle, D-Charges, Heavy Pistol(+1B), AP CC Weapon(PS=7))** (24 pts, SWC 1)
-    · weapons: T2 Sniper Rifle, D-Charges, Heavy Pistol(+1B), AP CC Weapon(PS=7)
-- + **INTEL (T2 Rifle, D-Charges, Heavy Pistol(+1B), AP CC Weapon(PS=7) | Specialist Operative | GizmoKit)** (18 pts)
-    · weapons: T2 Rifle, D-Charges, Heavy Pistol(+1B), AP CC Weapon(PS=7)
-    · skills: Specialist Operative
-    · equipment: GizmoKit
-- + **INTEL (T2 Rifle, D-Charges, Heavy Pistol(+1B), AP CC Weapon(PS=7) | Hacker)** (20 pts, SWC 0.5)
-    · weapons: T2 Rifle, D-Charges, Heavy Pistol(+1B), AP CC Weapon(PS=7)
-    · skills: Hacker
-- + **INTEL (Thunderbolt AP, Flash Pulse, D-Charges, Heavy Pistol(+1B), AP CC Weapon(PS=7) | Forward Observer)** (18 pts)
-    · weapons: Thunderbolt AP, Flash Pulse, D-Charges, Heavy Pistol(+1B), AP CC Weapon(PS=7)
-    · skills: Forward Observer
-- + **INTEL (T2 Rifle, D-Charges, Heavy Pistol(+1B), AP CC Weapon(PS=7) | Paramedic | MediKit)** (19 pts)
-    · weapons: T2 Rifle, D-Charges, Heavy Pistol(+1B), AP CC Weapon(PS=7)
-    · skills: Paramedic
-    · equipment: MediKit
-- + **B2M SPECBOT_1 (Heavy Flamethrower(PS=5), PARA CC Weapon(-3))** (6 pts)
-    · weapons: Heavy Flamethrower(PS=5), PARA CC Weapon(-3)
-- + **B2M SPECBOT (Chain Rifle(AP), Flash Pulse, PARA CC Weapon(-3) | Forward Observer)** (6 pts)
-    · weapons: Chain Rifle(AP), Flash Pulse, PARA CC Weapon(-3)
-    · skills: Forward Observer
-
-## [1929] AriadnaTeam-Ops
-*ARIADNA TEAM-OPS* — **NEW UNIT** (6-44 pts)
+## [1942] Shadowcrow Operator
+*SHADOWCROW Operator* — **NEW UNIT** (28 pts)
 
 ### Base Statline & Skills
-- + **INTEL-1 SPEC-OPS** (UNITTYPE=2, MOVE=[4-4], CC=18, BS=12, PH=12, WIP=13, ARM=3, BTS=0, W=1, S=2, AVA=1)
-    · skills: Infinity Team-Ops, Immunity(Shock), Mimetism(-3), Terrain(Total)
-- + **FULL POWER** (UNITTYPE=3, MOVE=[6-5], CC=20, BS=13, PH=11, WIP=14, ARM=5, BTS=0, W=2, S=2, AVA=1)
-    · skills: Berserk(+3), Infinity Team-Ops, Mimetism(-3), Terrain(Total), Transmutation(1)
-- + **BATTLE RAVAGED** (UNITTYPE=3, MOVE=[4-4], CC=19, BS=13, PH=9, WIP=14, ARM=4, BTS=0, W=2, S=2, AVA=-1)
-    · skills: Berserk(+3), Infinity Team-Ops, Mimetism(-3), Terrain(Total)
-- + **B2M SPECBOTS** (UNITTYPE=5, MOVE=[6-5], CC=13, BS=10, PH=10, WIP=12, ARM=0, BTS=3, W=1, S=1, AVA=1)
-    · skills: Remote Presence, Courage, Infinity Team-Ops, Mimetism(-3), Terrain(Total)
-    · equipment: 360º Visor
+- + **SHADOWCROW Operator** (UNITTYPE=3, MOVE=[6-5], CC=17, BS=13, PH=12, WIP=13, ARM=3, BTS=6, W=1, S=2, AVA=1)
+    · skills: BS Attack(+1SD), Immunity(Shock), Mimetism(-3), Specialist Operative, Stealth, No Wound Incapacitation, Super-Jump(Jet Propulsion)
 
 ### Available Loadouts
-- + **INTEL-1 (AP Heavy Machine Gun, D-Charges, Heavy Pistol(+1B), Trench-Hammer)** (28 pts, SWC 1)
-    · weapons: AP Heavy Machine Gun, D-Charges, Heavy Pistol(+1B), Trench-Hammer
-- + **INTEL-1 (T2 Sniper Rifle, D-Charges, Heavy Pistol(+1B), Trench-Hammer)** (24 pts, SWC 1)
-    · weapons: T2 Sniper Rifle, D-Charges, Heavy Pistol(+1B), Trench-Hammer
-- + **INTEL-1 (T2 Rifle, D-Charges, Heavy Pistol(+1B), Trench-Hammer | Specialist Operative | GizmoKit)** (18 pts)
-    · weapons: T2 Rifle, D-Charges, Heavy Pistol(+1B), Trench-Hammer
-    · skills: Specialist Operative
-    · equipment: GizmoKit
-- + **INTEL-1 (T2 Rifle, D-Charges, Heavy Pistol(+1B), Trench-Hammer | Hacker(Carbonite, Spotlight))** (20 pts, SWC 0.5)
-    · weapons: T2 Rifle, D-Charges, Heavy Pistol(+1B), Trench-Hammer
-    · skills: Hacker(Carbonite, Spotlight)
-- + **INTEL-1 (T2 Rifle, Flash Pulse, D-Charges, Heavy Pistol(+1B), Trench-Hammer | Forward Observer)** (18 pts)
-    · weapons: T2 Rifle, Flash Pulse, D-Charges, Heavy Pistol(+1B), Trench-Hammer
-    · skills: Forward Observer
-- + **INTEL-1 (T2 Rifle, D-Charges, Heavy Pistol(+1B), Trench-Hammer | Paramedic | MediKit)** (19 pts)
-    · weapons: T2 Rifle, D-Charges, Heavy Pistol(+1B), Trench-Hammer
-    · skills: Paramedic
-    · equipment: MediKit
-- + **INTEL HEAVY (AP Heavy Machine Gun, D-Charges, Heavy Pistol(+1B), Trench-Hammer)** (44 pts, SWC 1.5)
-    · weapons: AP Heavy Machine Gun, D-Charges, Heavy Pistol(+1B), Trench-Hammer
-- + **INTEL HEAVY (Mk12(T2), Chain-colt, D-Charges, Heavy Pistol(+1B), Trench-Hammer)** (40 pts)
-    · weapons: Mk12(T2), Chain-colt, D-Charges, Heavy Pistol(+1B), Trench-Hammer
-- + **INTEL HEAVY (Thunderbolt AP, D-Charges, Heavy Pistol(+1B), Trench-Hammer | Hacker(Carbonite, Spotlight))** (36 pts, SWC 0.5)
-    · weapons: Thunderbolt AP, D-Charges, Heavy Pistol(+1B), Trench-Hammer
-    · skills: Hacker(Carbonite, Spotlight)
-- + **INTEL HEAVY (Thunderbolt AP, Flash Pulse, D-Charges, Heavy Pistol(+1B), Trench-Hammer | Forward Observer)** (34 pts)
-    · weapons: Thunderbolt AP, Flash Pulse, D-Charges, Heavy Pistol(+1B), Trench-Hammer
-    · skills: Forward Observer
-- + **B2M SPECBOT_1  (Heavy Flamethrower(PS=5), AP Mine, PARA CC Weapon(-3))** (6 pts)
-    · weapons: Heavy Flamethrower(PS=5), AP Mine, PARA CC Weapon(-3)
-- + **B2M SPECBOT_2 (Boarding Shotgun, Chain Rifle(AP), Flash Pulse, PARA CC Weapon(-3) | Forward Observer)** (10 pts)
-    · weapons: Boarding Shotgun, Chain Rifle(AP), Flash Pulse, PARA CC Weapon(-3)
-    · skills: Forward Observer
+- + **SHADOWCROW (T2 Rifle, D-Charges, AP Mine, Assault Pistol(PS=6) | Parachutist)** (28 pts)
+    · weapons: T2 Rifle, D-Charges, AP Mine, Assault Pistol(PS=6), CC Weapon
+    · skills: Parachutist
 
-## [1874] Sāchā, Xenotech Hunters
-*SĀCHĀ, Xenotech Hunters* — **REMOVED UNIT** (was 6 pts)
+## [1845] Barsuk, Territorial Defense Reg.
+*BARSUK, Territorial Defense Reg.*
 
-### Removed Unit
-- − **Unit removed from faction roster** (was 6 pts)
+### Modified Loadouts
+- ~ **BARSUK (Heavy Flamethrower, Light Shotgun | Surprise Attack(-3), Camouflage(1 Use), Decoy)**
+    · skills + Surprise Attack(-3)
+- ~ **BARSUK (AP Marksman Rifle(PS=6) | Surprise Attack(-3), Camouflage(1 Use), Decoy)**
+    · skills + Surprise Attack(-3)
+- ~ **BARSUK (Thunderbolt | Surprise Attack(-3), Camouflage(1 Use), Decoy)**
+    · skills + Surprise Attack(-3)

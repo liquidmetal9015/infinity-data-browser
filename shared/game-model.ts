@@ -976,11 +976,13 @@ export interface ProcessedFactionFile {
 }
 
 export interface ProcessedMetadataFile {
-    version:   string;
-    weapons:   WeaponDefinition[];
-    skills:    SkillDefinition[];
-    equipment: EquipmentDefinition[];
-    ammunitions: AmmunitionDefinition[];
+    version:       string;
+    generatedAt?:  string;      // ISO-8601 timestamp when processed data was generated
+    sourceVersion?: string;     // Optional Army/balance update identifier (e.g. "2026-11-25")
+    weapons:       WeaponDefinition[];
+    skills:        SkillDefinition[];
+    equipment:     EquipmentDefinition[];
+    ammunitions:   AmmunitionDefinition[];
 }
 
 export interface ProcessedFactionsFile {

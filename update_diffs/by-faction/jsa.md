@@ -1,12 +1,14 @@
 # jsa
 
-Units: 43 → 45
-Added: 3 · Removed: 1 · Modified: 0
+Units: 45 → 46
+Added: 1 · Removed: 0 · Modified: 1
 
 ## Added units
-- **[1938] JSA Team-Ops** / JSA TEAM-OPS — 7-44 pts
-- **[1940] Ioann Bann, Varangian Dog-Warrior** / IOANN BANN, VARANGIAN DOG-WARRIOR   — 30 pts
-- **[1924] Kaizoku Spec-Ops** / KAIZOKU SPEC-OPS — 17-26 pts
+- **[1942] Shadowcrow Operator** / SHADOWCROW Operator — 30-31 pts
 
-## Removed units
-- **[1874] Sāchā, Xenotech Hunters** / SĀCHĀ, Xenotech Hunters — was 6 pts
+## Modified units
+### [1940] Ioann Bann, Varangian Dog-Warrior / IOANN BANN, VARANGIAN DOG-WARRIOR  
+- **Points:** 30 → 33
+- **Weapons added:** Chain Rifle(PS=6)
+- **Weapons removed:** Chain Rifle(+1B)
+- **Skills added:** Impetuous

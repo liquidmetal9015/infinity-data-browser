@@ -1,7 +1,9 @@
 # non-aligned-armies
 
-Units: 0 → 1
-Added: 1 · Removed: 0 · Modified: 0
+Units: 1 → 1
+Added: 0 · Removed: 0 · Modified: 1
 
-## Added units
-- **[1925] Rumbler Spec-Ops** / RUMBLER SPEC-OPS — 23-28 pts
+## Modified units
+### [1925] Rumbler Spec-Ops / RUMBLER SPEC-OPS
+- **Skills added:** Hacker
+- **Equipment added:** Hacking Device

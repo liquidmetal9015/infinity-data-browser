@@ -145,6 +145,9 @@ export abstract class BaseDatabase {
         factionsFile: ProcessedFactionsFile,
     ): DatabaseMetadata {
         return {
+            version: meta.version,
+            ...(meta.generatedAt ? { generatedAt: meta.generatedAt } : {}),
+            ...(meta.sourceVersion ? { sourceVersion: meta.sourceVersion } : {}),
             factions: factionsFile.factions.map(f => ({
                 id: f.id,
                 parent: f.parentId ?? f.id, // null parentId means self-parent (vanilla)

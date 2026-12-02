@@ -1,20 +1,13 @@
 # dahshat
 
-Units: 40 → 41
-Added: 2 · Removed: 1 · Modified: 2
-
-## Added units
-- **[1925] Rumbler Spec-Ops** / RUMBLER SPEC-OPS — 23-28 pts
-- **[1939] NA2 Team-Ops** / NA2 TEAM-OPS — 6-44 pts
-
-## Removed units
-- **[1874] Sāchā, Xenotech Hunters** / SĀCHĀ, Xenotech Hunters — was 6 pts
+Units: 41 → 41
+Added: 0 · Removed: 0 · Modified: 2
 
 ## Modified units
-### [324] Odalisques / ODALISQUES
-- **Points:** 19-27 → 19-26
-- **Weapons added:** Viral Marksman Rifle
-- **Weapons removed:** Breaker Marksman Rifle
+### [1925] Rumbler Spec-Ops / RUMBLER SPEC-OPS
+- **Skills added:** Hacker
+- **Equipment added:** Hacking Device
 
-### [314] Najjarun Engineers / NAJJARUN Engineer
-- **Equipment added:** Deactivator
+### [464] Valerya Gromoz, Mercenary Hacker / VALERYA GROMOZ, Mercenary Hacker
+- **Points:** 19 → 16-19
+- **Weapons added:** Boarding Shotgun

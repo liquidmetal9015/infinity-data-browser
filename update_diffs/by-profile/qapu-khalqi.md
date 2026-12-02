@@ -1,111 +1,94 @@
 # qapu-khalqi — Profile & Loadout Changes
 
-Units changed: **4** (Added: **2**, Removed: **1**, Modified: **1**) · Fireteam updates: **1** · Stat updates: **1** · Modified loadouts: **0** · Added loadouts: **0** · Removed loadouts: **0**
+Units changed: **4** (Added: **0**, Removed: **0**, Modified: **4**) · Fireteam updates: **2** · Stat updates: **3** · Modified loadouts: **13** · Added loadouts: **2** · Removed loadouts: **1**
 
 ## Fireteam Chart Updates
 
 ### Modified Fireteams
-- ~ **Ghulam Fireteams**
-    · + HUSAM (max: 1, Spec-Ops)
+- ~ **Bekçileri Fireteams**
+    · ~ JANISSARY (comment: "" → "(Bekçileri)")
+    · ~ KAPLAN (comment: "" → "(Bekçileri)")
+    · ~ ODALISQUE (comment: "(Janissaires, Kaplans)" → "(Bekçileri)")
+    · ~ SEKBAN (comment: "" → "(Bekçileri)")
+- ~ **Wildcards**
+    · ~ HAFZA (comment: "(Ghulam, Qapu Khalqi, Odalisques, Sekban, Janissaires)" → "(Ghulam, Qapu Khlaqi, Bekçileri)")
+    · ~ KORSAN FTO (comment: "" → "(Bekçileri)")
+    · ~ RAFIQ REMOTE (max: 1 → 2, comment: "FTO (Qapu Khalqi, Janissaires)" → "FTO (Qapu Khalqi, Bekçileri)")
+    · ~ LAXMEE (comment: "(Qapu Khalqi, Janissaires)" → "(Qapu Khalqi, Bekçileri)")
 
-## [1916] Husam Spec-Ops
-*HUSAM SPEC-OPS* — **NEW UNIT** (22-27 pts)
-
-### Base Statline & Skills
-- + **INITIAL PROFILE** (UNITTYPE=2, MOVE=[4-4], CC=14, BS=12, PH=11, WIP=14, ARM=2, BTS=3, W=1, S=2, AVA=1)
-    · skills: Infinity Spec-Ops, Immunity(Shock), Terrain(Total), Religious Troop
-- + **ENHANCED PROFILE** (UNITTYPE=3, MOVE=[6-5], CC=18, BS=13, PH=13, WIP=14, ARM=4, BTS=6, W=2, S=2, AVA=-1)
-    · skills: Regeneration(PH=15), Terrain(Total), Religious Troop
-- + **ALFANK SPECBOTS** (UNITTYPE=5, MOVE=[6-4], CC=13, BS=10, PH=10, WIP=11, ARM=0, BTS=3, W=1, S=1, AVA=-1)
-    · skills: Peripheral(Synchronized), Courage, Mimetism(-3), Terrain(Total)
-    · equipment: 360º Visor
-
-### Available Loadouts
-- + **HUSAM (Heavy Machine Gun, D-Charges)** (27 pts, SWC 1)
-    · weapons: Heavy Machine Gun, D-Charges, Pistol, CC Weapon
-- + **HUSAM (VIRAL Sniper Rifle, D-Charges)** (24 pts, SWC 1)
-    · weapons: VIRAL Sniper Rifle, D-Charges, Pistol, CC Weapon
-- + **HUSAM (Viral Rifle(PS=6), Light Shotgun, D-Charges | Paramedic | MediKit(+1B), GizmoKit)** (23 pts)
-    · weapons: Viral Rifle(PS=6), Light Shotgun, D-Charges, Pistol, CC Weapon
-    · skills: Paramedic
-    · equipment: MediKit(+1B), GizmoKit
-- + **HUSAM (Viral Rifle(PS=6), Light Shotgun, D-Charges | Hacker | Hacking Device)** (26 pts, SWC 0.5)
-    · weapons: Viral Rifle(PS=6), Light Shotgun, D-Charges, Pistol, CC Weapon
-    · skills: Hacker
-    · equipment: Hacking Device
-- + **HUSAM (Viral Rifle(PS=6), Light Shotgun, Flash Pulse, D-Charges | Forward Observer)** (22 pts)
-    · weapons: Viral Rifle(PS=6), Light Shotgun, Flash Pulse, D-Charges, Pistol, CC Weapon
-    · skills: Forward Observer
-- + **HUSAM (Viral Rifle(PS=6), Light Shotgun, D-Charges | Doctor | MediKit(+1B))** (24 pts)
-    · weapons: Viral Rifle(PS=6), Light Shotgun, D-Charges, Pistol, CC Weapon
-    · skills: Doctor
-    · equipment: MediKit(+1B)
-- + **ALFANK SPECBOT_1 (E/Marat, Viral Mine, PARA CC Weapon(-3))** (7 pts)
-    · weapons: E/Marat, Viral Mine, PARA CC Weapon(-3)
-- + **ALFANK SPECBOT (E/Marat, Flash Pulse, PARA CC Weapon(-3) | Forward Observer)** (7 pts)
-    · weapons: E/Marat, Flash Pulse, PARA CC Weapon(-3)
-    · skills: Forward Observer
-
-## [1930] Haqqislam Team-Ops
-*HAQQISLAM TEAM-OPS* — **NEW UNIT** (6-44 pts)
+## [1546] Shakush Light Armored Unit
+*SHAKUSH Light Armored Unit*
 
 ### Base Statline & Skills
-- + **HUSAM-1 SPEC-OPS** (UNITTYPE=2, MOVE=[4-4], CC=14, BS=12, PH=11, WIP=14, ARM=2, BTS=3, W=1, S=2, AVA=1)
-    · skills: Infinity Team-Ops, Immunity(Shock), Mimetism(-3), Terrain(Total), Religious Troop
-- + **HUSAM HEAVY SPEC-OPS** (UNITTYPE=3, MOVE=[6-5], CC=18, BS=13, PH=13, WIP=14, ARM=4, BTS=6, W=2, S=2, AVA=1)
-    · skills: Infinity Team-Ops, Regeneration(PH=15), Terrain(Total), Religious Troop
-    · equipment: Multispectral Visor L1
-- + **ALFANK SPECBOTS** (UNITTYPE=5, MOVE=[6-5], CC=13, BS=11, PH=10, WIP=13, ARM=0, BTS=3, W=1, S=1, AVA=1)
-    · skills: Remote Presence, Infinity Team-Ops, Courage, Mimetism(-3), Terrain(Total)
-    · equipment: 360º Visor
+- ~ **[SHAKUSH Light Armored Unit]** **Stat / Skill Update** (SHAKUSH Light Armored Unit)
+    · PH: 14 → 13
+    · skills + BS Attack(-3), Warhorse
 
-### Available Loadouts
-- + **HUSAM-1 (Heavy Machine Gun, D-Charges)** (23 pts, SWC 1)
-    · weapons: Heavy Machine Gun, D-Charges, Pistol, CC Weapon
-- + **HUSAM-1 (VIRAL Sniper Rifle, D-Charges)** (20 pts, SWC 1)
-    · weapons: VIRAL Sniper Rifle, D-Charges, Pistol, CC Weapon
-- + **HUSAM-1 (Viral Rifle(PS=6), Light Shotgun, D-Charges | Paramedic | MediKit(+1B), GizmoKit)** (19 pts)
-    · weapons: Viral Rifle(PS=6), Light Shotgun, D-Charges, Pistol, CC Weapon
-    · skills: Paramedic
-    · equipment: MediKit(+1B), GizmoKit
-- + **HUSAM-1 (Viral Rifle(PS=6), Light Shotgun, D-Charges | Hacker | Hacking Device)** (22 pts, SWC 0.5)
-    · weapons: Viral Rifle(PS=6), Light Shotgun, D-Charges, Pistol, CC Weapon
-    · skills: Hacker
-    · equipment: Hacking Device
-- + **HUSAM-1 (Viral Rifle(PS=6), Light Shotgun, Flash Pulse, D-Charges | Forward Observer)** (18 pts)
-    · weapons: Viral Rifle(PS=6), Light Shotgun, Flash Pulse, D-Charges, Pistol, CC Weapon
-    · skills: Forward Observer
-- + **HUSAM-1 (Viral Rifle(PS=6), Light Shotgun, D-Charges | Doctor(+3) | MediKit(+1B))** (21 pts)
-    · weapons: Viral Rifle(PS=6), Light Shotgun, D-Charges, Pistol, CC Weapon
-    · skills: Doctor(+3)
-    · equipment: MediKit(+1B)
-- + **HUSAM HEAVY (Heavy Machine Gun, D-Charges)** (44 pts, SWC 1.5)
-    · weapons: Heavy Machine Gun, D-Charges, Pistol, CC Weapon
-- + **HUSAM HEAVY (Heavy Rocket Launcher(+1B), Pulzar, D-Charges)** (36 pts, SWC 1)
-    · weapons: Heavy Rocket Launcher(+1B), Pulzar, D-Charges, Pistol, CC Weapon
-- + **HUSAM HEAVY (Viral Rifle(PS=5), Light Shotgun, D-Charges | Paramedic | MediKit(+1B), GizmoKit)** (39 pts)
-    · weapons: Viral Rifle(PS=5), Light Shotgun, D-Charges, Pistol, CC Weapon
-    · skills: Paramedic
-    · equipment: MediKit(+1B), GizmoKit
-- + **HUSAM HEAVY (Viral Rifle(PS=5), Light Shotgun, D-Charges | Hacker | Hacking Device)** (42 pts, SWC 0.5)
-    · weapons: Viral Rifle(PS=5), Light Shotgun, D-Charges, Pistol, CC Weapon
-    · skills: Hacker
-    · equipment: Hacking Device
-- + **ALFANK SPECBOT_1 (E/Marat, Viral Mine, PARA CC Weapon(-3))** (6 pts)
-    · weapons: E/Marat, Viral Mine, PARA CC Weapon(-3)
-- + **ALFANK SPECBOT_2 (Rifle, Light Shotgun, E/Marat, Flash Pulse, PARA CC Weapon(-3) | Forward Observer)** (13 pts)
-    · weapons: Rifle, Light Shotgun, E/Marat, Flash Pulse, PARA CC Weapon(-3)
-    · skills: Forward Observer
+### Modified Loadouts
+- ~ **[SHAKUSH Light Armored Unit] SHAKUSH (Heavy Machine Gun(Continous Damage), Heavy Flamethrower, AP CC Weapon(PS=6))**
+    · Points: 58 → 60
+- ~ **[SHAKUSH Light Armored Unit] SHAKUSH (AP Spitfire, Heavy Flamethrower, AP CC Weapon(PS=6))**
+    · Points: 56 → 58
 
-## [1874] Sāchā, Xenotech Hunters
-*SĀCHĀ, Xenotech Hunters* — **REMOVED UNIT** (was 6 pts)
+## [1758] Korsan, Corsairs of the Gate
+*KORSAN, Corsairs of the Gate*
 
-### Removed Unit
-- − **Unit removed from faction roster** (was 6 pts)
+### Modified Loadouts
+- ~ **KORSAN FTO (Submachine Gun, Grenades(+1B), Heavy Pistol, Shock CC Weapon(PS=6))**
+    · weapons + Shock CC Weapon(PS=6)
+    · weapons − Shock CC Weapon(PS=7)
+- ~ **KORSAN FTO (Chain Rifle(+1B), Drop Bears, Heavy Pistol, Shock CC Weapon(PS=6))**
+    · Points: 13 → 14
+    · weapons + Chain Rifle(+1B), Shock CC Weapon(PS=6)
+    · weapons − Chain Rifle, Shock CC Weapon(PS=7)
+- ~ **KORSAN FTO (Boarding Shotgun, Heavy Pistol, Shock CC Weapon(PS=6))**
+    · weapons + Shock CC Weapon(PS=6)
+    · weapons − Shock CC Weapon(PS=7)
+- ~ **KORSAN FTO (Chain Rifle, Contender, Heavy Pistol, Shock CC Weapon(PS=6))**
+    · weapons + Shock CC Weapon(PS=6)
+    · weapons − Shock CC Weapon(PS=7)
+- ~ **KORSAN (Submachine Gun, Grenades(+1B), Heavy Pistol, Shock CC Weapon(PS=6) | Forward Deployment(8"))**
+    · weapons + Shock CC Weapon(PS=6)
+    · weapons − Shock CC Weapon(PS=7)
+- ~ **KORSAN (Boarding Shotgun, Heavy Pistol, Shock CC Weapon(PS=6) | Parachutist(Dep. Zone))**
+    · weapons + Shock CC Weapon(PS=6)
+    · weapons − Shock CC Weapon(PS=7)
 
-## [314] Najjarun Engineers
-*NAJJARUN Engineer*
+### Removed Loadouts
+- − **KORSAN FTO (Chain Rifle(+2B), Heavy Pistol, Shock CC Weapon(PS=7))** (was 14 pts)
+
+## [1759] Burkut, Aerospace Engineering Regiment
+*BURKUT, Aerospace Engineering Regiment*
+
+### Modified Loadouts
+- ~ **BURKUT (Submachine Gun, Light Rocket Launcher(PS=6), D-Charges)**
+    · SWC: 0.5 → 0
+- ~ **BURKUT (Submachine Gun, E/Marat(+1B), Flash Pulse, AP Mine, D-Charges)**
+    · weapons + Flash Pulse
+- ~ **BURKUT (Submachine Gun, Heavy Flamethrower(+1B), Flammenspeer, D-Charges)**
+    · weapons + Flammenspeer
+    · weapons − AP Mine
+
+## [1852] Zeybek Aero-unit
+*ZEYBEK Aero-unit*
 
 ### Base Statline & Skills
-- ~ **Stat / Skill Update** (NAJJARUN Engineer)
-    · equipment + Deactivator
+- ~ **[ZEYBEK Aero-unit]** **Stat / Skill Update** (ZEYBEK Aero-unit)
+    · skills − Super-Jump(3")
+- ~ **[ZEYBEK OPERATOR]** **Stat / Skill Update** (ZEYBEK OPERATOR)
+    · equipment + Albedo(-3)
+    · equipment − Albedo(-6)
+
+### Modified Loadouts
+- ~ **[ZEYBEK Aero-unit] ZEYBEK-1 (Spitfire)**
+    · Points: 33 → 34
+    · weapons + Spitfire
+    · weapons − AP Spitfire, Smoke Grenade Launcher
+- ~ **[ZEYBEK OPERATOR] ZEYBEK-1 OPERATOR (Spitfire, D-Charges, Boarding Pistol)**
+    · Points: 33 → 34
+
+### Added Loadouts
+- + **[ZEYBEK Aero-unit] ZEYBEK-2 (Spitfire, Smoke Grenade Launcher)** (35 pts, SWC 2)
+    · weapons: Spitfire, Smoke Grenade Launcher
+- + **[ZEYBEK OPERATOR] ZEYBEK-2 OPERATOR (Spitfire, D-Charges, Boarding Pistol)** (35 pts)
+    · weapons: Spitfire, D-Charges, Boarding Pistol, CC Weapon
