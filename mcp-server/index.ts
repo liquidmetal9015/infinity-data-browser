@@ -4,11 +4,12 @@ import { z } from "zod";
 import { DatabaseAdapter } from "./DatabaseAdapter.js";
 import { getFireteamBonuses } from "./utils.js";
 import { hydrateUnit } from "./list-utils.js";
-import { ListBuilder } from "./list-builder.js";
+import { ListBuilder, resolveListsFile } from "./list-builder.js";
 import { enrichSkillsWithSummaries } from "./skill-summaries.js";
+import { resolveDataDir } from "./paths.js";
 import type { DatabaseMetadata } from "../shared/types.js";
 
-
+const SERVER_VERSION = "1.1.0";
 
 // Initialize Database
 const db = DatabaseAdapter.getInstance();
@@ -17,7 +18,7 @@ const listBuilder = ListBuilder.getInstance();
 // Create Server
 const server = new McpServer({
     name: "infinity-data-server",
-    version: "1.0.0"
+    version: SERVER_VERSION
 });
 
 // --- RESOURCES ---
@@ -46,7 +47,7 @@ server.resource(
         try {
             const fs = await import('fs/promises');
             const path = await import('path');
-            const dataDir = path.join(process.cwd(), 'data');
+            const dataDir = resolveDataDir();
             const filePath = path.join(dataDir, `${slug}.json`);
 
             const text = await fs.readFile(filePath, 'utf-8');
@@ -91,7 +92,7 @@ server.resource(
     async (uri) => {
         const fs = await import('fs/promises');
         const path = await import('path');
-        const dataDir = path.join(process.cwd(), 'data');
+        const dataDir = resolveDataDir();
         const filePath = path.join(dataDir, 'core-rules-summary.md');
 
         try {
@@ -114,6 +115,35 @@ server.resource(
 );
 
 // --- TOOLS ---
+
+// 0. Server Info
+server.tool(
+    "server_info",
+    "Get MCP server version, game data freshness (generatedAt/sourceVersion), unit/faction/wiki counts, and resolved paths.",
+    {},
+    async () => {
+        if (!db.metadata) await db.init();
+
+        const info = {
+            serverVersion: SERVER_VERSION,
+            dataVersion: db.metadata?.version ?? null,
+            generatedAt: db.metadata?.generatedAt ?? null,
+            sourceVersion: db.metadata?.sourceVersion ?? null,
+            unitCount: db.units.length,
+            factionCount: db.metadata?.factions.length ?? 0,
+            wikiPageCount: db.wikiPages.size,
+            dataDir: db.getDataDir(),
+            listsFile: resolveListsFile(),
+        };
+
+        return {
+            content: [{
+                type: "text",
+                text: JSON.stringify(info, null, 2)
+            }]
+        };
+    }
+);
 
 // 1. Search Units
 server.tool(
@@ -625,25 +655,26 @@ server.tool(
 // 10. Parse Army Code
 server.tool(
     "parse_army_code",
-    "Parse an Infinity Army Code (Base64) into a detailed list analysis. Returns full stats, weapons, and skills for every unit. Use this to analyze lists or compare them.",
+    "Parse an Infinity Army Code (Base64) into a structured list breakdown. Defaults to compact 'summary' mode (totals, combat groups, trooper loadouts and specialist flags); pass detail='full' for complete stats, weapon range bands, and rule summaries. Reports any unresolved unit/option IDs in 'warnings'.",
     {
-        armyCode: z.string().describe("The Base64 army code string")
+        armyCode: z.string().describe("The Base64 army code string"),
+        detail: z.enum(["summary", "full"]).default("summary").describe("Output detail level: 'summary' (compact, default) or 'full' (all stats, weapon range bands, rule summaries)")
     },
-    async ({ armyCode }) => {
+    async ({ armyCode, detail }) => {
         if (!db.metadata) await db.init();
 
         // Dynamic import to avoid initialization issues if modules depend on DB
         const { decodeArmyCode } = await import('../shared/armyCode.js');
-        const { hydrateList } = await import('./list-utils.js');
+        const { hydrateList, summarizeList } = await import('./list-utils.js');
 
         try {
             const decoded = decodeArmyCode(armyCode);
-            const hydrated = hydrateList(decoded);
+            const result = detail === 'full' ? hydrateList(decoded) : summarizeList(decoded);
 
             return {
                 content: [{
                     type: "text",
-                    text: JSON.stringify(hydrated, null, 2)
+                    text: JSON.stringify(result, null, 2)
                 }]
             };
         } catch (e) {
@@ -672,7 +703,7 @@ server.tool(
         // Load classifieds data
         const fs = await import('fs/promises');
         const path = await import('path');
-        const dataDir = path.join(process.cwd(), 'data');
+        const dataDir = resolveDataDir();
         const classifiedsPath = path.join(dataDir, 'classifieds.json');
 
         let classifieds: Array<{
@@ -1278,6 +1309,7 @@ server.tool(
         profileId: z.number().optional().describe("Specific profile ID (optional, rarely needed)")
     },
     async ({ unitSlug, groupNumber, optionId, profileId }) => {
+        if (!db.metadata) await db.init();
         try {
             const status = listBuilder.addUnit(unitSlug, groupNumber, optionId, profileId);
             return { content: [{ type: "text", text: JSON.stringify(status, null, 2) }] };
@@ -1296,6 +1328,7 @@ server.tool(
         slotIndex: z.number().describe("Index of the unit in the group (0-based)")
     },
     async ({ groupNumber, slotIndex }) => {
+        if (!db.metadata) await db.init();
         try {
             const status = listBuilder.removeUnit(groupNumber, slotIndex);
             return { content: [{ type: "text", text: JSON.stringify(status, null, 2) }] };
@@ -1311,6 +1344,7 @@ server.tool(
     "Get current list status: points, SWC, orders, and validation issues.",
     {},
     async () => {
+        if (!db.metadata) await db.init();
         try {
             const status = listBuilder.getStatus();
             return { content: [{ type: "text", text: JSON.stringify(status, null, 2) }] };
@@ -1326,6 +1360,7 @@ server.tool(
     "Generate a shareable army code for the current list.",
     {},
     async () => {
+        if (!db.metadata) await db.init();
         try {
             const code = listBuilder.generateCode();
             return {

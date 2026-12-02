@@ -3,6 +3,9 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "scripts": {
     "generate:types": "cd backend-ts && npm run export:openapi && cd .. && openapi-typescript openapi.json -o src/types/schema.d.ts",
     "etl": "tsx scripts/process-data.ts",
@@ -15,6 +18,7 @@
     "lint:css-modules-only": "! find src/components src/pages -name '*.css' ! -name '*.module.css' | grep -q . || (echo 'ERROR: Use .module.css for component/page styles' && exit 1)",
     "preview": "vite preview",
     "test": "vitest",
+    "test:mcp": "vitest run --config mcp-server/vitest.config.ts",
     "test:e2e": "playwright test",
     "diff:run": "bash update_diffs/run-pipeline.sh",
     "diff:deploy": "npx gh-pages -d update_diffs/html -r git@github.com:liquidmetal9015/infinity-changelog-host.git -b main"

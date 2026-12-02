@@ -1,3 +1,4 @@
 #!/bin/bash
-cd /home/clindbeck9/infinity-data
-/home/clindbeck9/.nvm/versions/node/v20.19.5/bin/npm run mcp --silent
+set -euo pipefail
+cd "$(dirname "$0")"
+exec npm run mcp --silent

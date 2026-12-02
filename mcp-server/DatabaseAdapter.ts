@@ -6,6 +6,7 @@ import path from 'path';
 import type { WikiPage, ITSRules } from './types.js';
 import { BaseDatabase } from '../shared/BaseDatabase.js';
 import type { ProcessedFactionFile, ProcessedMetadataFile, ProcessedFactionsFile } from '../shared/game-model.js';
+import { resolveDataDir } from './paths.js';
 
 export class DatabaseAdapter extends BaseDatabase {
     private static instance: DatabaseAdapter;
@@ -21,8 +22,12 @@ export class DatabaseAdapter extends BaseDatabase {
 
     constructor() {
         super();
-        this.dataDir = path.join(process.cwd(), 'data');
+        this.dataDir = resolveDataDir();
         this.processedDir = path.join(this.dataDir, 'processed');
+    }
+
+    getDataDir(): string {
+        return this.dataDir;
     }
 
     static getInstance(): DatabaseAdapter {
