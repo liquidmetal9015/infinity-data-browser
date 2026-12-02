@@ -159,13 +159,34 @@ export function decodeArmyCode(armyCode: string): DecodedArmyList {
 
         const members: DecodedMember[] = [];
         for (let j = 0; j < memberCount; j++) {
-            offset.value++; // Leading separator
+            offset.value++; // Leading separator (0x00)
 
             const unitId = readVLI(view, offset);
             const groupChoice = readVLI(view, offset);
             const optionChoice = readVLI(view, offset);
 
-            offset.value++; // Trailing terminator
+            offset.value++; // First trailing byte (0x00 terminator)
+
+            // Current official CB Army codes (ITS18 / Team-Ops era) append a second
+            // trailing 0x00 byte per member (empty upgrade/spec-ops marker).
+            // Consume it when present while remaining backwards-compatible with
+            // legacy 1-byte-trailer codes:
+            //   - Mid-group: next member starts with [0x00 sep, unitId >= 1], so two
+            //     consecutive 0x00s mean [2nd trailer 0x00, next sep 0x00].
+            //   - End-of-group: next group starts with groupNumber >= 1 (never 0x00),
+            //     or EOF if last group, so a trailing 0x00 is always the 2nd trailer.
+            const hasMoreMembers = j < memberCount - 1;
+            if (hasMoreMembers) {
+                if (
+                    offset.value + 1 < bytes.length &&
+                    view.getUint8(offset.value) === 0x00 &&
+                    view.getUint8(offset.value + 1) === 0x00
+                ) {
+                    offset.value++;
+                }
+            } else if (offset.value < bytes.length && view.getUint8(offset.value) === 0x00) {
+                offset.value++;
+            }
 
             members.push({ unitId, groupChoice, optionChoice });
         }
@@ -215,7 +236,7 @@ export function encodeArmyList(
             bytes.push(...writeVLI(getUnitId(listUnit.unit)));
             bytes.push(...writeVLI(listUnit.profileGroupId));
             bytes.push(...writeVLI(listUnit.optionId));
-            bytes.push(0x00);
+            bytes.push(0x00, 0x00);
         });
     });
 

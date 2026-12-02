@@ -253,3 +253,65 @@ describe('armyCode - edge cases', () => {
         expect(decoded.armyName).toBe('URL Test');
     });
 });
+
+describe('armyCode - real official Infinity Army codes (ITS18 2-byte trailer)', () => {
+    const OFFICIAL_CODES = [
+        {
+            label: 'Squalos & Redeye',
+            code: 'axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlESBTcXVhbG9zICYgUmVkZXllgSwCAQEACgCGcwEBAAAAEAECAAAAhyABBAAAAIcYAQEAAACHDAEFAAAAhxUBAQAAAIcVAQEAAAAkAQMAAAAmAQEAAACDpwECAAACAQAFAIcQAQMAAACHCwEHAAAAhwsBCQAAAIcPAQQAAACGIgEEAAA%3D',
+            groupSizes: [10, 5],
+            expectedUnitIds: [1651, 16, 1824, 1816],
+        },
+        {
+            label: 'Dual Tag + Midfield (previously threw DataView out-of-bounds)',
+            code: 'axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlE0R1YWwgVGFnICsgTWlkZmllbGSBLAIBAQAHACQBAwAAAIcVAQUAAACHFQEFAAAAhxUBBQAAAIcVAQUAAAAhAQQAAAAQAQIAAAIBAAcAhnMBAwAAABABAgAAACQBAwAAAIOnAQIAAAATAQEAAAAPAQEAAAAlAQEAAA%3D%3D',
+            groupSizes: [7, 7],
+            expectedUnitIds: [1651, 16, 1813],
+        },
+        {
+            label: 'Main Beantown List (previously threw DataView out-of-bounds)',
+            code: 'axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlEk1haW4gQmVhbnRvd24gTGlzdIEsAgEBAAoAhxcBBAAAAIcLAQkAAACHCwEHAAAAhwwBBQAAAIcVAQEAAACHFQEBAAAAhxIBAwAAAIcRAQQAAACHEwECAAAAEAECAAACAQAFAIcVAQUAAACHFQEFAAAAhw8BBAAAAIYiAQMAAAAmAQEAAA%3D%3D',
+            groupSizes: [10, 5],
+            expectedUnitIds: [1815, 1803, 1804, 1813],
+        },
+        {
+            label: 'Square List 2',
+            code: 'axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlDVNxdWFyZSBMaXN0IDKBLAIBAQAIAIcMAQUAAACHFQEBAAAAh1IBAQAAAIcTAQIAAACHEQEEAAAALgECAAAAhyABAwAAAIcYAQIAAAIBAAYAhxcBBAAAAIcLAQoAAACHCwEJAAAAhxABAwAAACYBAQAAABMBAQAA',
+            groupSizes: [8, 6],
+            expectedUnitIds: [1804, 1813, 1874, 1816],
+        },
+    ];
+
+    for (const fixture of OFFICIAL_CODES) {
+        it(`decodes and byte-for-byte re-encodes "${fixture.label}"`, () => {
+            const decoded = decodeArmyCode(fixture.code);
+            expect(decoded.factionSlug).toBe('kestrel-colonial-force');
+            expect(decoded.maxPoints).toBe(300);
+            expect(decoded.combatGroups.map(g => g.members.length)).toEqual(fixture.groupSizes);
+
+            const allUnitIds = decoded.combatGroups.flatMap(g => g.members.map(m => m.unitId));
+            for (const expectedId of fixture.expectedUnitIds) {
+                expect(allUnitIds).toContain(expectedId);
+            }
+
+            // Re-encoding should match the official base64 payload byte-for-byte
+            const reEncoded = encodeArmyList(
+                {
+                    factionId: decoded.factionId,
+                    name: decoded.armyName,
+                    pointsLimit: decoded.maxPoints,
+                    groups: decoded.combatGroups.map(g => ({
+                        units: g.members.map(m => ({
+                            unit: mockUnit(m.unitId),
+                            profileGroupId: m.groupChoice,
+                            optionId: m.optionChoice,
+                        })),
+                    })),
+                },
+                decoded.factionSlug,
+                (u) => u.id
+            );
+            expect(reEncoded).toBe(decodeURIComponent(fixture.code));
+        });
+    }
+});

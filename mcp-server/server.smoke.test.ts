@@ -172,6 +172,29 @@ describe('MCP Server stdio smoke test (launched outside repo root)', () => {
         expect(badSummary.warnings.length).toBeGreaterThan(0);
         expect(badSummary.warnings[0]).toContain('30000');
 
+        // 6. parse_army_code decodes real official CB Army codes with zero warnings
+        const officialSqualosRedeye =
+            'axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlESBTcXVhbG9zICYgUmVkZXllgSwCAQEACgCGcwEBAAAAEAECAAAAhyABBAAAAIcYAQEAAACHDAEFAAAAhxUBAQAAAIcVAQEAAAAkAQMAAAAmAQEAAACDpwECAAACAQAFAIcQAQMAAACHCwEHAAAAhwsBCQAAAIcPAQQAAACGIgEEAAA%3D';
+        const officialSummary = parseToolJson<{
+            factionSlug: string;
+            points: number;
+            swc: number;
+            trooperCount: number;
+            warnings: string[];
+            groups: Array<{ units: Array<{ name: string }> }>;
+        }>(await session1.client.callTool({
+            name: 'parse_army_code',
+            arguments: { armyCode: officialSqualosRedeye },
+        }));
+        expect(officialSummary.factionSlug).toBe('kestrel-colonial-force');
+        expect(officialSummary.trooperCount).toBe(15);
+        expect(officialSummary.points).toBeGreaterThanOrEqual(295);
+        expect(officialSummary.swc).toBeLessThanOrEqual(6);
+        expect(officialSummary.warnings).toEqual([]);
+        const officialUnitNames = officialSummary.groups.flatMap(g => g.units.map(u => u.name.toLowerCase()));
+        expect(officialUnitNames.some(n => n.includes('squalos'))).toBe(true);
+        expect(officialUnitNames.some(n => n.includes('redeye'))).toBe(true);
+
         // Close session 1
         await session1.client.close();
         cleanups.pop();

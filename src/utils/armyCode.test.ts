@@ -38,11 +38,10 @@ describe('armyCode.ts', () => {
     });
 
     describe('Round-trip (decode -> encode)', () => {
-        it('should maintain consistency for Kestrel lists', () => {
-            const code = 'axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlFktlc3RyZWwgQ29sb25pYWwgRm9yY2WBLAIBAQAKAIcXAQQAAIcLAQkAAIcLAQcAAIcMAQUAAIcVAQEAAIcVAQEAAIcPAQQAAIcQAQMAAIcTAQIAABABAgACAQAFAIcVAQUAAIcVAQUAAIYiAQQAACYBAQAAhyABAwA=';
+        it('should maintain byte-for-byte consistency for current official Kestrel codes', () => {
+            const code = 'axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlDVNxdWFyZSBMaXN0IDKBLAIBAQAIAIcMAQUAAACHFQEBAAAAh1IBAQAAAIcTAQIAAACHEQEEAAAALgECAAAAhyABAwAAAIcYAQIAAAIBAAYAhxcBBAAAAIcLAQoAAACHCwEJAAAAhxABAwAAACYBAQAAABMBAQAA';
             const decoded = decodeArmyCode(code);
 
-            // Mock a list object from decoded
             const mockList: ArmyList = {
                 id: 'test',
                 name: decoded.armyName,
@@ -69,8 +68,34 @@ describe('armyCode.ts', () => {
             };
 
             const reEncoded = encodeArmyList(mockList, decoded.factionSlug, (u) => u.id);
-            expect(decoded.armyName).toBe('Kestrel Colonial Force');
+            expect(decoded.armyName).toBe('Square List 2');
             expect(reEncoded).toBe(code);
+        });
+
+        it('should decode legacy 1-byte-trailer Kestrel codes and preserve all members on re-encode', () => {
+            const legacyCode = 'axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlFktlc3RyZWwgQ29sb25pYWwgRm9yY2WBLAIBAQAKAIcXAQQAAIcLAQkAAIcLAQcAAIcMAQUAAIcVAQEAAIcVAQEAAIcPAQQAAIcQAQMAAIcTAQIAABABAgACAQAFAIcVAQUAAIcVAQUAAIYiAQQAACYBAQAAhyABAwA=';
+            const decoded = decodeArmyCode(legacyCode);
+            expect(decoded.armyName).toBe('Kestrel Colonial Force');
+            expect(decoded.combatGroups[0].members).toHaveLength(10);
+            expect(decoded.combatGroups[1].members).toHaveLength(5);
+
+            const reEncoded = encodeArmyList(
+                {
+                    factionId: decoded.factionId,
+                    name: decoded.armyName,
+                    pointsLimit: decoded.maxPoints,
+                    groups: decoded.combatGroups.map(g => ({
+                        units: g.members.map(m => ({
+                            unit: { id: m.unitId } as Unit,
+                            profileGroupId: m.groupChoice,
+                            optionId: m.optionChoice,
+                        })),
+                    })),
+                },
+                decoded.factionSlug,
+                (u) => u.id
+            );
+            expect(decodeArmyCode(reEncoded)).toEqual(decoded);
         });
     });
 });
