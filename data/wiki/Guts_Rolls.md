@@ -30,7 +30,17 @@ EFFECTS
         *   The danger zone or Area of Effect of Attacks that did not require LoF.
     *   If this is not possible, the Trooper must move up to 2 inches to gain [Total or Partial Cover](/Cover "Cover") from all attackers.
     *   If the two previous options are not possible, the Trooper must go [Prone](/Prone "Prone"), facing in any direction its player chooses
+
+**Update** _PDF 5.3, September 2026_  
+
+*   When checking the enemy LoF or Area of Effect, the enemy LoF is only checked from the positions that the Enemy or Enemies attacked from, and no other positions.
+
+Show original text.
+
+**Original**  
+
 *   Check the enemy LoF or Area of Effect from the Trooper's final position at the end of the Order, when the Guts Roll is made.
+
 *   When checking the enemy's LoF or Area of Effect, if the Trooper is already outside them and the Guts Roll is failed, the Trooper enters Prone State, facing in a direction of the player's choice.
 *   This movement of a failed Guts Roll:
     *   Does **not** generate [AROs](/ARO "ARO") or activate [Deployable](/Deployable "Deployable") Weapons or Equipment.
@@ -48,6 +58,15 @@ Attacks that have no PS value and do not cause any State do not require a Guts R
 REMEMBER
 
 Troopers in [Engaged State](/Engaged_State "Engaged State") do not make Guts Rolls.
+
+  
+
+SEE ALSO
+
+**[General Movement Rules](/General_Movement_Rules "General Movement Rules")**
+
+*   When \[...\] moving after failing a Guts Roll, a Trooper may enter or leave [Prone State](/Prone_State "Prone State") at **either** the start of their Movement **or** the end of their Movement, at no cost.  
+    However, if they move in Prone State, this will reduce the distance they can move.
 
   
 

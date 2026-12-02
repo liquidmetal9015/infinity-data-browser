@@ -83,6 +83,12 @@ Before performing the [CC Attack](/CC_Attack "CC Attack") Roll (or Rolls), the p
 
 ### Close Combat With Multiple Troopers
 
+**Update** _PDF 5.3, September 2026_  
+This rule is applied when 2 or more Troopers are in [Silhouette contact](/Silhouette_contact "Silhouette contact") with the target and any of them is activated.
+
+Show original text.
+
+**Original**  
 This rule is applied when more than 2 Troopers are in [Silhouette contact](/Silhouette_contact "Silhouette contact") with the target and any of them is activated.
 
 #### During the Active Turn

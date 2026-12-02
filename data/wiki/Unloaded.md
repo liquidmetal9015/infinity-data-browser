@@ -6,7 +6,7 @@ Source: https://infinitythewiki.com/Unloaded
 
 * * *
 
-[States](/States "States") | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**[States](/States "States")** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 
@@ -27,8 +27,18 @@ EFFECTS
 
 CANCELLATION
 
+**Update** _PDF 5.3, September 2026_  
+
+*   The Trooper performs the [Reload](/Reload "Reload") Common Skill, which does not require a Roll, while inside the [Zone of Control](/Zone_of_Control "Zone of Control") of an [Allied](/Allied "Allied") Trooper or game element with the [Baggage](/Baggage "Baggage") piece of Equipment, and in a non-[Null](/Null "Null") State.
+*   In the [States Phase](/States_Phase "States Phase"), the Trooper is inside the Zone of Control of an Allied Trooper or game element with the Baggage piece of Equipment, and in a non-Null State.
+
+Show original text.
+
+**Original**  
+
 *   The Trooper performs the [Reload](/Reload "Reload") Common Skill, which does not require a Roll, while inside the [Zone of Control](/Zone_of_Control "Zone of Control") of an [Allied](/Allied "Allied") Trooper with the [Baggage](/Baggage "Baggage") piece of Equipment. The Trooper with Baggage must be in a non-[Null](/Null "Null") State.
 *   In the [States Phase](/States_Phase "States Phase"), the Trooper is inside the Zone of Control of an Allied Trooper with the Baggage piece of Equipment. The Trooper with Baggage must be in a non-Null State.
+
 *   Some scenarios and missions have Scenario Special Rules that allow cancellation of this state. In this case, the player must meet the conditions specified by those rules.
 *   Canceling this state returns all weapons and pieces of Equipment with the [Disposable](/Disposable "Disposable") Trait that the trooper possesses to their full capacity.
 
@@ -42,7 +52,7 @@ CANCELLATION
 
 * * *
 
-[States](/States "States") | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**[States](/States "States")** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 

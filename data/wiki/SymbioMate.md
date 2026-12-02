@@ -2,7 +2,7 @@
 
 Source: https://infinitythewiki.com/SymbioMate
 
-**[Equipment](/Equipment "Equipment")**
+[Common Skills](/Common_Skills "Common Skills") | [Special Skills](/Special_Skills "Special Skills") | **[Equipment](/Equipment "Equipment")**
 
 * * *
 
@@ -55,7 +55,7 @@ If the Sakiel suffers a successful Attack with a weapon loaded with [PARA Ammuni
 
   
 
-**[Equipment](/Equipment "Equipment")**
+[Common Skills](/Common_Skills "Common Skills") | [Special Skills](/Special_Skills "Special Skills") | **[Equipment](/Equipment "Equipment")**
 
 * * *
 

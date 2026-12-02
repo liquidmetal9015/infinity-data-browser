@@ -6,7 +6,7 @@ Source: https://infinitythewiki.com/Game_State
 
 * * *
 
-States | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**States** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 

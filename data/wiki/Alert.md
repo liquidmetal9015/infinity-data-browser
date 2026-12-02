@@ -2,7 +2,7 @@
 
 Source: https://infinitythewiki.com/Alert
 
-**[Common Skills](/Common_Skills "Common Skills")**
+**[Common Skills](/Common_Skills "Common Skills")** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 

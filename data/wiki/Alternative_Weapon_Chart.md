@@ -51,7 +51,8 @@ Contents
 *   [17 SNIPER RIFLES](#SNIPER_RIFLES)
 *   [18 SPITFIRES](#SPITFIRES)
 *   [19 SUBMACHINE GUNS](#SUBMACHINE_GUNS)
-*   [20 UNCATEGORIZED](#UNCATEGORIZED)
+*   [20 THUNDERBOLTS](#THUNDERBOLTS)
+*   [21 UNCATEGORIZED](#UNCATEGORIZED)
 
 BOWS
 ----
@@ -259,6 +260,390 @@ N
 
 CC WEAPONS
 ----------
+
+**Update** _PDF 5.3, September 2026_  
+
+Name
+
+8"
+
+16"
+
+24"
+
+32"
+
+40"
+
+48"
+
+96"
+
+PS
+
+B
+
+[Ammo](/Ammo "Ammo")
+
+Save Attr.
+
+Save Rolls
+
+[Traits](/Traits "Traits")
+
+AP CC Weapon
+
+8
+
+1
+
+AP
+
+ARM/2
+
+1
+
+[CC](/CC_Trait "CC Trait")
+
+AP+DA CC Weapon
+
+8
+
+1
+
+AP+DA
+
+ARM/2
+
+2
+
+[Anti-materiel](/Anti-materiel "Anti-materiel"), [CC](/CC_Trait "CC Trait")
+
+AP+EXP CC Weapon
+
+8
+
+1
+
+AP+EXP
+
+ARM/2
+
+3
+
+[Anti-materiel](/Anti-materiel "Anti-materiel"), [CC](/CC_Trait "CC Trait")
+
+AP+Shock CC Weapon
+
+8
+
+1
+
+AP+SHOCK
+
+ARM/2
+
+1
+
+[CC](/CC_Trait "CC Trait")
+
+AP+T2 CC Weapon
+
+8
+
+1
+
+AP+T2
+
+ARM/2
+
+1
+
+[Anti-materiel](/Anti-materiel "Anti-materiel"), [CC](/CC_Trait "CC Trait")
+
+CC Weapon
+
+8
+
+1
+
+N
+
+ARM
+
+1
+
+[CC](/CC_Trait "CC Trait")
+
+[Chest Mines](/Chest_Mines "Chest Mines") (BS Mode)
+
+7
+
+1
+
+SHOCK
+
+ARM
+
+1
+
+[Intuitive Attack](/Intuitive_Attack_Trait "Intuitive Attack Trait"), [Disposable (2)](/Disposable_\(2\) "Disposable (2)"), [Double Shot](/Double_Shot "Double Shot"), [Direct Template (Small Teardrop)](/Direct_Template_\(Small_Teardrop\) "Direct Template (Small Teardrop)"), \[\*\]
+
+[Chest Mines](/Chest_Mines "Chest Mines") (CC Mode)
+
+7
+
+1
+
+SHOCK
+
+ARM
+
+1
+
+[CC Attack (+3)](/CC_Attack_\(%2B3\) "CC Attack (+3)"), [Disposable (2)](/Disposable_\(2\) "Disposable (2)"), \[\*\]
+
+DA CC Weapon
+
+8
+
+1
+
+DA
+
+ARM
+
+2
+
+[Anti-materiel](/Anti-materiel "Anti-materiel"), [CC](/CC_Trait "CC Trait")
+
+E/M CC Weapon
+
+8
+
+1
+
+N+E/M
+
+BTS/2
+
+2
+
+[CC](/CC_Trait "CC Trait"), \[\*\*\]
+
+EXP CC Weapon
+
+8
+
+1
+
+EXP
+
+ARM
+
+3
+
+[Anti-materiel](/Anti-materiel "Anti-materiel"), [CC](/CC_Trait "CC Trait")
+
+[Kobra Pistol](/Mixed_Weapons "Mixed Weapons") (BS Mode)
+
++3
+
+0
+
+\-6
+
+\--
+
+\--
+
+\--
+
+\--
+
+7
+
+2
+
+SHOCK
+
+ARM
+
+1
+
+\[\*\]
+
+[Kobra Pistol](/Mixed_Weapons "Mixed Weapons") (CC Mode)
+
+7
+
+1
+
+DA
+
+ARM
+
+2
+
+[Anti-materiel](/Anti-materiel "Anti-materiel"), [CC](/CC_Trait "CC Trait"), \[\*\]
+
+Monofilament CC Weapon
+
+8
+
+1
+
+N
+
+ARM=0
+
+1
+
+[CC](/CC_Trait "CC Trait"), [State:](/State_Trait "State Trait") [Dead](/Dead "Dead")
+
+PARA CC Weapon
+
+\--
+
+1
+
+PARA
+
+PH-6
+
+1
+
+[CC](/CC_Trait "CC Trait"), [State:](/State_Trait "State Trait") [Immobilized-A](/Immobilized-A "Immobilized-A"), [Non-Lethal](/Non-Lethal "Non-Lethal")
+
+Shock CC Weapon
+
+8
+
+1
+
+SHOCK
+
+ARM
+
+1
+
+[CC](/CC_Trait "CC Trait")
+
+T2 CC Weapon
+
+8
+
+1
+
+T2
+
+ARM
+
+1
+
+[Anti-materiel](/Anti-materiel "Anti-materiel"), [CC](/CC_Trait "CC Trait")
+
+[Trench-Hammer](/Trench-Hammer "Trench-Hammer") (BS Mode)
+
+0
+
+\--
+
+\--
+
+\--
+
+\--
+
+\--
+
+\--
+
+6
+
+1
+
+DA
+
+ARM
+
+2
+
+[Anti-materiel](/Anti-materiel "Anti-materiel"), [BS Weapon (PH)](/BS_Weapon_\(PH\) "BS Weapon (PH)"), \[\*\]
+
+[Trench-Hammer](/Trench-Hammer "Trench-Hammer") (CC Mode)
+
+6
+
+1
+
+DA
+
+ARM
+
+2
+
+[Anti-materiel](/Anti-materiel "Anti-materiel"), [CC](/CC_Trait "CC Trait"), \[\*\]
+
+Viral CC Weapon
+
+8
+
+1
+
+N
+
+BTS
+
+1
+
+[BioWeapon (DA+Shock)](/BioWeapon "BioWeapon"), [CC](/CC_Trait "CC Trait")
+
+[Vorpal CC Weapon](/Vorpal_CC_Weapon "Vorpal CC Weapon") (BS Mode)
+
++3
+
+\--
+
+\--
+
+\--
+
+\--
+
+\--
+
+\--
+
+8
+
+1
+
+N
+
+ARM=0
+
+1
+
+[BS Weapon (PH)](/BS_Weapon_\(PH\) "BS Weapon (PH)"), [State:](/State_Trait "State Trait") [Dead](/Dead "Dead"), \[\*\]
+
+[Vorpal CC Weapon](/Vorpal_CC_Weapon "Vorpal CC Weapon") (CC Mode)
+
+8
+
+1
+
+N
+
+ARM=0
+
+1
+
+[CC](/CC_Trait "CC Trait"), [State:](/State_Trait "State Trait") [Dead](/Dead "Dead"), \[\*\]
+
+Show original text.
+
+**Original**  
 
 Name
 
@@ -1508,6 +1893,8 @@ ARM
 MARKSMAN RIFLES
 ---------------
 
+**Update** _PDF 5.3, September 2026_  
+
 Name
 
 8"
@@ -1559,6 +1946,34 @@ AP Marksman Rifle
 AP
 
 ARM/2
+
+1
+
+[Suppressive Fire](/Suppressive_Fire_Trait "Suppressive Fire Trait")
+
+Breaker Marksman Rifle
+
+\-3
+
++3
+
++3
+
+\-3
+
+\-3
+
+\-6
+
+\--
+
+7
+
+3
+
+AP
+
+BTS/2
 
 1
 
@@ -2347,6 +2762,416 @@ ECLIPSE
 PISTOLS
 -------
 
+**Update** _PDF 5.3, September 2026_  
+
+Name
+
+8"
+
+16"
+
+24"
+
+32"
+
+40"
+
+48"
+
+96"
+
+PS
+
+B
+
+[Ammo](/Ammo "Ammo")
+
+Save Attr.
+
+Save Rolls
+
+[Traits](/Traits "Traits")
+
+AP Heavy Pistol
+
++3
+
+0
+
+\-6
+
+\--
+
+\--
+
+\--
+
+\--
+
+6
+
+2
+
+AP
+
+ARM/2
+
+1
+
+Assault Pistol
+
++3
+
+0
+
+\-6
+
+\--
+
+\--
+
+\--
+
+\--
+
+7
+
+4
+
+N
+
+ARM
+
+1
+
+Boarding Pistol (Blast Mode)
+
+7
+
+1
+
+N
+
+ARM
+
+1
+
+[Intuitive Attack](/Intuitive_Attack_Trait "Intuitive Attack Trait"), [Direct Template (Small Teardrop)](/Direct_Template_\(Small_Teardrop\) "Direct Template (Small Teardrop)")
+
+Boarding Pistol (Hit Mode)
+
++3
+
+0
+
+\-6
+
+\--
+
+\--
+
+\--
+
+\--
+
+7
+
+2
+
+N
+
+ARM
+
+1
+
+Breaker Pistol
+
++3
+
+0
+
+\-6
+
+\--
+
+\--
+
+\--
+
+\--
+
+8
+
+2
+
+AP
+
+BTS/2
+
+1
+
+Heavy Pistol
+
++3
+
+0
+
+\-6
+
+\--
+
+\--
+
+\--
+
+\--
+
+6
+
+2
+
+SHOCK
+
+ARM
+
+1
+
+[Kobra Pistol](/Mixed_Weapons "Mixed Weapons") (BS Mode)
+
++3
+
+0
+
+\-6
+
+\--
+
+\--
+
+\--
+
+\--
+
+7
+
+2
+
+SHOCK
+
+ARM
+
+1
+
+\[\*\]
+
+[Kobra Pistol](/Mixed_Weapons "Mixed Weapons") (CC Mode)
+
+7
+
+1
+
+DA
+
+ARM
+
+2
+
+[Anti-materiel](/Anti-materiel "Anti-materiel"), [CC](/CC_Trait "CC Trait"), \[\*\]
+
+MULTI Pistol (Anti-materiel Mode)
+
++3
+
+0
+
+\-6
+
+\--
+
+\--
+
+\--
+
+\--
+
+7
+
+1
+
+DA
+
+ARM
+
+2
+
+[Anti-materiel](/Anti-materiel "Anti-materiel")
+
+MULTI Pistol (AP Mode)
+
++3
+
+0
+
+\-6
+
+\--
+
+\--
+
+\--
+
+\--
+
+7
+
+2
+
+AP
+
+ARM/2
+
+1
+
+MULTI Pistol (Shock Mode)
+
++3
+
+0
+
+\-6
+
+\--
+
+\--
+
+\--
+
+\--
+
+7
+
+2
+
+SHOCK
+
+ARM
+
+1
+
+Pistol
+
++3
+
+0
+
+\-6
+
+\--
+
+\--
+
+\--
+
+\--
+
+9
+
+2
+
+N
+
+ARM
+
+1
+
+Silenced Pistol
+
++3
+
+0
+
+\-6
+
+\--
+
+\--
+
+\--
+
+\--
+
+8
+
+2
+
+AP+SHOCK
+
+BTS/2
+
+1
+
+[Silent (-6)](/Silent "Silent")
+
+Stun Pistol
+
++3
+
+0
+
+\-6
+
+\--
+
+\--
+
+\--
+
+\--
+
+8
+
+2
+
+STUN
+
+BTS
+
+1
+
+[Non-Lethal](/Non-Lethal "Non-Lethal"), [State:](/State_Trait "State Trait") [Stunned](/Stunned "Stunned")
+
+Viral Pistol
+
++3
+
+0
+
+\-6
+
+\--
+
+\--
+
+\--
+
+\--
+
+8
+
+2
+
+N
+
+BTS
+
+1
+
+[BioWeapon (DA+Shock)](/BioWeapon "BioWeapon")
+
+Show original text.
+
+**Original**  
+
 Name
 
 8"
@@ -2756,6 +3581,8 @@ BTS
 RED FURIES
 ----------
 
+**Update** _Mazebreaker, May 2026_  
+
 Name
 
 8"
@@ -2783,6 +3610,34 @@ Save Attr.
 Save Rolls
 
 [Traits](/Traits "Traits")
+
+AP Red Fury
+
+0
+
++3
+
++3
+
+\-3
+
+\-3
+
+\-6
+
+\--
+
+7
+
+4
+
+AP
+
+ARM/2
+
+1
+
+[Suppressive Fire](/Suppressive_Fire_Trait "Suppressive Fire Trait")
 
 MULTI Red Fury (Anti-materiel Mode)
 
@@ -4256,6 +5111,93 @@ ARM
 
   
 
+**Update** _PDF 5.3, September 2026_  
+
+THUNDERBOLTS
+------------
+
+Name
+
+8"
+
+16"
+
+24"
+
+32"
+
+40"
+
+48"
+
+96"
+
+PS
+
+B
+
+[Ammo](/Ammo "Ammo")
+
+Save Attr.
+
+Save Rolls
+
+[Traits](/Traits "Traits")
+
+AP Thunderbolt
+
+\-3
+
+0
+
++3
+
++3
+
+0
+
+0
+
+\--
+
+6
+
+2
+
+N
+
+ARM/2
+
+1
+
+Thunderbolt
+
+\-3
+
+0
+
++3
+
++3
+
+0
+
+0
+
+\--
+
+6
+
+2
+
+N
+
+ARM
+
+1
+
+  
+
 UNCATEGORIZED
 -------------
 
@@ -4889,32 +5831,6 @@ ARM/2
 
 \[\*\*\*\]
 
-Thunderbolt
-
-\-3
-
-0
-
-+3
-
-+3
-
-0
-
-0
-
-\--
-
-6
-
-2
-
-N
-
-ARM
-
-1
-
 Uragan MRL (Blast Mode)
 
 \-3
@@ -4982,6 +5898,7 @@ SEE ALSO
 
 *   **[Ranged Weapon Profile](/Ranged_Weapon_Profile "Ranged Weapon Profile")**
 *   **[Melee Weapon Profile](/Melee_Weapon_Profile "Melee Weapon Profile")**
+*   **[Mixed Weapons](/Mixed_Weapons "Mixed Weapons")**
 *   **[Weapon Chart](/Weapon_Chart "Weapon Chart")**
 *   **Alternative Weapon Chart**
 

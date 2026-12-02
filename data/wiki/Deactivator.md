@@ -2,7 +2,7 @@
 
 Source: https://infinitythewiki.com/Deactivator
 
-**[Equipment](/Equipment "Equipment")**
+[Common Skills](/Common_Skills "Common Skills") | [Special Skills](/Special_Skills "Special Skills") | **[Equipment](/Equipment "Equipment")**
 
 * * *
 
@@ -95,7 +95,7 @@ Deactivators can also be used to **[Activate Disco Balls](/Disco_Baller#Activate
 
   
 
-**[Equipment](/Equipment "Equipment")**
+[Common Skills](/Common_Skills "Common Skills") | [Special Skills](/Special_Skills "Special Skills") | **[Equipment](/Equipment "Equipment")**
 
 * * *
 

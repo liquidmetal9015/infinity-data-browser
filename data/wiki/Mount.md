@@ -20,8 +20,19 @@ Source: https://infinitythewiki.com/Mount
 *   After Moving one of your models, you can leave it facing any direction.
 *   A Trooper's Movement ends automatically whenever he enters [Silhouette contact](/Silhouette_contact "Silhouette contact") with an enemy, even if the specified movement route is cut short as a result.
 *   In order to pass between an Enemy Trooper and an obstacle without entering Silhouette contact, the space in between must be wider than your Trooper's base.
+
+**Update** _PDF 5.3, September 2026_  
+
+*   When performing a Skill or ARO **with the Movement Label** (except for [Jump](/Jump "Jump") and [Berserk](/Berserk "Berserk")), or when moving after failing a [Guts Roll](/Guts_Roll "Guts Roll"), a Trooper may enter or leave [Prone State](/Prone_State "Prone State") at **either** the start of their Movement **or** the end of their Movement, at no cost.  
+    However, if they move in Prone State, this will reduce the distance they can move.
+
+Show original text.
+
+**Original**  
+
 *   When performing a Short Skill or ARO **with the [Movement Label](/Movement_Label "Movement Label")** (except for [Jump](/Jump "Jump")) _[(See FAQs.)](#FAQs)_, or when moving after failing a [Guts Roll](/Guts_Roll "Guts Roll"), a Trooper may enter or leave [Prone State](/Prone_State "Prone State") at **either** the start of their Movement **or** the end of their Movement, at no cost.  
     However, if they move in Prone State, this will reduce the distance they can move.
+
 *   Independently of the type of movement performed (Move, Jump, Climb, etc.), the movement cannot, in any way, cause the Trooper to fall. If the Trooper cannot reach a new location with their Move, Jump, Climb... they do not perform the movement and they perform an [Idle](/Idle "Idle") instead.
 *   Once declared, Troopers always reach the end of their Movement, even if they enter a [Null](/Null "Null") or [Immobilized](/Immobilized "Immobilized") State due to successful enemy Attacks along the way.
 
@@ -62,7 +73,9 @@ During a single movement, a Trooper can vault up or down multiple levels that ar
 
 Movement Sequence and Final Facing
 
-![eng-general-movement-facing-v2.jpg](https://assets.corvusbelli.net/wiki/n5/eng-general-movement-facing-v2.jpg) After making their movement, the Trooper can face in any direct the player chooses.
+![eng-general-movement-facing-v2.jpg](https://assets.corvusbelli.net/wiki/n5/eng-general-movement-facing-v2.jpg) _September 2026: Minor text changes in N5.3._
+
+After making their movement, the Trooper can face in any direction the player chooses.
 
 Therefore, at the end of the movement in the first image, the player turns the Model to face in any direction, without moving it from its final position.
 

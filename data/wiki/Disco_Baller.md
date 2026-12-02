@@ -133,7 +133,7 @@ EFFECTS
 
 **Update** _PDF 5.2, October 2025_  
 
-*   If the DiscoBall is destroyed remove the Circular Template from the game table.
+*   If the Disco Ball is destroyed remove the Circular Template from the game table.
 
   
 
@@ -151,6 +151,18 @@ A: The Trooper that declared Place Deployable may place the Deployable in a diff
 This also applies to weapons that place a Deployable Weapon or Equipment on a successful Roll, such as Disco Ballers, Pitchers, and Drop Bears (BS Mode).
 
 _Related Pages: Disco Baller, [Drop Bears](/Drop_Bears "Drop Bears"), [Mine Dispenser](/Mine_Dispenser "Mine Dispenser"), [Pitcher](/Pitcher "Pitcher"), [Place Deployable](/Place_Deployable "Place Deployable")_
+
+  
+
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: Can you fire a Deployable at a vertical surface?**
+
+A: The Token must be fully supported by the surface it will be placed on and it cannot be placed on a vertical surface.
+
+_Related Pages: Disco Baller, [Drop Bears](/Drop_Bears "Drop Bears"), [Mine Dispenser](/Mine_Dispenser "Mine Dispenser"), [Pitcher](/Pitcher "Pitcher")_
 
   
 

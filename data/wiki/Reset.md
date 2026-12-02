@@ -2,7 +2,7 @@
 
 Source: https://infinitythewiki.com/Reset
 
-**[Common Skills](/Common_Skills "Common Skills")**
+**[Common Skills](/Common_Skills "Common Skills")** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 
@@ -40,7 +40,7 @@ A Reset only allows Face to Face Rolls against [Comms Attacks](/Comms_Attacks "C
 
   
 
-**[Common Skills](/Common_Skills "Common Skills")**
+**[Common Skills](/Common_Skills "Common Skills")** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 

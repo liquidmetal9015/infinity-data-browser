@@ -6,7 +6,7 @@ Source: https://infinitythewiki.com/Isolated_State
 
 * * *
 
-[States](/States "States") | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**[States](/States "States")** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 
@@ -56,11 +56,26 @@ SEE ALSO
 
   
 
+FAQs
+----
+
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: If a Trooper's Hacking Device has a Firewall, when do the Firewall MODs apply?**
+
+A: The Firewall MODs apply to any Comms Attack made against the Trooper, unless their Hacking Device has been disabled, for example by being in Isolated State or any Null State.
+
+_Related Pages: [Firewall](/Firewall "Firewall"), [Hacking Device](/Hacking_Device "Hacking Device"), Isolated State_
+
+  
+
 **[Game States and Glossary](/Game_States_and_Glossary "Game States and Glossary")**
 
 * * *
 
-[States](/States "States") | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**[States](/States "States")** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 

@@ -8,7 +8,7 @@ Source: https://infinitythewiki.com/Jump
 
 [Moving and Measuring](/Moving_and_Measuring "Moving and Measuring") | [Move](/Move "Move") | [General Movement Rules](/General_Movement_Rules "General Movement Rules") | [Cautious Movement](/Cautious_Movement "Cautious Movement") | [Climb](/Climb "Climb") | Jump
 
-**[Common Skills](/Common_Skills "Common Skills")**
+**[Common Skills](/Common_Skills "Common Skills")** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 
@@ -129,7 +129,7 @@ _Related Pages: [Climb](/Climb "Climb"), [Climbing Plus](/Climbing_Plus "Climbin
 
 [Moving and Measuring](/Moving_and_Measuring "Moving and Measuring") | [Move](/Move "Move") | [General Movement Rules](/General_Movement_Rules "General Movement Rules") | [Cautious Movement](/Cautious_Movement "Cautious Movement") | [Climb](/Climb "Climb") | Jump
 
-**[Common Skills](/Common_Skills "Common Skills")**
+**[Common Skills](/Common_Skills "Common Skills")** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 

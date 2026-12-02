@@ -6,7 +6,7 @@ Source: https://infinitythewiki.com/Immobilized-B_State
 
 * * *
 
-[States](/States "States") | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**[States](/States "States")** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 
@@ -34,6 +34,39 @@ CANCELLATION
 
   
 
+Examples
+--------
+
+**Update** _PDF 5.3, September 2026_  
+
+Hacking Program vs. Trooper in Immobilized-B State
+
+Let’s suppose a Reactive Trooper is in Immobilized-B State. With an Order, the Active Trooper declares Move + Trinity against the Immobilized Trooper.
+
+In this state, the Immobilized Trooper can only declare Reset as their ARO, with a MOD of -3.
+
+Therefore, a Face to Face Roll occurs: three Trinity WIP Rolls against one Reset WIP Roll.
+
+For the Reset Roll, the Trooper in Immobilized-B State applies the following MODs:  
+\-3 for Immobilized-B State.
+
+Let’s suppose the Immobilized Trooper has a WIP Attribute = 13, so the Success Value (SV) is 13 – 3 = 10.
+
+For the Hacking Roll, the Active Trooper applies the following MODs:  
++3 for the Attack Modifier provided by Trinity.
+
+If they have a WIP Attribute of 13, the Success Value (SV) is 13 + 3 = 16.
+
+**Resolution:**
+
+The Active Trooper achieves three successes with their Rolls.
+
+The Immobilized-B Trooper fails their Reset Roll, so they suffer all three hits from the Trinity Hacking Program. Therefore, they must make three Saving Rolls.
+
+However, if the Immobilized-B Trooper wins the Face to Face Roll, they not only avoid all the hits but also cancel their Immobilized-B status.
+
+  
+
 SEE ALSO
 
 **[Carbonite](/Carbonite "Carbonite")**
@@ -57,11 +90,26 @@ SEE ALSO
 
   
 
+FAQs
+----
+
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: In the Active Turn, if a Peripheral's Controller is unable to declare a Skill (due to being Stunned, Immobilized etc.), can the Peripheral still declare the Skill?**
+
+A: Yes. The Controller and all their Peripherals declare the same Skill, and any of them that can't declare the Skill instead Idle.
+
+_Related Pages: [Engaged State](/Engaged_State "Engaged State"), [Immobilized-A State](/Immobilized-A_State "Immobilized-A State"), Immobilized-B State, [Peripheral](/Peripheral "Peripheral"), [Stunned State](/Stunned_State "Stunned State")_
+
+  
+
 **[Game States and Glossary](/Game_States_and_Glossary "Game States and Glossary")**
 
 * * *
 
-[States](/States "States") | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**[States](/States "States")** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 

@@ -11,7 +11,7 @@ Common Skills | [Special Skills](/Special_Skills "Special Skills") | [Equipment]
   
 Common Skills can be employed by any Trooper, without needing to be listed in the [Unit Profile](/Unit_Profile "Unit Profile"):
 
-**Common Skills**
+**Common Skills** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 

@@ -8,7 +8,7 @@ Source: https://infinitythewiki.com/Climb
 
 [Moving and Measuring](/Moving_and_Measuring "Moving and Measuring") | [Move](/Move "Move") | [General Movement Rules](/General_Movement_Rules "General Movement Rules") | [Cautious Movement](/Cautious_Movement "Cautious Movement") | Climb | [Jump](/Jump "Jump")
 
-**[Common Skills](/Common_Skills "Common Skills")**
+**[Common Skills](/Common_Skills "Common Skills")** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 
@@ -49,13 +49,18 @@ IMPORTANT
 *   As long as a Trooper is holding on to a vertical surface, they cannot declare any Skills other than Climb.
 *   A Trooper who is Climbing or holding onto a vertical surface and becomes [Unconscious](/Unconscious "Unconscious") will place the corresponding State Token beside them as usual. Even while climbing, Unconscious Troopers are still in [Prone State](/Prone_State "Prone State"), except for those Unit Types that cannot enter Prone State.
 
-**Update** _PDF 5.2, October 2025_  
+**Update** _PDF 5.3, September 2026_  
 
-*   A Trooper who is on a vertical surface cannot benefit from [Partial Cover](/Partial_Cover "Partial Cover") MODs.
+*   A Trooper who is performing a Climb Skill or holding onto a vertical surface cannot benefit from [Partial Cover](/Partial_Cover "Partial Cover") MODs.
 
 Show original text.
 
 **Original**  
+N5.2:
+
+*   A Trooper who is on a vertical surface cannot benefit from [Partial Cover](/Partial_Cover "Partial Cover") MODs.
+
+N5.0:
 
 *   A Trooper who is Climbing or holding onto a vertical surface cannot benefit from [Partial Cover](/Partial_Cover "Partial Cover") MODs.
 
@@ -161,7 +166,7 @@ _Related Pages: Climb, [Climbing Plus](/Climbing_Plus "Climbing Plus"), [General
 
 [Moving and Measuring](/Moving_and_Measuring "Moving and Measuring") | [Move](/Move "Move") | [General Movement Rules](/General_Movement_Rules "General Movement Rules") | [Cautious Movement](/Cautious_Movement "Cautious Movement") | Climb | [Jump](/Jump "Jump")
 
-**[Common Skills](/Common_Skills "Common Skills")**
+**[Common Skills](/Common_Skills "Common Skills")** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 

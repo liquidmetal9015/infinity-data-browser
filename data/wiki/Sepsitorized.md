@@ -6,7 +6,7 @@ Source: https://infinitythewiki.com/Sepsitorized
 
 * * *
 
-[States](/States "States") | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**[States](/States "States")** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 
@@ -42,7 +42,7 @@ EFFECTS
 
 * * *
 
-[States](/States "States") | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**[States](/States "States")** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 

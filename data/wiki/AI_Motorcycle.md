@@ -2,7 +2,7 @@
 
 Source: https://infinitythewiki.com/AI_Motorcycle
 
-**[Equipment](/Equipment "Equipment")**
+[Common Skills](/Common_Skills "Common Skills") | [Special Skills](/Special_Skills "Special Skills") | **[Equipment](/Equipment "Equipment")**
 
 * * *
 
@@ -31,7 +31,7 @@ EFFECTS
 
   
 
-**[Equipment](/Equipment "Equipment")**
+[Common Skills](/Common_Skills "Common Skills") | [Special Skills](/Special_Skills "Special Skills") | **[Equipment](/Equipment "Equipment")**
 
 * * *
 

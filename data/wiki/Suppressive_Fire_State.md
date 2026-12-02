@@ -6,7 +6,7 @@ Source: https://infinitythewiki.com/Suppressive_Fire_State
 
 * * *
 
-[States](/States "States") | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**[States](/States "States")** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 
@@ -107,7 +107,7 @@ Note\* Use original Weapon values.
 
 * * *
 
-[States](/States "States") | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**[States](/States "States")** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 

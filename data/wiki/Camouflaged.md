@@ -6,7 +6,7 @@ Source: https://infinitythewiki.com/Camouflaged
 
 * * *
 
-[States](/States "States") | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**[States](/States "States")** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 
@@ -36,7 +36,7 @@ EFFECTS
 *   If the Discover Roll is successful, the Camouflaged Marker is replaced with the corresponding Model, facing in any direction its player chooses.
 *   A Trooper that fails a [WIP](/WIP "WIP") Roll to Discover a Marker cannot attempt to Discover the same Marker until the next [Player Turn](/Player_Turn "Player Turn"). Note that a Trooper that has been revealed, and re-entered Camouflaged State again, does not count as the same Marker.
 *   A Camouflaged Marker has a [LoF](/LoF "LoF") of 360˚.
-*   A Camouflaged Marker has the same [Silhouette](/Silhouette "Silhouette") (S) value as the Trooper it represents. However, the Camouflaged Marker of a Weapon or piece of Equipment in Camouflaged State has a Silhouette (S) value of 2.
+*   A Camouflaged Marker has the same [Silhouette](/Silhouette "Silhouette") (S) value as the Trooper it represents. However, the Camouflaged Marker of a Weapon or piece of Equipment in Camouflaged State has a Silhouette (S) value of 2. _[(See FAQs.)](#FAQs)_
 *   This state does not interfere with Automatic Special Skills or Automatic Equipment, which will remain functioning normally.
 *   **Restriction:** A Trooper in Camouflaged State cannot be part of a [Fireteam](/Fireteam "Fireteam"). If a member of a Fireteam enters Camouflaged State they automatically stop being part of the Fireteam.
 *   **Restriction:** The only [AROs](/ARO "ARO") that can be declared against a Camouflaged Marker are: [Discover](/Discover "Discover"), [Dodge](/Dodge "Dodge"), [Look Out](/Look_Out "Look Out")! or [Reset](/Reset "Reset").
@@ -104,7 +104,16 @@ REMEMBER
 
 [ARO](/ARO "ARO") against a Marker:
 
+**Update** _PDF 5.3, September 2026_  
+
+*   The only AROs that can be declared against a Camouflaged (CAMO) Marker are [Discover](/Discover "Discover"), [Dodge](/Dodge "Dodge"), [Look Out](/Look_Out "Look Out")!, or [Reset](/Reset "Reset").
+
+Show original text.
+
+**Original**  
+
 *   The only AROs that can be performed against a Camouflaged (CAMO) Marker are [Discover](/Discover "Discover"), [Dodge](/Dodge "Dodge"), [Look Out](/Look_Out "Look Out")!, or [Reset](/Reset "Reset").
+
 *   Against a Marker, the enemy can delay declaring their ARO until the Marker declares the second Short Skill of its Order.
 *   In this case, they may declare an ARO only if the Camouflaged Marker reveals themselves with the second Short Skill of their Order. If the second Short Skill of the Order does not reveal the Marker, the Reactive Trooper loses their right to declare an ARO.
 
@@ -185,11 +194,23 @@ _Related Pages: Camouflaged State, [Cautious Movement](/Cautious_Movement "Cauti
 
   
 
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: What happens if a BS Attack hits a Camouflaged Marker, but the game element represented by the Marker is in Total Cover from the Attack? For example a Mine with the Concealed Trait or a Trooper with Transmutation (Hatching) is behind a low wall.**
+
+A: If the Attack forces a Saving Roll, the Camouflaged Marker is revealed. The game element is not hit because it is in Total Cover.
+
+_Related Pages: Camouflaged State, [Mines](/Mines "Mines"), [Multispectral Visor](/Multispectral_Visor "Multispectral Visor"), [Traits](/Traits "Traits"), [Transmutation](/Transmutation "Transmutation")_
+
+  
+
 **[Game States and Glossary](/Game_States_and_Glossary "Game States and Glossary")**
 
 * * *
 
-[States](/States "States") | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**[States](/States "States")** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 

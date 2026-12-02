@@ -8,7 +8,7 @@ Source: https://infinitythewiki.com/Intuitive_Attack
 
 [Possibility of Survival (PS)](/Possibility_of_Survival_\(PS\) "Possibility of Survival (PS)") | [Saving Roll (SR)](/Saving_Roll_\(SR\) "Saving Roll (SR)") | [Wounds](/Wounds "Wounds") | [Guts Roll](/Guts_Roll "Guts Roll") || [Ballistic Skills](/Ballistic_Skills "Ballistic Skills") | [BS Attack](/BS_Attack "BS Attack") | [Template Weapons and Equipment](/Template_Weapons_and_Equipment "Template Weapons and Equipment") | [Direct Template Weapons](/Direct_Template_Weapons "Direct Template Weapons") | [Impact Template Weapons](/Impact_Template_Weapons "Impact Template Weapons") | [Ranged Weapon Profile](/Ranged_Weapon_Profile "Ranged Weapon Profile") | Intuitive Attack | [Speculative Attack](/Speculative_Attack "Speculative Attack") || [Close Combat](/Close_Combat "Close Combat") | [CC Attack](/CC_Attack "CC Attack") | [Melee Weapon Profile](/Melee_Weapon_Profile "Melee Weapon Profile") || [Quantronic Combat (Hacking)](/Quantronic_Combat_\(Hacking\) "Quantronic Combat (Hacking)")
 
-**[Common Skills](/Common_Skills "Common Skills")**
+**[Common Skills](/Common_Skills "Common Skills")** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 
@@ -75,7 +75,7 @@ _Related Pages: [BS Attack](/BS_Attack "BS Attack"), [Forward Observer](/Forward
 
 [Possibility of Survival (PS)](/Possibility_of_Survival_\(PS\) "Possibility of Survival (PS)") | [Saving Roll (SR)](/Saving_Roll_\(SR\) "Saving Roll (SR)") | [Wounds](/Wounds "Wounds") | [Guts Roll](/Guts_Roll "Guts Roll") || [Ballistic Skills](/Ballistic_Skills "Ballistic Skills") | [BS Attack](/BS_Attack "BS Attack") | [Template Weapons and Equipment](/Template_Weapons_and_Equipment "Template Weapons and Equipment") | [Direct Template Weapons](/Direct_Template_Weapons "Direct Template Weapons") | [Impact Template Weapons](/Impact_Template_Weapons "Impact Template Weapons") | [Ranged Weapon Profile](/Ranged_Weapon_Profile "Ranged Weapon Profile") | Intuitive Attack | [Speculative Attack](/Speculative_Attack "Speculative Attack") || [Close Combat](/Close_Combat "Close Combat") | [CC Attack](/CC_Attack "CC Attack") | [Melee Weapon Profile](/Melee_Weapon_Profile "Melee Weapon Profile") || [Quantronic Combat (Hacking)](/Quantronic_Combat_\(Hacking\) "Quantronic Combat (Hacking)")
 
-**[Common Skills](/Common_Skills "Common Skills")**
+**[Common Skills](/Common_Skills "Common Skills")** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 

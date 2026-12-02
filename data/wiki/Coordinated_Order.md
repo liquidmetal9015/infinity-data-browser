@@ -200,6 +200,18 @@ _Related Pages: Coordinated Orders, [Fireteams in the Active Turn](/Fireteams_in
 
   
 
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: How do Special Dice (+1 SD etc.) MODs work during Coordinated Orders?**
+
+A: As SD MODs do not change Burst values, they apply during a Coordinated Order.
+
+_Related Pages: Coordinated Orders, [Saturation](/Saturation "Saturation"), [Skills and Equipment Module](/Skills_and_Equipment_Module "Skills and Equipment Module")_
+
+  
+
 **[Command Module](/Command_Module "Command Module")**
 
 * * *

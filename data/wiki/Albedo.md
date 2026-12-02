@@ -2,7 +2,7 @@
 
 Source: https://infinitythewiki.com/Albedo
 
-**[Equipment](/Equipment "Equipment")**
+[Common Skills](/Common_Skills "Common Skills") | [Special Skills](/Special_Skills "Special Skills") | **[Equipment](/Equipment "Equipment")**
 
 * * *
 

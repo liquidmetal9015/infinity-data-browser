@@ -15,6 +15,11 @@ In the **Active and Reactive Turns**, a Fireteam is automatically cancelled in t
 *   If the Fireteam Leader is activated during the [Impetuous Phase](/Impetuous_Phase "Impetuous Phase") of their [Player Turn](/Player_Turn "Player Turn").
 *   If the Fireteam Leader leaves the Fireteam.
 *   The Fireteam Leader declares an [ARO](/ARO "ARO") different from the [Fireteam's ARO](/Fireteam%27s_ARO "Fireteam's ARO").
+
+**Update** _PDF 5.3, September 2026_  
+
+*   If the Fireteam Leader becomes the Controller of a [Peripheral](/Peripheral "Peripheral").
+
 *   The Fireteam is reduced to one member.
 *   A [Retreat! situation](/Retreat_Situation "Retreat Situation") occurs.
 *   The player uses a [Command Token](/Command_Token "Command Token") to create another Fireteam, and exceeds the maximum number of Fireteams of that Type allowed in their Army or Sectorial. In this case, the player must decide which of the Fireteams is cancelled.
@@ -22,6 +27,10 @@ In the **Active and Reactive Turns**, a Fireteam is automatically cancelled in t
 
   
 In the Active Turn and Reactive Turn, **a Trooper automatically stops being part of a Fireteam** in the following cases:
+
+**Update** _PDF 5.3, September 2026_  
+
+*   The Trooper becomes the Controller of a [Peripheral](/Peripheral "Peripheral").
 
 *   The Trooper enters or is in [Isolated State](/Isolated_State "Isolated State") or any [Null](/Null "Null") State.
 *   The Trooper breaks [Coherency](/Coherency "Coherency") with the Fireteam Leader.
@@ -67,6 +76,33 @@ REMEMBER
 **[Rejoining the Fireteam in the States Phase](/Fireteams:_Basic_Rules#Rejoining_the_Fireteam_in_the_States_Phase "Fireteams: Basic Rules")**
 
 Troopers who left a Fireteam can automatically rejoin it if they are in [Coherency](/Coherency "Coherency") with the Fireteam Leader once again at the end of the next [States Phase](/States_Phase "States Phase").
+
+  
+
+FAQs
+----
+
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: If a Fireteam loses a Trooper required to form the Fireteam, is the Fireteam cancelled?**
+
+A: No. The minimum column in the Fireteams Charts only applies when creating the Fireteam. Note that the FT Master Special Skill has it's own rules that can override this.
+
+_Related Pages: Fireteam Integrity, [Fireteams Chart](/Fireteams_Chart "Fireteams Chart"), [FT Master](/FT_Master "FT Master")_
+
+  
+
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: Does the 'type' of a Fireteam change as it loses members?**
+
+A: No. For example if a Fireteam Haris with 3 members loses a Trooper, it is a Fireteam Haris with 2 members. It does not change type to become a Fireteam Duo.
+
+_Related Pages: Fireteam Integrity, [Fireteams Chart](/Fireteams_Chart "Fireteams Chart"), [Fireteams: Basic Rules](/Fireteams:_Basic_Rules "Fireteams: Basic Rules")_
 
   
 

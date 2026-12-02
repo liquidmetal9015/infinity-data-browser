@@ -6,7 +6,7 @@ Source: https://infinitythewiki.com/Engaged
 
 * * *
 
-[States](/States "States") | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**[States](/States "States")** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 
@@ -50,11 +50,26 @@ SEE ALSO
 
   
 
+FAQs
+----
+
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: In the Active Turn, if a Peripheral's Controller is unable to declare a Skill (due to being Stunned, Immobilized etc.), can the Peripheral still declare the Skill?**
+
+A: Yes. The Controller and all their Peripherals declare the same Skill, and any of them that can't declare the Skill instead Idle.
+
+_Related Pages: Engaged State, [Immobilized-A State](/Immobilized-A_State "Immobilized-A State"), [Immobilized-B State](/Immobilized-B_State "Immobilized-B State"), [Peripheral](/Peripheral "Peripheral"), [Stunned State](/Stunned_State "Stunned State")_
+
+  
+
 **[Game States and Glossary](/Game_States_and_Glossary "Game States and Glossary")**
 
 * * *
 
-[States](/States "States") | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**[States](/States "States")** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 

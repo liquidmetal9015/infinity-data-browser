@@ -6,7 +6,7 @@ Source: https://infinitythewiki.com/Prone
 
 * * *
 
-[States](/States "States") | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**[States](/States "States")** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 
@@ -41,7 +41,16 @@ SEE ALSO
 
 **[General Movement Rules](/General_Movement_Rules "General Movement Rules")**
 
-*   When performing a Short Skill or ARO **with the [Movement Label](/Movement_Label "Movement Label")** (except for Jump), or when moving after failing a [Guts Roll](/Guts_Roll "Guts Roll"), a Trooper may enter or leave Prone State at **either** the start of their Movement **or** the end of their Movement, at no cost.  
+**Update** _PDF 5.3, September 2026_  
+
+*   When performing a Skill or ARO **with the Movement Label** (except for [Jump](/Jump "Jump") and [Berserk](/Berserk "Berserk")), or when moving after failing a [Guts Roll](/Guts_Roll "Guts Roll"), a Trooper may enter or leave Prone State at **either** the start of their Movement **or** the end of their Movement, at no cost.  
+    However, if they move in Prone State, this will reduce the distance they can move.
+
+Show original text.
+
+**Original**  
+
+*   When performing a Short Skill or ARO **with the [Movement Label](/Movement_Label "Movement Label")** (except for [Jump](/Jump "Jump")) _[(See FAQs.)](#FAQs)_, or when moving after failing a [Guts Roll](/Guts_Roll "Guts Roll"), a Trooper may enter or leave Prone State at **either** the start of their Movement **or** the end of their Movement, at no cost.  
     However, if they move in Prone State, this will reduce the distance they can move.
 
   
@@ -90,7 +99,7 @@ _Related Pages: [General Movement Rules](/General_Movement_Rules "General Moveme
 
 * * *
 
-[States](/States "States") | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**[States](/States "States")** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 

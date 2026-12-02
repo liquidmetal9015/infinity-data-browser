@@ -34,7 +34,17 @@ REQUIREMENTS
 *   These areas must have well-defined, recognizable limits whether they are represented by templates, pieces of scenery, or any other means.
 *   In game terms, Special Terrain areas have infinite height unless otherwise specified.
 *   Players must discuss and agree on the specific characteristics of each Special Terrain area.
+
+**Update** _PDF 5.3, September 2026_  
+
+*   When preparing the game table, the players must assign the characteristics that define each Special Terrain area: [Difficult Terrain](/Difficult_Terrain "Difficult Terrain"), [Saturation](/Saturation "Saturation"), [Visibility Conditions](/Visibility_Conditions "Visibility Conditions") and [Type of Terrain](/Types_of_Terrain "Types of Terrain").
+
+Show original text.
+
+**Original**  
+
 *   When preparing the game table, the players must assign the characteristics that define each Special Terrain area: [Difficult Movement](/Difficult_Movement "Difficult Movement"), [Saturation](/Saturation "Saturation"), [Visibility Conditions](/Visibility_Conditions "Visibility Conditions") and [Type of Terrain](/Types_of_Terrain "Types of Terrain").
+
 *   Each Special Terrain must have the Type of Terrain characteristic and at least one other characteristic.
 
 AREA OF EFFECT OF SPECIAL TERRAIN ZONES

@@ -2,7 +2,7 @@
 
 Source: https://infinitythewiki.com/Baggage
 
-**[Equipment](/Equipment "Equipment")**
+[Common Skills](/Common_Skills "Common Skills") | [Special Skills](/Special_Skills "Special Skills") | **[Equipment](/Equipment "Equipment")**
 
 * * *
 
@@ -19,7 +19,10 @@ AUTOMATIC EQUIPMENT
 
 EFFECTS
 
-*   An [Allied](/Allied "Allied") Trooper in a Non-[Null](/Null "Null") state and inside the [Zone of Control](/Zone_of_Control "Zone of Control") of this Trooper may perform the [Reload](/Reload "Reload") Common Skill to either cancel their [Unloaded State](/Unloaded_State "Unloaded State"), or to regain all expended uses of their [Disposable](/Disposable "Disposable") weapons or pieces of Equipment. This effect may only be applied to a single Allied Trooper per Order.
+**Update** _PDF 5.3, September 2026_  
+
+*   An [Allied](/Allied "Allied") Trooper in a Non-[Null](/Null "Null") state and inside the [Zone of Control](/Zone_of_Control "Zone of Control") of this Trooper or game element ("Trooper" from now on) may perform the [Reload](/Reload "Reload") Common Skill to either cancel their [Unloaded State](/Unloaded_State "Unloaded State"), or to regain all expended uses of their [Disposable](/Disposable "Disposable") weapons or pieces of Equipment. This effect may only be applied to a single Allied Trooper per Order.
+
 *   In the [States Phase](/States_Phase "States Phase"), each Allied Trooper inside the Zone of Control of this Trooper may automatically cancel their Unloaded State, or regain all expended uses of their Disposable weapons or pieces of Equipment.
 *   Recovering the use of Disposable weapons and pieces of Equipment does not affect any weapons and pieces of Equipment that were already deployed on the gaming table.
 

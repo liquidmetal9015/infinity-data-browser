@@ -2,7 +2,7 @@
 
 Source: https://infinitythewiki.com/Bangbomb
 
-**[Equipment](/Equipment "Equipment")**
+[Common Skills](/Common_Skills "Common Skills") | [Special Skills](/Special_Skills "Special Skills") | **[Equipment](/Equipment "Equipment")**
 
 * * *
 
@@ -47,7 +47,7 @@ By failing to Dodge the Template, the Trooper is unable to move up to 2 inches, 
 
   
 
-**[Equipment](/Equipment "Equipment")**
+[Common Skills](/Common_Skills "Common Skills") | [Special Skills](/Special_Skills "Special Skills") | **[Equipment](/Equipment "Equipment")**
 
 * * *
 

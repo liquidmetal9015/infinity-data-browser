@@ -25,6 +25,7 @@ Contents
         *   [2.2.3 Line of Fire and Cover](#Line_of_Fire_and_Cover)
     *   [2.3 Range](#Range)
     *   [2.4 Special Skills, Weapons, Equipment, or States](#Special_Skills.2C_Weapons.2C_Equipment.2C_or_States)
+*   [3 FAQs](#FAQs)
 
 BS Attack Into a Close Combat
 -----------------------------
@@ -85,13 +86,18 @@ SEE ALSO
 
 IMPORTANT
 
-**Update** _PDF 5.2, October 2025_  
+**Update** _PDF 5.3, September 2026_  
 
-*   A Trooper who is on a vertical surface cannot benefit from [Partial Cover](/Partial_Cover "Partial Cover") MODs.
+*   A Trooper who is performing a [Climb](/Climb "Climb") Skill or holding onto a vertical surface cannot benefit from [Partial Cover](/Partial_Cover "Partial Cover") MODs.
 
 Show original text.
 
 **Original**  
+N5.2:
+
+*   A Trooper who is on a vertical surface cannot benefit from [Partial Cover](/Partial_Cover "Partial Cover") MODs.
+
+N5.0:
 
 *   A Trooper who is Climbing or holding onto a vertical surface cannot benefit from [Partial Cover](/Partial_Cover "Partial Cover") MODs.
 
@@ -202,6 +208,21 @@ ARM
 ### Special Skills, Weapons, Equipment, or States
 
 Certain [Special Skills](/Special_Skill "Special Skill"), [Weapons](/Weapons "Weapons"), [Equipment](/Equipment "Equipment") or [States](/States "States") can apply a MOD to [BS Attack](/BS_Attack "BS Attack") Rolls. These Special Skills, Weapons, pieces of Equipment, or States are explained in the respective sections of this rulebook.
+
+  
+
+FAQs
+----
+
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: Do you need to specify all details of a Skill when declaring it? For example, where the target is for a BS Attack, or where the template is being placed for White Noise?**
+
+A: Yes, with the exception of the target’s position, which is chosen in the Resolution step, before measuring Ranges. If the order of declaration is important, the active player chooses who declares first.
+
+_Related Pages: Ballistic Skills, [Order Expenditure Sequence](/Order_Expenditure_Sequence "Order Expenditure Sequence"), [White Noise](/White_Noise "White Noise")_
 
   
 

@@ -20,3 +20,18 @@ EFFECTS
     *   This MOD is applied after dividing the Burst between one or more targets, and is applied to the Burst value assigned to each target.
     *   The Burst value assigned to a target cannot be reduced below 1.
 *   The Burst MODs for Saturation Zones never stack with MODs for other Saturation Zones. For example, if the [LoF](/LoF "LoF") of a BS Attack is draw through several Saturation Zones, the player will apply only a -1 Burst MOD.
+
+  
+
+FAQs
+----
+
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: How do Special Dice (+1 SD etc.) MODs work during Coordinated Orders?**
+
+A: As SD MODs do not change Burst values, they apply during a Coordinated Order.
+
+_Related Pages: [Coordinated Orders](/Coordinated_Orders "Coordinated Orders"), Saturation, [Skills and Equipment Module](/Skills_and_Equipment_Module "Skills and Equipment Module")_

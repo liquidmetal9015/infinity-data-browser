@@ -17,7 +17,7 @@ Some pieces of Equipment can have different Levels, and these are not cumulative
 
   
 
-**Equipment**
+[Common Skills](/Common_Skills "Common Skills") | [Special Skills](/Special_Skills "Special Skills") | **Equipment**
 
 * * *
 

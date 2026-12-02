@@ -8,7 +8,7 @@ Source: https://infinitythewiki.com/Cautious_Movement
 
 [Moving and Measuring](/Moving_and_Measuring "Moving and Measuring") | [Move](/Move "Move") | [General Movement Rules](/General_Movement_Rules "General Movement Rules") | Cautious Movement | [Climb](/Climb "Climb") | [Jump](/Jump "Jump")
 
-**[Common Skills](/Common_Skills "Common Skills")**
+**[Common Skills](/Common_Skills "Common Skills")** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 
@@ -84,7 +84,7 @@ _Related Pages: [Camouflaged State](/Camouflaged_State "Camouflaged State"), Cau
 
 [Moving and Measuring](/Moving_and_Measuring "Moving and Measuring") | [Move](/Move "Move") | [General Movement Rules](/General_Movement_Rules "General Movement Rules") | Cautious Movement | [Climb](/Climb "Climb") | [Jump](/Jump "Jump")
 
-**[Common Skills](/Common_Skills "Common Skills")**
+**[Common Skills](/Common_Skills "Common Skills")** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 

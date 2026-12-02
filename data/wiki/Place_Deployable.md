@@ -2,7 +2,7 @@
 
 Source: https://infinitythewiki.com/Place_Deployable
 
-**[Common Skills](/Common_Skills "Common Skills")**
+**[Common Skills](/Common_Skills "Common Skills")** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 
@@ -141,7 +141,7 @@ _Related Pages: [Disco Baller](/Disco_Baller "Disco Baller"), [Drop Bears](/Drop
 
   
 
-**[Common Skills](/Common_Skills "Common Skills")**
+**[Common Skills](/Common_Skills "Common Skills")** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 

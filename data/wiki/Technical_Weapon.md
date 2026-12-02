@@ -61,6 +61,7 @@ Contents
 *   [31 Target (Attribute)](#Target_.28Attribute.29)
 *   [32 Targetless](#Targetless)
 *   [33 Zone of Control (ZoC)](#Zone_of_Control_.28ZoC.29)
+*   [34 FAQs](#FAQs)
 
 ### [Anti-materiel](/Category:Anti-materiel "Category:Anti-materiel")
 
@@ -108,7 +109,7 @@ This weapon can be used when making [CC Attacks](/CC_Attack "CC Attack").
 
 ### [Concealed](/Category:Concealed "Category:Concealed")
 
-This weapon or piece of Equipment uses the effects of [Camouflaged State](/Camouflaged_State "Camouflaged State"). Refer to the description of the weapon or Equipment for more details. Camouflage Markers concealing a weapon, or a piece of Equipment have a [Silhouette](/Silhouette "Silhouette") (S) value of 2.
+This weapon or piece of Equipment uses the effects of [Camouflaged State](/Camouflaged_State "Camouflaged State"). Refer to the description of the weapon or Equipment for more details. Camouflage Markers concealing a weapon, or a piece of Equipment have a [Silhouette](/Silhouette "Silhouette") (S) value of 2. _[(See FAQs.)](#FAQs)_
 
 ### [Continuous Damage](/Category:Continuous_Damage "Category:Continuous Damage")
 
@@ -212,6 +213,19 @@ This weapon utilizes a Special [Ammunition](/Ammunition "Ammunition") capable of
 The range of this weapon or piece of Equipment is equivalent to the user's [Zone of Control](/Zone_of_Control "Zone of Control") (8 inches).
 
   
+
+FAQs
+----
+
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: What happens if a BS Attack hits a Camouflaged Marker, but the game element represented by the Marker is in Total Cover from the Attack? For example a Mine with the Concealed Trait or a Trooper with Transmutation (Hatching) is behind a low wall.**
+
+A: If the Attack forces a Saving Roll, the Camouflaged Marker is revealed. The game element is not hit because it is in Total Cover.
+
+_Related Pages: [Camouflaged State](/Camouflaged_State "Camouflaged State"), [Mines](/Mines "Mines"), [Multispectral Visor](/Multispectral_Visor "Multispectral Visor"), Traits, [Transmutation](/Transmutation "Transmutation")_
 
   
 

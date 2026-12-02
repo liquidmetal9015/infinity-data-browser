@@ -6,7 +6,7 @@ Source: https://infinitythewiki.com/Holoecho
 
 * * *
 
-[States](/States "States") | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**[States](/States "States")** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 
@@ -16,6 +16,10 @@ Source: https://infinitythewiki.com/Holoecho
 ![holoecho1-550.jpg](https://assets.corvusbelli.net/wiki/holoecho1-550.jpg)![holoecho2_550.jpg](https://assets.corvusbelli.net/wiki/holoecho2_550.jpg)
 
 HOLOECHO STATE
+
+**Update** _PDF 5.3, September 2026 (actually changed in 5.2)_  
+
+[Marker](/Labels "Labels")
 
 ACTIVATION
 
@@ -145,7 +149,7 @@ _Related Pages: [Decoy State](/Decoy_State "Decoy State"), [Deployment Phase](/D
 
 * * *
 
-[States](/States "States") | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**[States](/States "States")** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 

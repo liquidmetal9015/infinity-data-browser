@@ -2,7 +2,7 @@
 
 Source: https://infinitythewiki.com/Deployable_Cover
 
-**[Equipment](/Equipment "Equipment")**
+[Common Skills](/Common_Skills "Common Skills") | [Special Skills](/Special_Skills "Special Skills") | **[Equipment](/Equipment "Equipment")**
 
 * * *
 
@@ -11,15 +11,17 @@ Source: https://infinitythewiki.com/Deployable_Cover
   
 A portable defense system designed to place a Scenery Element on the battlefield to provide cover.
 
+**Update** _PDF 5.3, September 2026_  
+
 DEPLOYABLE COVER
 
 AUTOMATIC EQUIPMENT
 
-[Deployable, Disposable (1), Indiscriminate.](/Labels "Labels")
+[Deployable, Disposable (2), Indiscriminate, Perimeter.](/Labels "Labels")
 
 EFFECTS
 
-*   When the player declares the [Place Deployable](/Place_Deployable "Place Deployable") Common Skill, the Trooper places the Deployable Cover Scenery Element on the game table.
+*   When the player declares the [Place Deployable](/Place_Deployable "Place Deployable") Common Skill, the Trooper places the Deployable Cover Scenery Element on the game table, completely inside their ZoC.
 *   The Deployable Cover Scenery Element has a [Silhouette](/Silhouette "Silhouette") Attribute of 3.
 *   Deployable Cover allows the **[Partial Cover](/Partial_Cover "Partial Cover")** rule to be applied, or variants as specified in this rule.
 *   The Deployable Cover Scenery Element must be removed from the game table if it suffers a successful Attack from the [Deactivator](/Deactivator "Deactivator") piece of Equipment.
@@ -75,7 +77,7 @@ _Related Pages: Deployable Cover, [General Movement Rules](/General_Movement_Rul
 
   
 
-**[Equipment](/Equipment "Equipment")**
+[Common Skills](/Common_Skills "Common Skills") | [Special Skills](/Special_Skills "Special Skills") | **[Equipment](/Equipment "Equipment")**
 
 * * *
 

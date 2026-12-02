@@ -26,6 +26,7 @@ Contents
 *   [2 Levels, Labels and Traits](#Levels.2C_Labels_and_Traits)
 *   [3 Common and Special Skills in Infinity](#Common_and_Special_Skills_in_Infinity)
 *   [4 Miscellaneous](#Miscellaneous)
+*   [5 FAQs](#FAQs)
 
 Modifiers Explained (MODs)
 --------------------------
@@ -79,6 +80,18 @@ MODs imposed by Skills, Special Skills, or pieces of Equipment may be applied to
 **[BS Attack](/BS_Attack "BS Attack") (Continuous Damage)** means that the user applies the [Continuous Damage](/Continuous_Damage "Continuous Damage") Trait to all their BS Attacks.
 
 **[BS Attack](/BS_Attack "BS Attack") (SR-1)** means that, when the user declares BS Attack, their targets apply a -1 MOD to their [Saving Rolls](/Saving_Roll "Saving Roll") against the user’s hits.
+
+  
+
+**Update** _Mazebreaker, May 2026_  
+
+**[Dodge](/Dodge "Dodge") (ARM+3)** means that, when the user declares Dodge, they will apply a +3 MOD to their [ARM](/ARM "ARM") value if they fail the PH Roll.
+
+  
+
+**Update** _PDF 5.3, September 2026_  
+
+**[PARA](/PARA "PARA") CCW (-6)** means that, when the Trooper uses the PARA CCW, the opponents in any [Face to Face Rolls](/Face_to_Face_Roll "Face to Face Roll") suffer a -6 MOD.
 
   
 
@@ -182,6 +195,21 @@ Skills can only be declared from a position that the Trooper has already been in
 Sibylla's Advice
 
 Want to know more? You may find all the additional info to further explore the Infinity Universe in background books, articles, and appendices.
+
+  
+
+FAQs
+----
+
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: How do Special Dice (+1 SD etc.) MODs work during Coordinated Orders?**
+
+A: As SD MODs do not change Burst values, they apply during a Coordinated Order.
+
+_Related Pages: [Coordinated Orders](/Coordinated_Orders "Coordinated Orders"), [Saturation](/Saturation "Saturation"), Skills and Equipment Module_
 
   
 

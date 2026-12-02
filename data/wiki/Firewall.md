@@ -11,7 +11,7 @@ Source: https://infinitythewiki.com/Firewall
 **Hacking Programs**  
 [Assisted Fire](/Assisted_Fire "Assisted Fire") | [Carbonite](/Carbonite "Carbonite") | [Controlled Jump](/Controlled_Jump "Controlled Jump") | [Cybermask](/Cybermask "Cybermask") | [Enhanced Reaction](/Enhanced_Reaction "Enhanced Reaction") | [Fairy Dust](/Fairy_Dust "Fairy Dust") | [Oblivion](/Oblivion "Oblivion") | [Spotlight](/Spotlight "Spotlight") | [Total Control](/Total_Control "Total Control") | [Trinity](/Trinity "Trinity") | [White Noise](/White_Noise "White Noise") | [Zero Pain](/Zero_Pain "Zero Pain")
 
-**[Equipment](/Equipment "Equipment")**
+[Common Skills](/Common_Skills "Common Skills") | [Special Skills](/Special_Skills "Special Skills") | **[Equipment](/Equipment "Equipment")**
 
 * * *
 
@@ -20,9 +20,11 @@ Source: https://infinitythewiki.com/Firewall
   
 Some Troopers or Hacking Devices have pieces of Equipment which provide extra protection against Comms Attacks. These defenses are codified in the Firewall rule, which applies a series of MODs to hinder the Attack and enhance the target's protection.
 
+**Update** _PDF 5.3, September 2026_  
+
 FIREWALL
 
-EQUIPMENT
+AUTOMATIC EQUIPMENT
 
 [Obligatory](/Labels "Labels")
 
@@ -49,3 +51,18 @@ SEE ALSO
 **Examples of [Tinbot](/Tinbot "Tinbot") Types**  
 **TinBot: Firewall (-3)**  
 Indicates that, when the owner of the TinBot is targeted by a [Comms Attack](/Comms_Attack "Comms Attack"), the Enemy applies a -3 Firewall MOD.
+
+  
+
+FAQs
+----
+
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: If a Trooper's Hacking Device has a Firewall, when do the Firewall MODs apply?**
+
+A: The Firewall MODs apply to any Comms Attack made against the Trooper, unless their Hacking Device has been disabled, for example by being in Isolated State or any Null State.
+
+_Related Pages: Firewall, [Hacking Device](/Hacking_Device "Hacking Device"), [Isolated State](/Isolated_State "Isolated State")_

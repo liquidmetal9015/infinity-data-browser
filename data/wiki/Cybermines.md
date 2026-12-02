@@ -17,6 +17,14 @@ Source: https://infinitythewiki.com/Cybermines
 
   
 
+Contents
+--------
+
+*   [1 Mines](#Mines)
+*   [2 Cybermines](#Cybermines)
+*   [3 Trigger Area](#Trigger_Area)
+*   [4 FAQs](#FAQs)
+
 Mines
 -----
 
@@ -148,6 +156,21 @@ The following weapons use the Mine rules:
 The following weapons do **not** use the Mine rules:
 
 *   **[Chest Mines](/Chest_Mines "Chest Mines")**
+
+  
+
+FAQs
+----
+
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: What happens if a BS Attack hits a Camouflaged Marker, but the game element represented by the Marker is in Total Cover from the Attack? For example a Mine with the Concealed Trait or a Trooper with Transmutation (Hatching) is behind a low wall.**
+
+A: If the Attack forces a Saving Roll, the Camouflaged Marker is revealed. The game element is not hit because it is in Total Cover.
+
+_Related Pages: [Camouflaged State](/Camouflaged_State "Camouflaged State"), Mines, [Multispectral Visor](/Multispectral_Visor "Multispectral Visor"), [Traits](/Traits "Traits"), [Transmutation](/Transmutation "Transmutation")_
 
   
 

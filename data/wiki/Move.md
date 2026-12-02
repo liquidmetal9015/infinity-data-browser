@@ -8,7 +8,7 @@ Source: https://infinitythewiki.com/Move
 
 [Moving and Measuring](/Moving_and_Measuring "Moving and Measuring") | Move | [General Movement Rules](/General_Movement_Rules "General Movement Rules") | [Cautious Movement](/Cautious_Movement "Cautious Movement") | [Climb](/Climb "Climb") | [Jump](/Jump "Jump")
 
-**[Common Skills](/Common_Skills "Common Skills")**
+**[Common Skills](/Common_Skills "Common Skills")** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 
@@ -65,7 +65,7 @@ Although in both cases the distance covered is 8 inches, in case B, it is not po
 
 [Moving and Measuring](/Moving_and_Measuring "Moving and Measuring") | Move | [General Movement Rules](/General_Movement_Rules "General Movement Rules") | [Cautious Movement](/Cautious_Movement "Cautious Movement") | [Climb](/Climb "Climb") | [Jump](/Jump "Jump")
 
-**[Common Skills](/Common_Skills "Common Skills")**
+**[Common Skills](/Common_Skills "Common Skills")** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 

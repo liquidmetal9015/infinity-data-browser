@@ -2,7 +2,7 @@
 
 Source: https://infinitythewiki.com/Discover
 
-**[Common Skills](/Common_Skills "Common Skills")**
+**[Common Skills](/Common_Skills "Common Skills")** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 
@@ -126,7 +126,7 @@ _Related Pages: Discover, [Fireteam Bonuses](/Fireteam_Bonuses "Fireteam Bonuses
 
   
 
-**[Common Skills](/Common_Skills "Common Skills")**
+**[Common Skills](/Common_Skills "Common Skills")** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 

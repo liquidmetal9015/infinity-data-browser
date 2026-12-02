@@ -147,6 +147,18 @@ _Related Pages: [Booty](/Booty "Booty"), [Coherency](/Coherency "Coherency"), [D
 
   
 
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: Does the 'type' of a Fireteam change as it loses members?**
+
+A: No. For example if a Fireteam Haris with 3 members loses a Trooper, it is a Fireteam Haris with 2 members. It does not change type to become a Fireteam Duo.
+
+_Related Pages: [Fireteam Integrity](/Fireteam_Integrity "Fireteam Integrity"), [Fireteams Chart](/Fireteams_Chart "Fireteams Chart"), Fireteams: Basic Rules_
+
+  
+
 **[Fireteams Module](/Fireteams_Module "Fireteams Module")**
 
 * * *

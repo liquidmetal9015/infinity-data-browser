@@ -11,7 +11,7 @@ Source: https://infinitythewiki.com/Hacking_Device
 **Hacking Programs**  
 [Assisted Fire](/Assisted_Fire "Assisted Fire") | [Carbonite](/Carbonite "Carbonite") | [Controlled Jump](/Controlled_Jump "Controlled Jump") | [Cybermask](/Cybermask "Cybermask") | [Enhanced Reaction](/Enhanced_Reaction "Enhanced Reaction") | [Fairy Dust](/Fairy_Dust "Fairy Dust") | [Oblivion](/Oblivion "Oblivion") | [Spotlight](/Spotlight "Spotlight") | [Total Control](/Total_Control "Total Control") | [Trinity](/Trinity "Trinity") | [White Noise](/White_Noise "White Noise") | [Zero Pain](/Zero_Pain "Zero Pain")
 
-**[Equipment](/Equipment "Equipment")**
+[Common Skills](/Common_Skills "Common Skills") | [Special Skills](/Special_Skills "Special Skills") | **[Equipment](/Equipment "Equipment")**
 
 * * *
 
@@ -103,6 +103,8 @@ EVO Hacking Device
 
 \--
 
+**Update** _PDF 5.3, September 2026_  
+
 Contents
 --------
 
@@ -110,13 +112,14 @@ Contents
 *   [2 Hacking Device Plus](#Hacking_Device_Plus)
 *   [3 Killer Hacking Device](#Killer_Hacking_Device)
 *   [4 EVO Hacking Device](#EVO_Hacking_Device)
+*   [5 FAQs](#FAQs)
 
 Hacking Device
 --------------
 
 HACKING DEVICE
 
-EQUIPMENT
+AUTOMATIC EQUIPMENT
 
 [Comms Equipment](/Labels "Labels")
 
@@ -131,7 +134,7 @@ Hacking Device Plus
 
 HACKING DEVICE PLUS
 
-EQUIPMENT
+AUTOMATIC EQUIPMENT
 
 [Comms Equipment](/Labels "Labels")
 
@@ -146,7 +149,7 @@ Killer Hacking Device
 
 KILLER HACKING DEVICE
 
-EQUIPMENT
+AUTOMATIC EQUIPMENT
 
 [Comms Equipment](/Labels "Labels")
 
@@ -161,7 +164,7 @@ EVO Hacking Device
 
 EVO HACKING DEVICE
 
-EQUIPMENT
+AUTOMATIC EQUIPMENT
 
 [Comms Equipment](/Labels "Labels")
 
@@ -177,6 +180,21 @@ Both Hackers and Hacking Devices may benefit from [Upgrades](/Quantronic_Combat_
 
   
 
+FAQs
+----
+
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: If a Trooper's Hacking Device has a Firewall, when do the Firewall MODs apply?**
+
+A: The Firewall MODs apply to any Comms Attack made against the Trooper, unless their Hacking Device has been disabled, for example by being in Isolated State or any Null State.
+
+_Related Pages: [Firewall](/Firewall "Firewall"), Hacking Device, [Isolated State](/Isolated_State "Isolated State")_
+
+  
+
 **[Quantronic Combat (Hacking)](/Quantronic_Combat_\(Hacking\) "Quantronic Combat (Hacking)")**
 
 * * *
@@ -186,7 +204,7 @@ Both Hackers and Hacking Devices may benefit from [Upgrades](/Quantronic_Combat_
 **Hacking Programs**  
 [Assisted Fire](/Assisted_Fire "Assisted Fire") | [Carbonite](/Carbonite "Carbonite") | [Controlled Jump](/Controlled_Jump "Controlled Jump") | [Cybermask](/Cybermask "Cybermask") | [Enhanced Reaction](/Enhanced_Reaction "Enhanced Reaction") | [Fairy Dust](/Fairy_Dust "Fairy Dust") | [Oblivion](/Oblivion "Oblivion") | [Spotlight](/Spotlight "Spotlight") | [Total Control](/Total_Control "Total Control") | [Trinity](/Trinity "Trinity") | [White Noise](/White_Noise "White Noise") | [Zero Pain](/Zero_Pain "Zero Pain")
 
-**[Equipment](/Equipment "Equipment")**
+[Common Skills](/Common_Skills "Common Skills") | [Special Skills](/Special_Skills "Special Skills") | **[Equipment](/Equipment "Equipment")**
 
 * * *
 

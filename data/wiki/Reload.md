@@ -2,7 +2,7 @@
 
 Source: https://infinitythewiki.com/Reload
 
-**[Common Skills](/Common_Skills "Common Skills")**
+**[Common Skills](/Common_Skills "Common Skills")** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 
@@ -19,7 +19,16 @@ SHORT SKILL /ARO
 
 REQUIREMENTS
 
+**Update** _PDF 5.3, September 2026_  
+
+*   The Trooper must be inside the [Zone of Control](/Zone_of_Control "Zone of Control") of an [Allied](/Allied "Allied") Trooper or game element ("Trooper" from now on) with the [Baggage](/Baggage "Baggage") piece of Equipment. The Trooper with Baggage must be in a non-[Null](/Null "Null") State.
+
+Show original text.
+
+**Original**  
+
 *   The Trooper must be inside the [Zone of Control](/Zone_of_Control "Zone of Control") of an [Allied](/Allied "Allied") Trooper with the [Baggage](/Baggage "Baggage") piece of Equipment. The Trooper with Baggage must be in a non-[Null](/Null "Null") State.
+
 *   The Trooper is in [Unloaded State](/Unloaded_State "Unloaded State"), or has expended uses of any weapons or piece of Equipment with the [Disposable](/Disposable "Disposable") Trait.
 
 EFFECTS

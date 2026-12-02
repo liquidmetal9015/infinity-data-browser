@@ -123,7 +123,8 @@ This weapon, Special Skill, or piece of Equipment works automatically and does n
 
 ### [Null](/Category:Null "Category:Null")
 
-A Game [State](/State "State") with this Label indicates that, in this state, the Trooper will not provide an [Order](/Order "Order"), or [Victory Points](/Victory_Points "Victory Points"), to the player.
+**Update** _PDF 5.3, September 2026_  
+A Game [State](/State "State") with this Label indicates that, in this state, the Trooper will not provide an [Order](/Order "Order"), or [Victory Points](/Victory_Points "Victory Points"), to the player. [Dead](/Dead "Dead"), [Disconnected](/Disconnected "Disconnected"), [Possessed](/Possessed "Possessed"), [Sepsitorized](/Sepsitorized "Sepsitorized"), and [Unconscious](/Unconscious "Unconscious") are Null States.
 
 ### [Obligatory](/Category:Obligatory "Category:Obligatory")
 

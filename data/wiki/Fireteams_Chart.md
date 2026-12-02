@@ -41,6 +41,33 @@ Additionally, members of a Fireteam cannot be part of a [Coordinated Order](/Coo
 
   
 
+FAQs
+----
+
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: If a Fireteam loses a Trooper required to form the Fireteam, is the Fireteam cancelled?**
+
+A: No. The minimum column in the Fireteams Charts only applies when creating the Fireteam. Note that the FT Master Special Skill has it's own rules that can override this.
+
+_Related Pages: [Fireteam Integrity](/Fireteam_Integrity "Fireteam Integrity"), Fireteams Chart, [FT Master](/FT_Master "FT Master")_
+
+  
+
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: Does the 'type' of a Fireteam change as it loses members?**
+
+A: No. For example if a Fireteam Haris with 3 members loses a Trooper, it is a Fireteam Haris with 2 members. It does not change type to become a Fireteam Duo.
+
+_Related Pages: [Fireteam Integrity](/Fireteam_Integrity "Fireteam Integrity"), Fireteams Chart, [Fireteams: Basic Rules](/Fireteams:_Basic_Rules "Fireteams: Basic Rules")_
+
+  
+
 **[Fireteams Module](/Fireteams_Module "Fireteams Module")**
 
 * * *

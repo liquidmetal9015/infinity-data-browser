@@ -142,6 +142,18 @@ _Related Pages: [Disco Baller](/Disco_Baller "Disco Baller"), Drop Bears, [Mine 
 
   
 
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: Can you fire a Deployable at a vertical surface?**
+
+A: The Token must be fully supported by the surface it will be placed on and it cannot be placed on a vertical surface.
+
+_Related Pages: [Disco Baller](/Disco_Baller "Disco Baller"), Drop Bears, [Mine Dispenser](/Mine_Dispenser "Mine Dispenser"), [Pitcher](/Pitcher "Pitcher")_
+
+  
+
 **[Ammunition and Weaponry](/Ammunition_and_Weaponry "Ammunition and Weaponry")**
 
 * * *

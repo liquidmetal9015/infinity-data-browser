@@ -2,7 +2,7 @@
 
 Source: https://infinitythewiki.com/Multispectral_Visor
 
-**[Equipment](/Equipment "Equipment")**
+[Common Skills](/Common_Skills "Common Skills") | [Special Skills](/Special_Skills "Special Skills") | **[Equipment](/Equipment "Equipment")**
 
 * * *
 
@@ -53,7 +53,7 @@ EFFECTS
 *   Troopers equipped with this piece of Equipment do not make [Face to Face Rolls](/Face_to_Face_Roll "Face to Face Roll") against weapons that use [Smoke Ammunition](/Smoke_Ammunition "Smoke Ammunition").
 *   When performing [Discover](/Discover "Discover") against a target in [Camouflaged State](/Camouflaged_State "Camouflaged State"), the user's [WIP](/WIP "WIP") Roll is automatically a success.
 *   Users of a Multispectral Visor L3 ignore [Surprise Attack](/Surprise_Attack "Surprise Attack") MODs if they have [LoF](/LoF "LoF") to the attacker. In addition, they also ignore Surprise Attack MODs from [CC Attacks](/CC_Attack "CC Attack") even if they don't have LoF to the attacker.
-*   Additionally, in the [Active Turn](/Active_Turn "Active Turn") the user may perform a [BS Attack](/BS_Attack "BS Attack") on a Camouflage Marker (CAMO) in LoF without making a previous Discover Roll, but they must apply the Mimetism MOD indicated on the Marker. However, the Cancellation clauses for Camouflaged State are applied as usual.
+*   Additionally, in the [Active Turn](/Active_Turn "Active Turn") the user may perform a [BS Attack](/BS_Attack "BS Attack") on a Camouflage Marker (CAMO) in LoF without making a previous Discover Roll, but they must apply the Mimetism MOD indicated on the Marker. However, the Cancellation clauses for Camouflaged State are applied as usual. _[(See FAQs.)](#FAQs)_
 
   
 
@@ -96,7 +96,19 @@ _Related Pages: Multispectral Visor, [Sixth Sense](/Sixth_Sense "Sixth Sense"), 
 
   
 
-**[Equipment](/Equipment "Equipment")**
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: What happens if a BS Attack hits a Camouflaged Marker, but the game element represented by the Marker is in Total Cover from the Attack? For example a Mine with the Concealed Trait or a Trooper with Transmutation (Hatching) is behind a low wall.**
+
+A: If the Attack forces a Saving Roll, the Camouflaged Marker is revealed. The game element is not hit because it is in Total Cover.
+
+_Related Pages: [Camouflaged State](/Camouflaged_State "Camouflaged State"), [Mines](/Mines "Mines"), Multispectral Visor, [Traits](/Traits "Traits"), [Transmutation](/Transmutation "Transmutation")_
+
+  
+
+[Common Skills](/Common_Skills "Common Skills") | [Special Skills](/Special_Skills "Special Skills") | **[Equipment](/Equipment "Equipment")**
 
 * * *
 

@@ -69,6 +69,18 @@ MODs imposed by Skills, Special Skills, or pieces of Equipment may be applied to
 
   
 
+**Update** _Mazebreaker, May 2026_  
+
+**[Dodge](/Dodge "Dodge") (ARM+3)** means that, when the user declares Dodge, they will apply a +3 MOD to their [ARM](/ARM "ARM") value if they fail the PH Roll.
+
+  
+
+**Update** _PDF 5.3, September 2026_  
+
+**[PARA](/PARA "PARA") CCW (-6)** means that, when the Trooper uses the PARA CCW, the opponents in any [Face to Face Rolls](/Face_to_Face_Roll "Face to Face Roll") suffer a -6 MOD.
+
+  
+
 SEE ALSO
 
 *   **[Ranged Weapon Profile](/Ranged_Weapon_Profile "Ranged Weapon Profile")**

@@ -82,6 +82,21 @@ In Infinity, the [Area of Effect](/Area_of_Effect "Area of Effect") of a Special
 
   
 
+FAQs
+----
+
+N5 FAQ
+
+Version: 0.1, Sep 2026
+
+**Q: Do you need to specify all details of a Skill when declaring it? For example, where the target is for a BS Attack, or where the template is being placed for White Noise?**
+
+A: Yes, with the exception of the target’s position, which is chosen in the Resolution step, before measuring Ranges. If the order of declaration is important, the active player chooses who declares first.
+
+_Related Pages: [Ballistic Skills](/Ballistic_Skills "Ballistic Skills"), [Order Expenditure Sequence](/Order_Expenditure_Sequence "Order Expenditure Sequence"), White Noise_
+
+  
+
 **[Quantronic Combat (Hacking)](/Quantronic_Combat_\(Hacking\) "Quantronic Combat (Hacking)")**
 
 * * *

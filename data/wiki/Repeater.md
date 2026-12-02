@@ -11,7 +11,7 @@ Source: https://infinitythewiki.com/Repeater
 **Hacking Programs**  
 [Assisted Fire](/Assisted_Fire "Assisted Fire") | [Carbonite](/Carbonite "Carbonite") | [Controlled Jump](/Controlled_Jump "Controlled Jump") | [Cybermask](/Cybermask "Cybermask") | [Enhanced Reaction](/Enhanced_Reaction "Enhanced Reaction") | [Fairy Dust](/Fairy_Dust "Fairy Dust") | [Oblivion](/Oblivion "Oblivion") | [Spotlight](/Spotlight "Spotlight") | [Total Control](/Total_Control "Total Control") | [Trinity](/Trinity "Trinity") | [White Noise](/White_Noise "White Noise") | [Zero Pain](/Zero_Pain "Zero Pain")
 
-**[Equipment](/Equipment "Equipment")**
+[Common Skills](/Common_Skills "Common Skills") | [Special Skills](/Special_Skills "Special Skills") | **[Equipment](/Equipment "Equipment")**
 
 * * *
 
@@ -59,7 +59,7 @@ Only the MODs of a single Firewall can be applied, even if the Trooper benefits 
 **Hacking Programs**  
 [Assisted Fire](/Assisted_Fire "Assisted Fire") | [Carbonite](/Carbonite "Carbonite") | [Controlled Jump](/Controlled_Jump "Controlled Jump") | [Cybermask](/Cybermask "Cybermask") | [Enhanced Reaction](/Enhanced_Reaction "Enhanced Reaction") | [Fairy Dust](/Fairy_Dust "Fairy Dust") | [Oblivion](/Oblivion "Oblivion") | [Spotlight](/Spotlight "Spotlight") | [Total Control](/Total_Control "Total Control") | [Trinity](/Trinity "Trinity") | [White Noise](/White_Noise "White Noise") | [Zero Pain](/Zero_Pain "Zero Pain")
 
-**[Equipment](/Equipment "Equipment")**
+[Common Skills](/Common_Skills "Common Skills") | [Special Skills](/Special_Skills "Special Skills") | **[Equipment](/Equipment "Equipment")**
 
 * * *
 

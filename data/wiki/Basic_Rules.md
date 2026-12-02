@@ -177,27 +177,27 @@ Armies
 
 In Infinity there are several Factions that represent the different Armies of the Human Sphere and the alien forces of the Combined Army.
 
-![aleph.png](https://assets.corvusbelli.net/wiki/n5/factions/aleph.png)
+![aleph_2026.png](https://assets.corvusbelli.net/wiki/n5/factions_2026/aleph_2026.png)
 
 ALEPH
 
-![ariadna.png](https://assets.corvusbelli.net/wiki/n5/factions/ariadna.png)
+![ariadna_2026.png](https://assets.corvusbelli.net/wiki/n5/factions_2026/ariadna_2026.png)
 
 Ariadna
 
-![combined-army.png](https://assets.corvusbelli.net/wiki/n5/factions/combined-army.png)
+![combined-army_2026.png](https://assets.corvusbelli.net/wiki/n5/factions_2026/combined-army_2026.png)
 
 Combined Army
 
-![haqqislam.png](https://assets.corvusbelli.net/wiki/n5/factions/haqqislam.png)
+![haqqislam_2026.png](https://assets.corvusbelli.net/wiki/n5/factions_2026/haqqislam_2026.png)
 
 Haqqislam
 
-![nomads.png](https://assets.corvusbelli.net/wiki/n5/factions/nomads.png)
+![nomads_2026.png](https://assets.corvusbelli.net/wiki/n5/factions_2026/nomads_2026.png)
 
 Nomads
 
-![o-12.png](https://assets.corvusbelli.net/wiki/n5/factions/o-12.png)
+![o-12_2026.png](https://assets.corvusbelli.net/wiki/n5/factions_2026/o-12_2026.png)
 
 O-12
 
@@ -205,19 +205,19 @@ O-12
 
 PanOceania
 
-![yu-jing.png](https://assets.corvusbelli.net/wiki/n5/factions/yu-jing.png)
+![yu-jing_2026.png](https://assets.corvusbelli.net/wiki/n5/factions_2026/yu-jing_2026.png)
 
 Yu Jing
 
-![jsa.png](https://assets.corvusbelli.net/wiki/n5/factions/jsa.png)
+![jsa_2026.png](https://assets.corvusbelli.net/wiki/n5/factions_2026/jsa_2026.png)
 
 Japanese Secessionist Army/JSA
 
-![tohaa.png](https://assets.corvusbelli.net/wiki/n5/factions/tohaa.png)
+![tohaa_2026.png](https://assets.corvusbelli.net/wiki/n5/factions_2026/tohaa_2026.png)
 
 Tohaa
 
-![non-aligned-armies.png](https://assets.corvusbelli.net/wiki/n5/factions/non-aligned-armies.png)
+![non-aligned-armies_2026.png](https://assets.corvusbelli.net/wiki/n5/factions_2026/non-aligned-armies_2026.png)
 
 Non-Aligned Armies/NA2
 

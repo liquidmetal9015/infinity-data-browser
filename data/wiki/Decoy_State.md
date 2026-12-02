@@ -6,7 +6,7 @@ Source: https://infinitythewiki.com/Decoy_State
 
 * * *
 
-[States](/States "States") | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**[States](/States "States")** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 
@@ -16,6 +16,10 @@ Source: https://infinitythewiki.com/Decoy_State
 ![decoy-10.jpg](https://assets.corvusbelli.net/wiki/decoy-10.jpg)![decoy-20.jpg](https://assets.corvusbelli.net/wiki/decoy-20.jpg)
 
 DECOY STATE
+
+**Update** _PDF 5.3, September 2026 (actually changed in 5.2)_  
+
+[Marker](/Labels "Labels")
 
 ACTIVATION
 
@@ -111,7 +115,7 @@ _Related Pages: Decoy State, [Deployment Phase](/Deployment_Phase "Deployment Ph
 
 * * *
 
-[States](/States "States") | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
+**[States](/States "States")** | [Terminology](/Terminology "Terminology") | [Alignment](/Alignment "Alignment") | [Labels](/Labels "Labels") | [Traits](/Traits "Traits")
 
 * * *
 

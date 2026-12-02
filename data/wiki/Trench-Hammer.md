@@ -26,6 +26,124 @@ These weapons can be used as both BS Weapons and CC Weapons, so they have two di
 
   
 
+**Update** _PDF 5.3, September 2026_  
+
+Name
+
+8"
+
+16"
+
+24"
+
+32"
+
+40"
+
+48"
+
+96"
+
+PS
+
+B
+
+[Ammo](/Ammo "Ammo")
+
+Save Attr.
+
+Save Rolls
+
+[Traits](/Traits "Traits")
+
+[Trench-Hammer](/Trench-Hammer "Trench-Hammer") (BS Mode)
+
+0
+
+\--
+
+\--
+
+\--
+
+\--
+
+\--
+
+\--
+
+6
+
+1
+
+DA
+
+ARM
+
+2
+
+[Anti-materiel](/Anti-materiel "Anti-materiel"), [BS Weapon (PH)](/BS_Weapon_\(PH\) "BS Weapon (PH)"), \[\*\]
+
+[Trench-Hammer](/Trench-Hammer "Trench-Hammer") (CC Mode)
+
+6
+
+1
+
+DA
+
+ARM
+
+2
+
+[Anti-materiel](/Anti-materiel "Anti-materiel"), [CC](/CC "CC"), \[\*\]
+
+Kobra Pistol (BS Mode)
+
++3
+
+0
+
+\-6
+
+\--
+
+\--
+
+\--
+
+\--
+
+7
+
+2
+
+SHOCK
+
+ARM
+
+1
+
+\[\*\]
+
+Kobra Pistol (CC Mode)
+
+7
+
+1
+
+DA
+
+ARM
+
+2
+
+[Anti-materiel](/Anti-materiel "Anti-materiel"), [CC](/CC_Trait "CC Trait"), \[\*\]
+
+Show original text.
+
+**Original**  
+
 Name
 
 8"
@@ -136,7 +254,7 @@ ARM
 
 1
 
-[CC](/CC "CC"), \[\*\]
+[CC](/CC_Trait "CC Trait"), \[\*\]
 
   
 

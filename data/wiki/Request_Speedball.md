@@ -2,7 +2,7 @@
 
 Source: https://infinitythewiki.com/Request_Speedball
 
-**[Common Skills](/Common_Skills "Common Skills")**
+**[Common Skills](/Common_Skills "Common Skills")** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 
@@ -23,7 +23,16 @@ REQUIREMENTS
 
 EFFECTS
 
+**Update** _PDF 5.3, September 2026_  
+
+*   When Requesting a Speedball during their Active Turn, players must place two 55 mm Speedball Tokens on the game table applying the [Combat Jump](/Combat_Jump "Combat Jump") Skill rules _[(See FAQs.)](#FAQs)_, and then make a PH Roll for each of them with a PH value of 15. This cannot be done partway through the [Order Expenditure Sequence](/Order_Expenditure_Sequence "Order Expenditure Sequence").
+
+Show original text.
+
+**Original**  
+
 *   When Requesting a Speedball during their Active Turn, players must place two 55 mm Speedball Tokens on the game table applying the [Combat Jump](/Combat_Jump "Combat Jump") Skill rules _[(See FAQs.)](#FAQs)_, and then make a PH Roll for each of them with a PH value of 14. This cannot be done partway through the [Order Expenditure Sequence](/Order_Expenditure_Sequence "Order Expenditure Sequence").
+
 *   Before making each of the Combat Jump Rolls, the player needs to choose what support equipment this suborbital drop contains. The player **choosing an item** from the Speedball Chart **for the first Token** and **making a roll** on the Chart **for the second Token**.
 *   Speedball Tokens cannot be placed in [Silhouette contact](/Silhouette_contact "Silhouette contact") with Models, Markers, Tokens, or scenario objectives.
 *   Any [allied](/Allied "Allied") Trooper in a non-Null state who enters Silhouette contact with a Speedball Token automatically picks up the item it contains. The Speedball Item Token is placed in Silhouette contact with the Trooper and the Speedball Token is removed. This action automatically cancels any Marker State the Trooper is in.
@@ -106,7 +115,7 @@ _Related Pages: [Controlled Jump](/Controlled_Jump "Controlled Jump"), Request S
 
   
 
-**[Common Skills](/Common_Skills "Common Skills")**
+**[Common Skills](/Common_Skills "Common Skills")** | [Special Skills](/Special_Skills "Special Skills") | [Equipment](/Equipment "Equipment")
 
 * * *
 
