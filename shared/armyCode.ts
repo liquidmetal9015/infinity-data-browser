@@ -24,10 +24,20 @@ export interface DecodedCombatGroup {
     members: DecodedMember[];
 }
 
+export interface TeamOpsUpgrade {
+    type: 'weapon' | 'skill' | 'equip' | 'equipment' | 'stat' | string;
+    id?: number;
+    stat?: string;
+    q?: number;
+    extra?: number[];
+    [key: string]: unknown;
+}
+
 export interface DecodedMember {
     unitId: number;
     groupChoice: number;  // profileGroupId
     optionChoice: number; // optionId
+    upgrades?: TeamOpsUpgrade[];
 }
 
 // Interface for army list (minimal definition for encoding)
@@ -40,6 +50,7 @@ export interface EncodableArmyList {
             unit: Unit;
             profileGroupId: number;
             optionId: number;
+            upgrades?: TeamOpsUpgrade[];
         }[];
     }[];
 }
@@ -167,28 +178,56 @@ export function decodeArmyCode(armyCode: string): DecodedArmyList {
 
             offset.value++; // First trailing byte (0x00 terminator)
 
-            // Current official CB Army codes (ITS18 / Team-Ops era) append a second
-            // trailing 0x00 byte per member (empty upgrade/spec-ops marker).
-            // Consume it when present while remaining backwards-compatible with
-            // legacy 1-byte-trailer codes:
-            //   - Mid-group: next member starts with [0x00 sep, unitId >= 1], so two
-            //     consecutive 0x00s mean [2nd trailer 0x00, next sep 0x00].
-            //   - End-of-group: next group starts with groupNumber >= 1 (never 0x00),
-            //     or EOF if last group, so a trailing 0x00 is always the 2nd trailer.
+            // Current official CB Army codes (ITS18 / Team-Ops era) follow the
+            // terminator with an upgrades flag byte:
+            //   - 0x00: no upgrades
+            //   - 0x01: followed by a VLI count of length-prefixed JSON strings,
+            //           e.g. `[{"type":"weapon","id":213}]`, `[{"type":"stat","stat":"wip","q":1}]`,
+            //           `[{"type":"skill","id":213}]`.
+            //
+            // We also stay backwards-compatible with legacy 1-byte-trailer codes:
+            //   - Mid-group: next member starts with [0x00 sep, unitId >= 1], so
+            //     [0x00, 0x00] means [no-upgrades 0x00, next sep 0x00].
+            //   - End-of-group: next group starts with groupNumber >= 2 (never 0x00/0x01),
+            //     or EOF if last group.
+            let upgrades: TeamOpsUpgrade[] | undefined;
             const hasMoreMembers = j < memberCount - 1;
-            if (hasMoreMembers) {
+            const nextByte = offset.value < bytes.length ? view.getUint8(offset.value) : -1;
+
+            if (nextByte === 0x01) {
+                offset.value++; // Consume hasUpgrades = 1
+                const blockCount = readVLI(view, offset);
+                const parsedUpgrades: TeamOpsUpgrade[] = [];
+                for (let k = 0; k < blockCount; k++) {
+                    const jsonStr = readString(view, offset);
+                    try {
+                        const parsed = JSON.parse(jsonStr);
+                        if (Array.isArray(parsed)) {
+                            parsedUpgrades.push(...(parsed as TeamOpsUpgrade[]));
+                        } else if (parsed && typeof parsed === 'object') {
+                            parsedUpgrades.push(parsed as TeamOpsUpgrade);
+                        }
+                    } catch {
+                        // Preserve unparseable raw string as fallback upgrade entry
+                        parsedUpgrades.push({ type: 'raw', value: jsonStr });
+                    }
+                }
+                if (parsedUpgrades.length > 0) {
+                    upgrades = parsedUpgrades;
+                }
+            } else if (hasMoreMembers) {
                 if (
                     offset.value + 1 < bytes.length &&
-                    view.getUint8(offset.value) === 0x00 &&
+                    nextByte === 0x00 &&
                     view.getUint8(offset.value + 1) === 0x00
                 ) {
                     offset.value++;
                 }
-            } else if (offset.value < bytes.length && view.getUint8(offset.value) === 0x00) {
+            } else if (nextByte === 0x00) {
                 offset.value++;
             }
 
-            members.push({ unitId, groupChoice, optionChoice });
+            members.push(upgrades ? { unitId, groupChoice, optionChoice, upgrades } : { unitId, groupChoice, optionChoice });
         }
 
         combatGroups.push({ groupNumber, members });
@@ -236,7 +275,13 @@ export function encodeArmyList(
             bytes.push(...writeVLI(getUnitId(listUnit.unit)));
             bytes.push(...writeVLI(listUnit.profileGroupId));
             bytes.push(...writeVLI(listUnit.optionId));
-            bytes.push(0x00, 0x00);
+            bytes.push(0x00);
+            if (listUnit.upgrades && listUnit.upgrades.length > 0) {
+                bytes.push(0x01, 0x01);
+                bytes.push(...writeString(JSON.stringify(listUnit.upgrades)));
+            } else {
+                bytes.push(0x00);
+            }
         });
     });
 

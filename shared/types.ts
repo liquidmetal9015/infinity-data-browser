@@ -199,6 +199,7 @@ export interface HydratedUnit {
     weapons: HydratedItem[];
     skills: HydratedItem[];
     equipment: HydratedItem[];
+    upgrades?: string[];
 }
 
 export interface HydratedGroup {

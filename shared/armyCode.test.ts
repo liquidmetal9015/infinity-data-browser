@@ -314,4 +314,57 @@ describe('armyCode - real official Infinity Army codes (ITS18 2-byte trailer)', 
             expect(reEncoded).toBe(decodeURIComponent(fixture.code));
         });
     }
+
+    it('decodes and byte-for-byte re-encodes an official list with active ITS18 Team-Ops upgrades', () => {
+        const teamOpsCode =
+            'axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlFyBPdGhlciBEZWZlbnNpdmUgTGlzdCAxgSwCAQEACQCHDAEFAAAAhxUBAQAAAIcVAQEAAACHCwEHAAAAhwsBCgAAAIcQAQMAAACHFQEFAAAAJgEBAAAAh4YBAwABARxbeyJ0eXBlIjoid2VhcG9uIiwiaWQiOjIxM31dAgEABgCHFQEFAAAAhw4BCAAAAIcgAQMAAAATAQEAAACHhgIBAAEBJFt7InR5cGUiOiJzdGF0Iiwic3RhdCI6IndpcCIsInEiOjF9XQCHhgMCAAEBG1t7InR5cGUiOiJza2lsbCIsImlkIjoyMTN9XQ%3D%3D';
+
+        const decoded = decodeArmyCode(teamOpsCode);
+        expect(decoded.factionSlug).toBe('kestrel-colonial-force');
+        expect(decoded.maxPoints).toBe(300);
+        expect(decoded.combatGroups.map(g => g.members.length)).toEqual([9, 6]);
+
+        const indigo1 = decoded.combatGroups[0].members[8];
+        expect(indigo1).toEqual({
+            unitId: 1926,
+            groupChoice: 1,
+            optionChoice: 3,
+            upgrades: [{ type: 'weapon', id: 213 }],
+        });
+
+        const indigoHeavy = decoded.combatGroups[1].members[4];
+        expect(indigoHeavy).toEqual({
+            unitId: 1926,
+            groupChoice: 2,
+            optionChoice: 1,
+            upgrades: [{ type: 'stat', stat: 'wip', q: 1 }],
+        });
+
+        const specbot = decoded.combatGroups[1].members[5];
+        expect(specbot).toEqual({
+            unitId: 1926,
+            groupChoice: 3,
+            optionChoice: 2,
+            upgrades: [{ type: 'skill', id: 213 }],
+        });
+
+        const reEncoded = encodeArmyList(
+            {
+                factionId: decoded.factionId,
+                name: decoded.armyName,
+                pointsLimit: decoded.maxPoints,
+                groups: decoded.combatGroups.map(g => ({
+                    units: g.members.map(m => ({
+                        unit: mockUnit(m.unitId),
+                        profileGroupId: m.groupChoice,
+                        optionId: m.optionChoice,
+                        upgrades: m.upgrades,
+                    })),
+                })),
+            },
+            decoded.factionSlug,
+            (u) => u.id
+        );
+        expect(reEncoded).toBe(decodeURIComponent(teamOpsCode));
+    });
 });

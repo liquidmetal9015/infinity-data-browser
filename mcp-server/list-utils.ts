@@ -1,5 +1,5 @@
 import { DatabaseAdapter } from './DatabaseAdapter.js';
-import type { DecodedArmyList, DecodedMember } from '../shared/armyCode.js';
+import type { DecodedArmyList, DecodedMember, TeamOpsUpgrade } from '../shared/armyCode.js';
 import type { HydratedList, HydratedGroup, HydratedUnit, HydratedItem, Unit } from './types.js';
 import {
     CharacteristicId,
@@ -21,6 +21,7 @@ export interface SummaryUnit {
     skills: string[];
     equipment: string[];
     flags: string[];
+    upgrades?: string[];
     unresolved?: boolean;
 }
 
@@ -136,6 +137,52 @@ function extractFlags(
     return Array.from(flags);
 }
 
+function resolveUpgrades(
+    db: DatabaseAdapter,
+    upgrades: TeamOpsUpgrade[] | undefined,
+): {
+    labels: string[];
+    extraWeapons: WeaponInstance[];
+    extraSkills: SkillInstance[];
+    extraEquipment: EquipmentInstance[];
+    statDeltas: Record<string, number>;
+} {
+    const labels: string[] = [];
+    const extraWeapons: WeaponInstance[] = [];
+    const extraSkills: SkillInstance[] = [];
+    const extraEquipment: EquipmentInstance[] = [];
+    const statDeltas: Record<string, number> = {};
+
+    if (!upgrades || upgrades.length === 0) {
+        return { labels, extraWeapons, extraSkills, extraEquipment, statDeltas };
+    }
+
+    for (const upg of upgrades) {
+        if (upg.type === 'weapon' && typeof upg.id === 'number') {
+            const name = db.weaponMap.get(upg.id) || `Weapon #${upg.id}`;
+            labels.push(`+${name}`);
+            extraWeapons.push({ id: upg.id, name, modifiers: [], quantity: 1 });
+        } else if (upg.type === 'skill' && typeof upg.id === 'number') {
+            const name = db.skillMap.get(upg.id) || `Skill #${upg.id}`;
+            labels.push(`+${name}`);
+            extraSkills.push({ id: upg.id, name, modifiers: [], displayName: name });
+        } else if ((upg.type === 'equip' || upg.type === 'equipment') && typeof upg.id === 'number') {
+            const name = db.equipmentMap.get(upg.id) || `Equipment #${upg.id}`;
+            labels.push(`+${name}`);
+            extraEquipment.push({ id: upg.id, name, modifiers: [] });
+        } else if (upg.type === 'stat' && typeof upg.stat === 'string' && typeof upg.q === 'number') {
+            const statKey = upg.stat.toLowerCase();
+            const sign = upg.q >= 0 ? '+' : '';
+            labels.push(`${sign}${upg.q} ${upg.stat.toUpperCase()}`);
+            statDeltas[statKey] = (statDeltas[statKey] || 0) + upg.q;
+        } else {
+            labels.push(JSON.stringify(upg));
+        }
+    }
+
+    return { labels, extraWeapons, extraSkills, extraEquipment, statDeltas };
+}
+
 export function summarizeList(decoded: DecodedArmyList): SummaryList {
     const db = DatabaseAdapter.getInstance();
     const factionName = db.factionMap.get(decoded.factionId) || decoded.factionSlug;
@@ -176,9 +223,10 @@ export function summarizeList(decoded: DecodedArmyList): SummaryList {
                 groupPoints += option.points;
                 groupSwc += swc;
 
-                const allWeapons = [...(profile.weapons || []), ...(option.weapons || [])];
-                const allSkills = [...(profile.skills || []), ...(option.skills || [])];
-                const allEquip = [...(profile.equipment || []), ...(option.equipment || [])];
+                const upg = resolveUpgrades(db, member.upgrades);
+                const allWeapons = [...(profile.weapons || []), ...(option.weapons || []), ...upg.extraWeapons];
+                const allSkills = [...(profile.skills || []), ...(option.skills || []), ...upg.extraSkills];
+                const allEquip = [...(profile.equipment || []), ...(option.equipment || []), ...upg.extraEquipment];
 
                 return {
                     name: unit.name,
@@ -191,6 +239,7 @@ export function summarizeList(decoded: DecodedArmyList): SummaryList {
                     skills: allSkills.map(formatDisplayName),
                     equipment: allEquip.map(formatDisplayName),
                     flags: extractFlags(profile, allWeapons, allSkills, allEquip),
+                    ...(upg.labels.length > 0 ? { upgrades: upg.labels } : {}),
                 };
             } catch {
                 warnings.push(`Group ${group.groupNumber}: error resolving unit ID ${member.unitId}`);
@@ -263,7 +312,7 @@ export function hydrateList(decoded: DecodedArmyList): HydratedList {
                 totalPoints += option.points;
                 totalSwc += swc;
 
-                return hydrateUnit(db, unit, profile, option, swc);
+                return hydrateUnit(db, unit, profile, option, swc, member.upgrades);
             } catch {
                 warnings.push(`Group ${group.groupNumber}: error hydrating unit ID ${member.unitId}`);
                 return createUnknownUnit(member, 'Error Unit');
@@ -345,11 +394,13 @@ export function hydrateUnit(
     unit: Unit,
     profile: Profile,
     option: Option,
-    overrideSwc?: number
+    overrideSwc?: number,
+    upgrades?: TeamOpsUpgrade[],
 ): HydratedUnit {
-    const allWeapons = [...(profile.weapons || []), ...(option.weapons || [])];
-    const allSkills = [...(profile.skills || []), ...(option.skills || [])];
-    const allEquip = [...(profile.equipment || []), ...(option.equipment || [])];
+    const upg = resolveUpgrades(db, upgrades);
+    const allWeapons = [...(profile.weapons || []), ...(option.weapons || []), ...upg.extraWeapons];
+    const allSkills = [...(profile.skills || []), ...(option.skills || []), ...upg.extraSkills];
+    const allEquip = [...(profile.equipment || []), ...(option.equipment || []), ...upg.extraEquipment];
 
     // Move values are already in inches from ETL processing
     const move = profile.move.join('-');
@@ -361,18 +412,19 @@ export function hydrateUnit(
         swc: overrideSwc !== undefined ? overrideSwc : (typeof option.swc === 'string' ? parseFloat(option.swc) : (option.swc || 0)),
         profile: {
             move,
-            cc: profile.cc,
-            bs: profile.bs,
-            ph: profile.ph,
-            wip: profile.wip,
-            arm: profile.arm,
-            bts: profile.bts,
-            w: profile.w,
-            s: profile.s,
+            cc: profile.cc + (upg.statDeltas['cc'] || 0),
+            bs: profile.bs + (upg.statDeltas['bs'] || 0),
+            ph: profile.ph + (upg.statDeltas['ph'] || 0),
+            wip: profile.wip + (upg.statDeltas['wip'] || 0),
+            arm: profile.arm + (upg.statDeltas['arm'] || 0),
+            bts: profile.bts + (upg.statDeltas['bts'] || 0),
+            w: profile.w + (upg.statDeltas['w'] || 0),
+            s: profile.s + (upg.statDeltas['s'] || 0),
             str: profile.isStructure || false
         },
         weapons: allWeapons.map(w => resolveWeapon(db, w)),
         skills: allSkills.map(s => resolveSkill(db, s)),
-        equipment: allEquip.map(e => resolveEquipment(db, e))
+        equipment: allEquip.map(e => resolveEquipment(db, e)),
+        ...(upg.labels.length > 0 ? { upgrades: upg.labels } : {}),
     };
 }

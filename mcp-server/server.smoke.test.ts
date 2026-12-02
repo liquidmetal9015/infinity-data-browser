@@ -195,6 +195,27 @@ describe('MCP Server stdio smoke test (launched outside repo root)', () => {
         expect(officialUnitNames.some(n => n.includes('squalos'))).toBe(true);
         expect(officialUnitNames.some(n => n.includes('redeye'))).toBe(true);
 
+        // 7. parse_army_code decodes & surfaces ITS18 Team-Ops upgrades (weapon, stat, skill)
+        const teamOpsCode =
+            'axZrZXN0cmVsLWNvbG9uaWFsLWZvcmNlFyBPdGhlciBEZWZlbnNpdmUgTGlzdCAxgSwCAQEACQCHDAEFAAAAhxUBAQAAAIcVAQEAAACHCwEHAAAAhwsBCgAAAIcQAQMAAACHFQEFAAAAJgEBAAAAh4YBAwABARxbeyJ0eXBlIjoid2VhcG9uIiwiaWQiOjIxM31dAgEABgCHFQEFAAAAhw4BCAAAAIcgAQMAAAATAQEAAACHhgIBAAEBJFt7InR5cGUiOiJzdGF0Iiwic3RhdCI6IndpcCIsInEiOjF9XQCHhgMCAAEBG1t7InR5cGUiOiJza2lsbCIsImlkIjoyMTN9XQ%3D%3D';
+        const teamOpsSummary = parseToolJson<{
+            trooperCount: number;
+            points: number;
+            warnings: string[];
+            groups: Array<{ units: Array<{ name: string; upgrades?: string[]; weapons: string[]; skills: string[] }> }>;
+        }>(await session1.client.callTool({
+            name: 'parse_army_code',
+            arguments: { armyCode: teamOpsCode },
+        }));
+        expect(teamOpsSummary.trooperCount).toBe(15);
+        expect(teamOpsSummary.warnings).toEqual([]);
+        const upgradedUnits = teamOpsSummary.groups.flatMap(g => g.units).filter(u => u.upgrades && u.upgrades.length > 0);
+        expect(upgradedUnits).toHaveLength(3);
+        const allUpgrades = upgradedUnits.flatMap(u => u.upgrades || []);
+        expect(allUpgrades).toContain('+E/M Carbine');
+        expect(allUpgrades).toContain('+1 WIP');
+        expect(allUpgrades).toContain('+Tactical Awareness');
+
         // Close session 1
         await session1.client.close();
         cleanups.pop();
