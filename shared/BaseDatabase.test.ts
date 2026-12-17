@@ -301,6 +301,43 @@ describe('BaseDatabase - init', () => {
         expect(unit!.rawByFaction.get(101)!.profileGroups[0].profiles[0].ava).toBe(4);
     });
 
+    it('gates mercenary-pool entries (empty factionIds) behind includeMercenaries and promotes native identity', async () => {
+        const mercTriphammer: ProcessedUnit = {
+            ...makeMockUnit(11569, 'Triphammers', []),
+            slug: 'merc-triphammers',
+        };
+        const nativeTriphammer: ProcessedUnit = {
+            ...makeMockUnit(1569, 'Triphammers', [201]),
+            slug: 'triphammers',
+        };
+
+        const panoFile: ProcessedFactionFile = {
+            faction: PANO_FACTION_FILE.faction, // id: 101 (merc-pool only)
+            units: [mercTriphammer],
+        } as unknown as ProcessedFactionFile;
+
+        const yjFile: ProcessedFactionFile = {
+            faction: YU_JING_FACTION_FILE.faction, // id: 201 (native)
+            units: [nativeTriphammer],
+        } as unknown as ProcessedFactionFile;
+
+        const db = new TestDatabase(new Map([['panoceania', panoFile], ['yu-jing', yjFile]]));
+        await db.init();
+
+        const th = db.getUnitBySlug('triphammers');
+        expect(th).toBeDefined();
+        expect(th!.id).toBe(1569); // promoted from native entry
+        expect(th!.raw.slug).toBe('triphammers');
+        expect(db.getUnitBySlug('merc-triphammers')).toBe(th); // merc alias still resolves
+        expect(db.getUnitById(11569)).toBe(th); // merc ID still resolves
+
+        // Native roster for PanO (101) excludes pool merc; Yu Jing (201) includes it natively
+        expect(db.getUnitsForFaction(101)).toHaveLength(0);
+        expect(db.getUnitsForFaction(101, { includeMercenaries: true })).toHaveLength(1);
+        expect(db.getUnitsForFaction(201)).toHaveLength(1);
+        expect(th!.mercenaryFactions).toEqual([101]);
+    });
+
     it('merges weapon/skill IDs from all faction entries into the cross-faction search index', async () => {
         // PanO entry: has weapon 1 (Combi Rifle) only
         // Yu Jing entry: same ISC, has weapon 2 (Heavy Machine Gun) only

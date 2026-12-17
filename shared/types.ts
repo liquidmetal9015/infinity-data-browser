@@ -41,7 +41,10 @@ export interface Unit {
     idArmy?: number;
     isc: string;
     name: string;
+    /** Faction IDs where this unit is part of the native roster (ITS extras disabled). */
     factions: number[];
+    /** Faction IDs where this unit is available only when the ITS Mercenaries extra is enabled. */
+    mercenaryFactions?: number[];
     // Computed Set of IDs for fast lookup
     allWeaponIds: Set<number>;
     allSkillIds: Set<number>;

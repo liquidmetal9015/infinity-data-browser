@@ -448,11 +448,12 @@ server.tool(
 // 5. Get Faction Roster
 server.tool(
     "get_faction_roster",
-    "Get all units available to a specific faction.",
+    "Get all units available to a specific faction. By default returns native roster units only (ITS extras disabled); set includeMercenaries=true to include the ITS Mercenaries-extra pool.",
     {
-        factionSlug: z.string()
+        factionSlug: z.string(),
+        includeMercenaries: z.boolean().default(false).describe("Include ITS Mercenaries-extra pool units (default: false)")
     },
-    async ({ factionSlug }) => {
+    async ({ factionSlug, includeMercenaries }) => {
         if (!db.metadata) await db.init();
 
         const faction = db.factionRegistry?.getAllFactions().find(f => f.slug === factionSlug);
@@ -460,13 +461,21 @@ server.tool(
             content: [{ type: "text", text: JSON.stringify({ error: "Faction not found" }) }]
         };
 
-        const roster = db.units.filter(u => u.factions.includes(faction.id));
+        const nativeRoster = db.getUnitsForFaction(faction.id, { includeMercenaries: false });
+        const fullRoster = includeMercenaries
+            ? db.getUnitsForFaction(faction.id, { includeMercenaries: true })
+            : nativeRoster;
+        const nativeIds = new Set(nativeRoster.map(u => u.id));
 
-        const responseData = {
+        const responseData: Record<string, unknown> = {
             faction: faction.name,
-            count: roster.length,
-            units: roster.map(u => u.name)
+            count: fullRoster.length,
+            includeMercenaries,
+            units: fullRoster.map(u => u.name)
         };
+        if (includeMercenaries) {
+            responseData.mercenaryPoolUnits = fullRoster.filter(u => !nativeIds.has(u.id)).map(u => u.name);
+        }
 
         return {
             content: [{
@@ -485,9 +494,10 @@ server.tool(
         factionSlug: z.string().describe("Faction slug (e.g. 'kestrel-colonial-force')"),
         includeRoster: z.boolean().default(true).describe("Include full unit roster"),
         includeFireteams: z.boolean().default(true).describe("Include fireteam chart"),
-        includeReferenceTables: z.boolean().default(false).describe("Include hacking programs, fireteam bonuses, etc.")
+        includeReferenceTables: z.boolean().default(false).describe("Include hacking programs, fireteam bonuses, etc."),
+        includeMercenaries: z.boolean().default(false).describe("Include ITS Mercenaries-extra pool units in roster (default: false)")
     },
-    async ({ factionSlug, includeRoster, includeFireteams, includeReferenceTables }) => {
+    async ({ factionSlug, includeRoster, includeFireteams, includeReferenceTables, includeMercenaries }) => {
         if (!db.metadata) await db.init();
 
         const faction = db.factionRegistry?.getAllFactions().find(f => f.slug === factionSlug);
@@ -512,11 +522,12 @@ server.tool(
         }
 
         if (includeRoster) {
-            const roster = db.units.filter(u => u.factions.includes(faction.id));
+            const roster = db.getUnitsForFaction(faction.id, { includeMercenaries });
             responseData.roster = roster.map(u => ({
                 name: u.name,
-                slug: u.isc.toLowerCase().replace(/ /g, '-'),
-                points: u.pointsRange
+                slug: u.raw.slug || u.isc.toLowerCase().replace(/ /g, '-'),
+                points: u.pointsRange,
+                ...(includeMercenaries && !u.factions.includes(faction.id) ? { mercenaryExtra: true } : {})
             }));
         }
 

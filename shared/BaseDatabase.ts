@@ -210,26 +210,41 @@ export abstract class BaseDatabase {
     // Unit ingestion - shared logic
     // ========================================================================
 
-    protected ingestUnits(processedUnits: ProcessedUnit[], _currentFactionId?: number): void {
+    protected ingestUnits(processedUnits: ProcessedUnit[], currentFactionId?: number): void {
         for (const u of processedUnits) {
-            // Only explicit factionIds determine which factions a unit belongs to.
-            // Empty factionIds means this entry carries no faction-membership information
-            // for the current file — don't fall back to currentFactionId.
+            // Only explicit factionIds determine native roster membership (ITS extras disabled).
+            // Empty factionIds marks a Mercenaries-extra pool entry available in currentFactionId
+            // only when the ITS Mercenaries extra is enabled.
             const factionIds = u.factionIds;
+            const isMercPoolEntry = factionIds.length === 0;
 
             const existing = this.unitsByISC.get(u.isc);
 
             if (existing) {
-                if (factionIds.length > 0) {
-                    // Merge explicit faction memberships only.
+                const mercFactions = existing.mercenaryFactions ?? (existing.mercenaryFactions = []);
+                if (!isMercPoolEntry) {
+                    // If this unit was first seen via a merc-pool entry, promote the native entry's identity.
+                    if (existing.factions.length === 0) {
+                        existing.id = u.id;
+                        existing.raw.id = u.id;
+                        existing.raw.slug = u.slug;
+                        existing.raw.factionIds = [...factionIds];
+                    }
+                    // Merge explicit native faction memberships only.
                     const existingFactions = new Set(existing.factions);
                     factionIds.forEach(fid => {
                         existingFactions.add(fid);
                         existing.rawByFaction.set(fid, u);
                     });
                     existing.factions = Array.from(existingFactions);
+                    // Remove any newly-native factions from mercenaryFactions.
+                    existing.mercenaryFactions = mercFactions.filter(fid => !existingFactions.has(fid));
+                } else if (currentFactionId != null && !existing.factions.includes(currentFactionId) && !mercFactions.includes(currentFactionId)) {
+                    mercFactions.push(currentFactionId);
                 }
+
                 this.unitIdMap.set(u.id, existing);
+                if (u.slug) this.unitsBySlug.set(u.slug, existing);
 
                 // Merge this faction's items/options into the cross-faction search index.
                 const itemsMap = new Map(
@@ -256,6 +271,7 @@ export abstract class BaseDatabase {
                 isc: u.isc,
                 name: u.name,
                 factions: [...factionIds],
+                mercenaryFactions: isMercPoolEntry && currentFactionId != null ? [currentFactionId] : [],
                 allWeaponIds: new Set(),
                 allSkillIds: new Set(),
                 allEquipmentIds: new Set(),
@@ -498,6 +514,14 @@ export abstract class BaseDatabase {
     // ========================================================================
     // Utility methods
     // ========================================================================
+
+    getUnitsForFaction(factionId: number, options?: { includeMercenaries?: boolean }): Unit[] {
+        const includeMercs = options?.includeMercenaries ?? false;
+        return this.units.filter(u =>
+            u.factions.includes(factionId) ||
+            (includeMercs && (u.mercenaryFactions?.includes(factionId) ?? false))
+        );
+    }
 
     getFireteamChart(factionId: number): FireteamChart | undefined {
         return this.fireteamData.get(factionId);
