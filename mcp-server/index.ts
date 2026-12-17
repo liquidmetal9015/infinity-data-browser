@@ -339,6 +339,8 @@ server.tool(
                         pointsNote: "Cost included in controller profile — value used for mission points only.",
                     } : {}),
                     stats: hydrated.profile, // mov, cc, bs, etc.
+                    orders: hydrated.orders,
+                    characteristics: hydrated.characteristics,
                     weapons: hydrated.weapons,
                     skills: enrichedSkills,
                     equipment: enrichedEquipment

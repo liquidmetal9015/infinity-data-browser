@@ -202,6 +202,8 @@ export interface HydratedUnit {
     weapons: HydratedItem[];
     skills: HydratedItem[];
     equipment: HydratedItem[];
+    orders?: import('./game-model.js').OrderEntry[];
+    characteristics?: string[];
     upgrades?: string[];
 }
 

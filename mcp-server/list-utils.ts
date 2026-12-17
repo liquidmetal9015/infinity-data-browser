@@ -389,6 +389,23 @@ function resolveWeapon(db: DatabaseAdapter, w: WeaponInstance): HydratedItem {
     };
 }
 
+const CHARACTERISTIC_LABELS: Record<number, string> = {
+    [CharacteristicId.CUBE]: 'Cube',
+    [CharacteristicId.NO_CUBE]: 'No Cube',
+    [CharacteristicId.REGULAR]: 'Regular',
+    [CharacteristicId.IRREGULAR]: 'Irregular',
+    [CharacteristicId.NOT_IMPETUOUS]: 'Not Impetuous',
+    [CharacteristicId.IMPETUOUS]: 'Impetuous',
+    [CharacteristicId.CUBE_2_0]: 'Cube 2.0',
+    [CharacteristicId.HACKABLE]: 'Hackable',
+    [CharacteristicId.PERIPHERAL]: 'Peripheral',
+};
+
+function decodeCharacteristics(charIds: number[] | undefined): string[] {
+    if (!charIds || charIds.length === 0) return [];
+    return charIds.map(id => CHARACTERISTIC_LABELS[id] ?? `Char#${id}`);
+}
+
 export function hydrateUnit(
     db: DatabaseAdapter,
     unit: Unit,
@@ -425,6 +442,8 @@ export function hydrateUnit(
         weapons: allWeapons.map(w => resolveWeapon(db, w)),
         skills: allSkills.map(s => resolveSkill(db, s)),
         equipment: allEquip.map(e => resolveEquipment(db, e)),
+        orders: option.orders ?? [],
+        characteristics: decodeCharacteristics(profile.characteristics),
         ...(upg.labels.length > 0 ? { upgrades: upg.labels } : {}),
     };
 }
