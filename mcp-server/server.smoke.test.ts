@@ -216,6 +216,45 @@ describe('MCP Server stdio smoke test (launched outside repo root)', () => {
         expect(allUpgrades).toContain('+1 WIP');
         expect(allUpgrades).toContain('+Tactical Awareness');
 
+        // 8. search_units supports factionSlug, includeMercenaries, and detail modes ('count' | 'summary')
+        const kestrelTriphammerDefault = parseToolJson<{ count: number; units?: Array<{ slug: string }> }>(
+            await session1.client.callTool({
+                name: 'search_units',
+                arguments: { query: 'Triphammer', factionSlug: 'kestrel-colonial-force', detail: 'count' },
+            })
+        );
+        expect(kestrelTriphammerDefault.count).toBe(0);
+        expect(kestrelTriphammerDefault.units).toBeUndefined();
+
+        const kestrelTriphammerMercs = parseToolJson<{ count: number; units: Array<{ name: string; slug: string }> }>(
+            await session1.client.callTool({
+                name: 'search_units',
+                arguments: { query: 'Triphammer', factionSlug: 'kestrel-colonial-force', includeMercenaries: true, detail: 'summary' },
+            })
+        );
+        expect(kestrelTriphammerMercs.count).toBe(1);
+        expect(kestrelTriphammerMercs.units[0].slug).toBe('triphammers-repurposed-industrial-tags');
+
+        // 9. get_unit_profile surfaces orders, characteristics, and peripheral costIncludedInController
+        const squalosProfile = parseToolJson<{
+            loadouts: Array<{
+                name: string;
+                orders?: Array<{ type: string; inPool: boolean; count: number }>;
+                characteristics?: string[];
+                isPeripheral?: boolean;
+                costIncludedInController?: boolean;
+                stats: { move: string };
+            }>;
+        }>(await session1.client.callTool({
+            name: 'get_unit_profile',
+            arguments: { slug: 'squalos-mk-ii' },
+        }));
+        const mainSqualo = squalosProfile.loadouts.find(l => !l.isPeripheral);
+        const crabbot = squalosProfile.loadouts.find(l => l.isPeripheral);
+        expect(mainSqualo?.orders?.some(o => o.type === 'REGULAR')).toBe(true);
+        expect(mainSqualo?.characteristics).toContain('Regular');
+        expect(crabbot?.costIncludedInController).toBe(true);
+
         // Close session 1
         await session1.client.close();
         cleanups.pop();

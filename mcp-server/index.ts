@@ -148,9 +148,13 @@ server.tool(
 // 1. Search Units
 server.tool(
     "search_units",
-    "Search for units using criteria. Supports name query and structured filters (stats, weapons, skills).",
+    "Search for units using criteria. Supports name query, optional faction scoping, structured filters (stats, weapons, skills), and detail levels ('full' | 'summary' | 'count').",
     {
         query: z.string().optional().describe("Name search query"),
+        factionSlug: z.string().optional().describe("Optional faction slug to scope results to (e.g. 'kestrel-colonial-force')"),
+        includeMercenaries: z.boolean().default(false).describe("When factionSlug is set, include ITS Mercenaries-extra pool units (default: false)"),
+        detail: z.enum(["full", "summary", "count"]).default("full").describe("Response verbosity: 'count' returns count only, 'summary' returns name+slug, 'full' includes ISC and factions"),
+        limit: z.number().int().positive().optional().describe("Optional maximum number of units to return"),
         operator: z.enum(["and", "or"]).default("and").describe("Logic for combining filters. Default is AND."),
         filters: z.array(z.object({
             type: z.enum(["weapon", "skill", "equipment", "stat"]),
@@ -162,10 +166,23 @@ server.tool(
             value: z.number().optional()
         })).optional().describe("List of filters")
     },
-    async ({ query, operator, filters }) => {
+    async ({ query, factionSlug, includeMercenaries, detail, limit, operator, filters }) => {
         if (!db.metadata) await db.init();
 
+        let scopedFactionId: number | undefined;
         let results = db.units;
+
+        if (factionSlug) {
+            const faction = db.factionRegistry?.getAllFactions().find(f => f.slug === factionSlug);
+            if (!faction) {
+                return {
+                    content: [{ type: "text", text: JSON.stringify({ error: `Faction '${factionSlug}' not found.` }) }],
+                    isError: true
+                };
+            }
+            scopedFactionId = faction.id;
+            results = db.getUnitsForFaction(faction.id, { includeMercenaries });
+        }
 
         if (query) {
             const q = query.toLowerCase();
@@ -239,15 +256,44 @@ server.tool(
             }
         }
 
-        const responseData = {
-            count: results.length,
-            units: results.map(u => ({
-                name: u.name,
-                isc: u.isc,
-                slug: u.raw.slug,
-                factions: u.factions.map(f => db.factionMap.get(f)).filter(Boolean)
-            }))
-        };
+        // Keep faction scope intact even when OR item filters unioned cross-faction matches
+        if (scopedFactionId !== undefined) {
+            const allowedIds = new Set(
+                db.getUnitsForFaction(scopedFactionId, { includeMercenaries }).map(u => u.id)
+            );
+            results = results.filter(u => allowedIds.has(u.id));
+        }
+
+        const totalCount = results.length;
+        const sliced = limit !== undefined ? results.slice(0, limit) : results;
+
+        let responseData: Record<string, unknown>;
+        if (detail === 'count') {
+            responseData = {
+                count: totalCount,
+                ...(factionSlug ? { factionSlug, includeMercenaries } : {}),
+            };
+        } else if (detail === 'summary') {
+            responseData = {
+                count: totalCount,
+                ...(limit !== undefined && sliced.length < totalCount ? { returned: sliced.length } : {}),
+                units: sliced.map(u => ({
+                    name: u.name,
+                    slug: u.raw.slug,
+                })),
+            };
+        } else {
+            responseData = {
+                count: totalCount,
+                ...(limit !== undefined && sliced.length < totalCount ? { returned: sliced.length } : {}),
+                units: sliced.map(u => ({
+                    name: u.name,
+                    isc: u.isc,
+                    slug: u.raw.slug,
+                    factions: u.factions.map(f => db.factionMap.get(f)).filter(Boolean)
+                }))
+            };
+        }
 
         return {
             content: [{
@@ -1325,15 +1371,23 @@ server.tool(
     "add_unit",
     "Add a unit to the current list.",
     {
-        unitSlug: z.string().describe("Unit Slug or ISC name"),
+        slug: z.string().optional().describe("Unit Slug or ISC name (preferred)"),
+        unitSlug: z.string().optional().describe("Alias for slug (backwards compatible)"),
         groupNumber: z.number().default(1).describe("Combat Group number (1 or 2)"),
         optionId: z.number().optional().describe("Specific option ID (loadout). If omitted, uses default/first option."),
         profileId: z.number().optional().describe("Specific profile ID (optional, rarely needed)")
     },
-    async ({ unitSlug, groupNumber, optionId, profileId }) => {
+    async ({ slug, unitSlug, groupNumber, optionId, profileId }) => {
         if (!db.metadata) await db.init();
+        const resolvedSlug = slug ?? unitSlug;
+        if (!resolvedSlug) {
+            return {
+                content: [{ type: "text", text: "Error: Either 'slug' or 'unitSlug' is required." }],
+                isError: true
+            };
+        }
         try {
-            const status = listBuilder.addUnit(unitSlug, groupNumber, optionId, profileId);
+            const status = listBuilder.addUnit(resolvedSlug, groupNumber, optionId, profileId);
             return { content: [{ type: "text", text: JSON.stringify(status, null, 2) }] };
         } catch (e) {
             return { content: [{ type: "text", text: `Error: ${e instanceof Error ? e.message : String(e)}` }], isError: true };
