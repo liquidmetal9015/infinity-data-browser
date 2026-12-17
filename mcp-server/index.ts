@@ -330,6 +330,14 @@ server.tool(
                     name: hydrated.name,
                     points: hydrated.points,
                     swc: hydrated.swc,
+                    ...(pg.isPeripheral ? {
+                        isPeripheral: true,
+                        ...(pg.peripheralType ? { peripheralType: pg.peripheralType } : {}),
+                    } : {}),
+                    ...(pg.isAutoAttached ? {
+                        costIncludedInController: true,
+                        pointsNote: "Cost included in controller profile — value used for mission points only.",
+                    } : {}),
                     stats: hydrated.profile, // mov, cc, bs, etc.
                     weapons: hydrated.weapons,
                     skills: enrichedSkills,

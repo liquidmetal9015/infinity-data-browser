@@ -165,9 +165,14 @@ function ProfileBody({ group, profile, allGroups, onAddLoadout, highlightedOptio
 
             {/* Profile Options */}
             <div className={compact ? 'space-y-1' : 'space-y-2'}>
-                <h3 className={`text-[length:var(--text-2xs)] font-bold text-gray-500 uppercase tracking-widest flex items-center gap-2 ${compact ? 'pb-1' : 'pb-2'} border-b border-white/5`}>
+                <h3 className={`text-[length:var(--text-2xs)] font-bold text-gray-500 uppercase tracking-widest flex items-center gap-2 flex-wrap ${compact ? 'pb-1' : 'pb-2'} border-b border-white/5`}>
                     <Crosshair size={12} className="text-red-500/80" />
-                    Profile Options
+                    <span>Profile Options</span>
+                    {group.isAutoAttached && (
+                        <span className="normal-case tracking-normal font-normal text-gray-400">
+                            (cost included in controller — mission points only)
+                        </span>
+                    )}
                 </h3>
                 <div className="border border-white/5 rounded-lg overflow-hidden bg-[#0f172a]">
                     <table className="w-full text-left border-collapse">
@@ -220,7 +225,26 @@ function ProfileBody({ group, profile, allGroups, onAddLoadout, highlightedOptio
                                             </div>
                                         </td>
                                         <td style={{ padding: `${rowPadY} 1rem`, verticalAlign: 'middle', textAlign: 'right', fontFamily: 'monospace', fontSize: 'var(--text-md)', color: '#9ca3af' }}>{opt.swc}</td>
-                                        <td style={{ padding: `${rowPadY} 1rem`, verticalAlign: 'middle', textAlign: 'right', fontFamily: 'monospace', fontSize: 'var(--text-md)', fontWeight: 'var(--font-bold)', color: '#60a5fa' }}>{opt.points}</td>
+                                        <td
+                                            title={group.isAutoAttached ? 'Cost included in controller — value used for mission points only' : undefined}
+                                            style={{
+                                                padding: `${rowPadY} 1rem`,
+                                                verticalAlign: 'middle',
+                                                textAlign: 'right',
+                                                fontFamily: 'monospace',
+                                                fontSize: 'var(--text-md)',
+                                                fontWeight: group.isAutoAttached ? 'var(--font-medium)' : 'var(--font-bold)',
+                                                color: group.isAutoAttached ? '#9ca3af' : '#60a5fa',
+                                                whiteSpace: 'nowrap',
+                                            }}
+                                        >
+                                            {opt.points}
+                                            {group.isAutoAttached && (
+                                                <span style={{ marginLeft: '0.35rem', fontSize: '0.65rem', fontFamily: 'sans-serif', fontWeight: 500, color: '#6b7280' }}>
+                                                    incl.
+                                                </span>
+                                            )}
+                                        </td>
                                     </tr>
                                 );
                             })}
