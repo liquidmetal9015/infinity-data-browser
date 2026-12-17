@@ -41,7 +41,6 @@ const DATA_DIR = path.resolve(__dirname, '../data');
 const OUT_DIR = path.resolve(__dirname, '../data/processed');
 const SCHEMA_VERSION = '2.0';
 const PERIPHERAL_SKILL_ID = 243;
-const MOVEMENT_CM_THRESHOLD = 10;
 const MOVEMENT_CM_TO_INCHES = 0.4;
 
 // ============================================================================
@@ -275,7 +274,7 @@ function resolveWeapons(
 // ============================================================================
 
 function convertMove(raw: number[]): [number, number] {
-    const convert = (v: number) => (v >= MOVEMENT_CM_THRESHOLD ? Math.round(v * MOVEMENT_CM_TO_INCHES) : v);
+    const convert = (v: number) => (v > 0 ? Math.round(v * MOVEMENT_CM_TO_INCHES) : v);
     return [convert(raw[0] ?? 0), convert(raw[1] ?? 0)];
 }
 

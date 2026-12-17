@@ -558,23 +558,22 @@ export const LIST_DEFAULTS = {
 // ============================================================================
 
 /**
- * Movement values in CB raw JSON are stored as centimeters in some cases
- * and inches in others (a legacy inconsistency in their data pipeline).
+ * Movement values in CB raw JSON (`profile.move`) are always stored in
+ * centimeters as `[first_move_cm, second_move_cm]`, with non-positive
+ * sentinels (e.g. `-1`, `0`) for non-moving profiles.
  *
- * Conversion rule: if raw value >= 10, treat as centimeters and convert
- * to inches: inches = Math.round(cm * 0.4)
- * If raw value < 10, assume already in inches.
+ * Conversion rule: positive values convert via `Math.round(cm * 0.4)`;
+ * non-positive sentinels are preserved as-is.
  *
  * Common values:
+ *    5cm → 2"    (short second move, e.g. 6-2 profiles)
  *   10cm → 4"    (standard slow movement, e.g. HI, TAGs)
  *   15cm → 6"    (standard fast movement, e.g. LI, REMs)
  *   20cm → 8"    (very fast, e.g. cavalry, bikes)
  *
  * The Profile interface stores movement already converted to inches.
- * Raw CB JSON `profile.move` is [first_move_cm, second_move_cm].
  */
 export const MOVEMENT_CM_TO_INCHES = 0.4;
-export const MOVEMENT_CM_THRESHOLD = 10; // values >= this are centimeters
 
 // ============================================================================
 // PROFILES AND LOADOUTS

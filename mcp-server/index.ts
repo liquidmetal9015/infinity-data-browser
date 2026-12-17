@@ -216,7 +216,8 @@ server.tool(
                                     case 'W': statVal = p.w; break;
                                     case 'S': statVal = p.s; break;
                                     case 'MOV':
-                                        if (p.move.length === 2) statVal = Math.round((p.move[0] + p.move[1]) * 0.4);
+                                        // MOV values are already in inches from ETL processing
+                                        if (p.move.length === 2) statVal = p.move[0] + p.move[1];
                                         break;
                                 }
 
